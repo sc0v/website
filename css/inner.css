@@ -291,6 +291,13 @@
 .member__bio { margin: 4px 0 0; font-size: 16px; line-height: 1.55; }
 
 /* --------------------------------------------------------------------------
+   Merch: embedded order form on a white card
+   -------------------------------------------------------------------------- */
+.form-card { display: flex; flex-direction: column; gap: 24px; padding: 32px; background: var(--white); border: var(--outline-thick); border-radius: 28px; box-shadow: 10px 10px 0 var(--red); }
+.form-card .h2 { margin: 0; }
+.form-card iframe { display: block; width: 100%; border: 0; }
+
+/* --------------------------------------------------------------------------
    Phones
    -------------------------------------------------------------------------- */
 @media (max-width: 720px) {
@@ -315,6 +322,7 @@
   .top-event:nth-child(even) .frame { order: 0; }
   .page-hero__ticket { transform: rotate(4deg); }
   .tv--video { padding: 12px; }
+  .form-card { padding: 20px 12px; }
   .tv__screen--video { border-width: 4px; }
   .tv__caption { font-size: 15px; }
   .logo-plate { flex-basis: 100%; }
