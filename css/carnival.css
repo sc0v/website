@@ -20,6 +20,8 @@
   --pink-text: #FFD6DC;  /* small light text on red: 4.58:1 on --red */
   --muted: #5B4A4E;      /* secondary text on white: 8.3:1 */
   --dash: #E7B3BB;       /* dashed dividers */
+  --open: #17663F;       /* booth status only: 6.1:1 on --open-bg */
+  --open-bg: #E3F4EA;
   --focus: var(--ink);   /* focus ring; set to --white inside red blocks */
 
   /* Type: Bungee has one weight (400). Fredoka body at 400, 500 and 600 */

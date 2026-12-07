@@ -204,6 +204,51 @@
 .top-event .ticket__stub { font-size: 18px; }
 
 /* --------------------------------------------------------------------------
+   Booth status
+   -------------------------------------------------------------------------- */
+.hours { margin: 8px 0 0; display: flex; flex-direction: column; gap: 4px; }
+.hours > div { display: flex; justify-content: space-between; gap: 24px; }
+.hours dt { font-weight: 600; }
+.hours dd { margin: 0; color: var(--red); font-weight: 600; }
+
+.status { display: flex; flex-direction: column; gap: 28px; }
+.status .h2 { margin: 0; }
+.status__meta { margin: 0; color: var(--muted); font-size: 17px; }
+.status__notice {
+  margin: 0; padding: 16px 24px;
+  background: var(--ink); color: var(--white);
+  border-radius: 18px;
+  font-family: var(--font-display); font-size: 20px;
+  text-align: center;
+}
+.status-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 24px; margin: 0; padding: 0; list-style: none; }
+.status-card {
+  display: flex; flex-direction: column; align-items: flex-start; gap: 8px;
+  min-height: 170px;
+  padding: 20px 22px;
+  background: var(--white);
+  border: var(--outline);
+  border-radius: 20px;
+  box-shadow: var(--shadow-red);
+}
+.status-card:nth-child(3n + 1) { rotate: -1deg; }
+.status-card:nth-child(3n) { rotate: 1deg; }
+.status-card--closed { background: #F4EEEF; box-shadow: var(--shadow-ink); }
+.status-card__booth { margin: 0; color: var(--red); font-size: 22px; line-height: 1.15; }
+.status-card--closed .status-card__booth { color: var(--ink); }
+.status-card__org { margin: 0; color: var(--muted); font-size: 16px; font-weight: 500; }
+.status-pill {
+  display: inline-flex; align-items: center; gap: 8px;
+  margin: auto 0 0; padding: 6px 14px;
+  border-radius: 999px;
+  font-family: var(--font-display); font-size: 15px;
+}
+.status-pill__dot { width: 10px; height: 10px; border-radius: 50%; background: currentColor; }
+.status-pill--open { background: var(--open-bg); color: var(--open); box-shadow: inset 0 0 0 2px var(--open); }
+.status-pill--closed { background: var(--white); color: var(--ink); box-shadow: inset 0 0 0 2px var(--ink); }
+.status-pill--closed .status-pill__dot { background: transparent; box-shadow: inset 0 0 0 2px currentColor; }
+
+/* --------------------------------------------------------------------------
    Phones
    -------------------------------------------------------------------------- */
 @media (max-width: 720px) {

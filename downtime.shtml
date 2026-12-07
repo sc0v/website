@@ -1,175 +1,58 @@
-<!doctype html> 
-<html class="no-js" lang="en">
-    <head>
-        <title>Events - Carnegie Mellon Spring Carnival</title>
-        <!--#include virtual="html/head.html" -->
-        <!--#include virtual="html/head-legacy.html" -->
-        <style>
-          .closed_class {
-            background-color: #ff6b6b;
-            color: white;
-            padding: 15px;
-            border-radius: 5px;
-            text-align: center;
-            min-height: 150px;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-          }
-          
-          .open_class {
-            background-color: #51cf66; 
-            color: white;
-            padding: 15px;
-            border-radius: 5px;
-            text-align: center;
-            min-height: 150px;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-          }
+<!doctype html>
+<html lang="en">
 
-          .hours-notice {
-            color: black;
-            padding: 10px;
-            text-align: center;
-            margin-bottom: 20px;
-            border-radius: 5px;
-            font-weight: bold;
-          }
-          
-          #parent {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-            grid-template-rows: auto;
-            grid-column-gap: 20px;
-            grid-row-gap: 20px;
-          }
-        </style>
-      </head>
-    <body>
-      <!--#include virtual="html/google-tag-manager.html" -->
-        <div id="all">
-            <header class="row header home">
-              <!--#include virtual="html/header.html" -->
-            </header>
-            <!--#include virtual="html/navigation.html" -->
-            <article class="main" id="main">
-                <!-- draw the boxes -->
-                <div class="row">
-                  <h1> 
-                    <center><b>Booth Status</b></center>
-                  </h1>
-                </div>
-                <center><div class="large-8 large-centered">
-                  <p>Booths are open every day of Carnival, but organizations can take a few hours
-                      of downtime each day where their booth is closed. Here is the current status
-                      of whether each booth is open or closed!
-                  </p>
-                </div></center>   
-                <div id="midway-notice"></div>
-                <div class="container" id="container">
-                    <div class="row">
-                      <div id="parent"></div>
-                    </div>
-                  </div>
-            </article>
-            <br class="largespacer"/>
-            <!--#include virtual="html/footer.html" -->
-    </body>
-</html>
-<!--#include virtual="html/script.html" -->
-<!--#include virtual="html/script-legacy.html" -->
-<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-<script>$("#nav-schedule").addClass("active");</script>
-<script>$("#nav-booth-status").addClass("active");</script>
+<head>
+  <title>Booth Status - Carnegie Mellon Spring Carnival</title>
+  <!--#include virtual="html/head.html" -->
+  <link rel="stylesheet" href="css/inner.css" />
+</head>
 
-<script>
-  const midwayHours = {
-    4: { open: 15, close: 23 }, //thursday 3pm-11pm
-    5: { open: 11, close: 22 }, //friday 11am-10pm
-    6: { open: 11, close: 23 } //saturday 11am-11pm
-  };
+<body>
+  <!--#include virtual="html/google-tag-manager.html" -->
+  <!--#include virtual="html/header.html" -->
 
-
-  const boothNames = {
-    "SSA/HKSA/FSA/KASA" : "Monster's Inc",
-    "Society of Women Engineers" : "Pitch Perfect",
-    "KGB/PRISM" : "Sharknado",
-    "MENASA/Spirit" : "Aladdin",
-    "American Society of Civil Engineers" : "The Lego Movie",
-    "Sustainable Earth/Theme Park Engineering Group" : "Jurassic Park",
-
-    "Alpha Chi Omega" : "Inside Out",
-    "Fringe" : "Muppet's Movie",
-    "Delta Delta Delta" : "Jaws",
-    "Alpha Phi" : "Barbie",
-    "Chinese Students Association" : "Mulan",
-    "Taiwanese Students Association" : "La La Land",
-    "Alpha Phi Omega" : "Concessions",
-    "Student Dormitory Council" : "Wall-E",
-
-    "Delta Gamma" : "Charlie and the Chocolate Factory",
-    "Phi Delta Theta" : "Men in Black",
-    "Asian Student Association" : "Howl's Moving Castle",
-    "Sigma Phi Epsilon" : "Indiana Jones",
-    "Kappa Alpha Theta" : "Interstellar",
-    "Kappa Kappa Gamma" : "Toy Story",
-    "Alpha Epsilon Pi" : "The Simpson's Movie/Universe",
-  };
-
-  function isMidwayOpen() {
-    const now = new Date();
-    const day = now.getDay();
-    const hours = now.getHours();
-    if (midwayHours[day]) {
-      const { open, close } = midwayHours[day];
-      return hours >= open && hours < close;
-    }
-    return false;
-  }
- 
-
-  function fetchDowntimeData() {
-    $.ajax({
-      url: 'https://binder.springcarnival.org/downtime.json',
-      method: 'GET',
-      dataType: 'json',
-      success: function(data) {
-        updateBoxes(data); 
-      },
-      error: function(xhr, status, error) {
-        console.error('Error fetching downtime data:', error);
-      }
-    });
-  }
-  
-  function updateBoxes(data) {
-    const parent = $('#parent');
-    parent.empty();
-    const midwayOpen = isMidwayOpen();
-  
-    $('#midway-notice').html(!midwayOpen ? '<div class="hours-notice">MIDWAY IS CURRENTLY CLOSED</div>' : '');
-
-    Object.keys(data).sort().forEach(org => {
-      const boothName = boothNames[org];
-      if (!boothName) {
-        return;
-      }
-      const isOpen = data[org] && midwayOpen; 
-      const statusText = isOpen ? "OPEN" : "CLOSED";
-      const boxClass = isOpen ? "open_class" : "closed_class";
-      
-      const boxContent = `
-        <div class="${boxClass}">
-          <div style="font-size: 1.8em; font-weight: 800;">${boothName}</div><br>
-          ${boothName !== org ? `<div style="font-weight: 600;">By ${org}</div><br>` : ''}
-          <div>${statusText}</div>
+  <header class="page-hero on-red">
+    <!--#include virtual="html/navigation.html" -->
+    <div class="wrap page-hero__inner">
+      <div class="page-hero__text">
+        <p class="eyebrow">Schedule</p>
+        <h1 class="page-hero__title">Booth Status</h1>
+        <p class="page-hero__lede">Booths are open every day of Carnival, but organizations can take a few hours of downtime each day where their booth is closed. Here is the current status of whether each booth is open or closed!</p>
+      </div>
+      <div class="ticket page-hero__ticket">
+        <div class="ticket__body">
+          <span class="ticket__kicker">Midway hours</span>
+          <dl class="hours">
+            <div><dt>Thursday</dt><dd>3pm–11pm</dd></div>
+            <div><dt>Friday</dt><dd>11am–10pm</dd></div>
+            <div><dt>Saturday</dt><dd>11am–11pm</dd></div>
+          </dl>
         </div>
-      `;
-      parent.append(boxContent);
-    });
-  }
-  fetchDowntimeData();
-  setInterval(fetchDowntimeData, 30000);
-</script>
+        <div class="ticket__stub" aria-hidden="true">Midway</div>
+      </div>
+    </div>
+  </header>
+
+  <div class="tapes" aria-hidden="true">
+    <div class="tape tape--back"><div class="tape-track"><span>Open ★ Closed ★ Open ★ Closed ★ Open ★ Closed ★ Open ★ Closed ★</span><span>Open ★ Closed ★ Open ★ Closed ★ Open ★ Closed ★ Open ★ Closed ★</span></div></div>
+    <div class="tape tape--front"><div class="tape-track"><span>Booth status ● Midway ● Booth status ● Midway ●</span><span>Booth status ● Midway ● Booth status ● Midway ●</span></div></div>
+  </div>
+
+  <main id="main" class="wrap page">
+    <section class="status" aria-labelledby="status-title">
+      <div class="row-between">
+        <h2 class="h2" id="status-title">Right now</h2>
+        <p class="status__meta" id="status-meta">Loading booth status…</p>
+      </div>
+      <p class="status__notice" id="midway-notice" hidden>Midway is currently closed</p>
+      <noscript><p class="status__meta">Booth status needs JavaScript to load.</p></noscript>
+      <ul class="status-grid" id="booth-status" aria-busy="true"></ul>
+    </section>
+  </main>
+
+  <!--#include virtual="html/footer.html" -->
+  <!--#include virtual="html/script.html" -->
+  <script src="js/booth-status.js"></script>
+</body>
+
+</html>
