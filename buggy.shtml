@@ -1,75 +1,71 @@
 <!doctype html>
-<html class="no-js" lang="en">
+<html lang="en">
 
 <head>
   <title>Buggy - Carnegie Mellon Spring Carnival</title>
   <!--#include virtual="html/head.html" -->
-  <!--#include virtual="html/head-legacy.html" -->
+  <link rel="stylesheet" href="css/inner.css" />
 </head>
 
 <body>
   <!--#include virtual="html/google-tag-manager.html" -->
+  <!--#include virtual="html/header.html" -->
 
-  <div id="all">
-    <header class="row header buggy">
-      <!--#include virtual="html/header.html" -->
-    </header>
-
+  <header class="page-hero on-red">
     <!--#include virtual="html/navigation.html" -->
-
-    <article class="main" id="main">
-      <div class="row">
-        <div class="large-10 large-centered columns">
-          <h1>
-            <center><b>Buggy</b></center>
-          </h1>
-          <br>
-          <p>Buggy, also known as Sweepstakes, is a competition where Greek and independent organizations race with
-            their buggies, small, low, aerodynamic vehicles, powered only by gravity and human pushers. At its fastest,
-            a buggy can reach speeds up to 35 miles per hour. And yes - there's a person in there! For more about Buggy
-            and the complete schedule, check out the <a href="http://cmubuggy.org" target="_blank">Buggy website</a>.
-          </p>
-          <br>
-        </div>
+    <div class="wrap page-hero__inner">
+      <div class="page-hero__text">
+        <p class="eyebrow">Traditions</p>
+        <h1 class="page-hero__title">Buggy</h1>
+        <p class="page-hero__lede">Buggy, also known as Sweepstakes, is a competition where Greek and independent organizations race with their buggies, small, low, aerodynamic vehicles, powered only by gravity and human pushers. At its fastest, a buggy can reach speeds up to 35 miles per hour. And yes - there's a person in there! For more about Buggy and the complete schedule, check out the <a href="http://cmubuggy.org" target="_blank" rel="noopener">Buggy website<span class="sr-only"> (opens in a new tab)</span></a>.</p>
       </div>
-
-      <!-- Buggy image slideshow (the slideshow isn't buggy...it's a slideshow of images from Buggy) -->
-      <div class="row">
-        <div class="large-11 large-centered columns">
-          <div class="slickslider">
-            <div><img class="border" src="img/buggy/slides/buggy1.jpg" /></div>
-            <div><img class="border" src="img/buggy/slides/buggy2.jpg" /></div>
-            <div><img class="border" src="img/buggy/slides/buggy3.jpg" /></div>
-            <div><img class="border" src="img/buggy/slides/buggy4.jpg" /></div>
-            <div><img class="border" src="img/buggy/slides/buggy5.jpg" /></div>
-            <div><img class="border" src="img/buggy/slides/buggy6.jpg" /></div>
-            <div><img class="border" src="img/buggy/slides/buggy7.jpg" /></div>
-            <div><img class="border" src="img/buggy/slides/buggy8.jpg" /></div>
-          </div>
-          <span class="title">Buggy Sweepstakes has been held on or behind campus every year since 1920!</span>
-        </div>
+      <div class="page-hero__cards" aria-hidden="true">
+        <div class="card"><span class="card__corner">M</span><span class="card__big">M</span><span class="card__title">Mobot</span></div>
+        <div class="card"><span class="card__corner">S</span><span class="card__big">S</span><span class="card__title">Buggy</span></div>
       </div>
+    </div>
+  </header>
 
-      <br class="spacer" />
+  <div class="tapes" aria-hidden="true">
+    <div class="tape tape--back"><div class="tape-track"><span>Sweepstakes ★ Prelims ★ Finals ★ Pushers ★ Drivers ★ Sweepstakes ★ Prelims ★ Finals ★ Pushers ★ Drivers ★</span><span>Sweepstakes ★ Prelims ★ Finals ★ Pushers ★ Drivers ★ Sweepstakes ★ Prelims ★ Finals ★ Pushers ★ Drivers ★</span></div></div>
+    <div class="tape tape--front"><div class="tape-track"><span>Buggy ● Since 1920 ● Spring Carnival ● Buggy ● Since 1920 ● Spring Carnival ●</span><span>Buggy ● Since 1920 ● Spring Carnival ● Buggy ● Since 1920 ● Spring Carnival ●</span></div></div>
+  </div>
 
-      <div class="row">
-        <div class="large-10 large-centered columns">
-          <p>You can catch the Sweepstakes Races on Friday and Saturday mornings, with Friday morning being the
-            Preliminary Sweepstake Races from 8am to noon, the Exhibition Races at 8am on Saturday, and the Sweepstakes
-            Final Races from 9am to noon on Saturday!</p>
-        </div>
+  <main id="main" class="wrap page">
+
+    <figure class="gallery">
+      <ul class="photo-grid photo-grid--lead">
+        <li><img src="img/buggy/slides/buggy1.jpg" width="1970" height="950" alt="A pusher sprints behind a sleek black buggy as spectators watch from the curb" /></li>
+        <li><img src="img/buggy/slides/buggy2.jpg" width="1970" height="950" alt="Two pushers race buggies painted like an orca and a dolphin side by side past a crowd" loading="lazy" /></li>
+        <li><img src="img/buggy/slides/buggy3.jpg" width="1970" height="950" alt="A pusher in neon yellow chases a blue and green buggy down the course" loading="lazy" /></li>
+        <li><img src="img/buggy/slides/buggy4.jpg" width="1970" height="950" alt="A racer in a Raceday 2012 shirt ties back her hair among teammates" loading="lazy" /></li>
+        <li><img src="img/buggy/slides/buggy5.jpg" width="1970" height="950" alt="A pusher in a purple tank top drives a buggy along a street lined with spectators" loading="lazy" /></li>
+        <li><img src="img/buggy/slides/buggy6.jpg" width="1970" height="950" alt="A pusher leans hard into the push bar mid-stride" loading="lazy" /></li>
+        <li><img src="img/buggy/slides/buggy7.jpg" width="1970" height="950" alt="A pusher in green runs behind an orange and teal buggy as spectators take photos" loading="lazy" /></li>
+        <li><img src="img/buggy/slides/buggy8.jpg" width="1970" height="950" alt="A pusher drives a black buggy around the course past a large crowd" loading="lazy" /></li>
+      </ul>
+      <figcaption>Buggy Sweepstakes has been held on or behind campus every year since 1920!</figcaption>
+    </figure>
+
+    <section class="callout on-red" aria-labelledby="when-title">
+      <div class="callout__text">
+        <h2 id="when-title">Catch the races</h2>
+        <p>You can catch the Sweepstakes Races on Friday and Saturday mornings, with Friday morning being the Preliminary Sweepstake Races from 8am to noon, the Exhibition Races at 8am on Saturday, and the Sweepstakes Final Races from 9am to noon on Saturday!</p>
       </div>
+      <a class="pill pill--white lift" href="http://cmubuggy.org" target="_blank" rel="noopener">Buggy website ↗<span class="sr-only"> (opens in a new tab)</span></a>
+    </section>
 
-      <br class="largespacer" />
-    </article>
+    <nav class="more" aria-labelledby="more-title">
+      <h2 class="eyebrow" id="more-title">More traditions</h2>
+      <div class="more-cards">
+        <a class="card lift" href="booth.shtml"><span class="card__corner" aria-hidden="true">B</span><span class="card__big" aria-hidden="true">B</span><span class="card__title">Booth</span></a>
+        <a class="card lift" href="mobot.shtml"><span class="card__corner" aria-hidden="true">M</span><span class="card__big" aria-hidden="true">M</span><span class="card__title">Mobot</span></a>
+      </div>
+    </nav>
+  </main>
 
-    <!--#include virtual="html/footer.html" -->
-  </div><!-- end all-->
-
+  <!--#include virtual="html/footer.html" -->
   <!--#include virtual="html/script.html" -->
-  <!--#include virtual="html/script-legacy.html" -->
-  <script>$("#nav-traditions").addClass("active");</script>
-  <script>$("#nav-buggy").addClass("active");</script>
 </body>
 
 </html>
