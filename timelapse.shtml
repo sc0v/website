@@ -44,6 +44,7 @@
   </div><!-- end all-->
 
   <!--#include virtual="html/script.html" -->
+  <!--#include virtual="html/script-legacy.html" -->
   <script>$("#nav-timelapse").addClass("active");</script>
 </body>
 

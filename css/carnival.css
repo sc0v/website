@@ -60,6 +60,7 @@ h1, h2, h3, h4 { margin: 0; font-family: var(--font-display); font-weight: 400; 
 a { color: var(--red); text-underline-offset: .15em; }
 a:hover { color: var(--red-deep); }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+[hidden] { display: none !important; }
 
 .sr-only {
   position: absolute !important;
@@ -78,7 +79,7 @@ a:hover { color: var(--red-deep); }
    -------------------------------------------------------------------------- */
 .display { font-family: var(--font-display); font-weight: 400; }
 .shade { font-family: var(--font-shade); font-weight: 400; }
-.eyebrow { font-family: var(--font-display); font-weight: 400; font-size: 15px; color: var(--red-deep); }
+.eyebrow { margin: 0; font-family: var(--font-display); font-weight: 400; font-size: 15px; color: var(--red-deep); }
 .on-red .eyebrow { color: var(--pink-text); }
 .h2 { margin: 0; font-family: var(--font-display); font-weight: 400; font-size: clamp(44px, 5vw, 64px); line-height: 1; color: var(--red); }
 
@@ -133,13 +134,13 @@ a:hover { color: var(--red-deep); }
    -------------------------------------------------------------------------- */
 /* A sticker sits on top of a section edge: place it with top/left/right/bottom
    and a rotate() in the section's own rules. */
-.sticker { position: absolute; z-index: 5; background: var(--white); border: var(--outline); }
+.sticker { position: absolute; z-index: 5; background: var(--white); color: var(--ink); border: var(--outline); }
 
 /* Ticket: body plus a dashed, vertical red stub */
 .ticket {
   display: flex;
   overflow: hidden;
-  background: var(--white);
+  background: var(--white); color: var(--ink);
   border: var(--outline);
   border-radius: 12px;
   box-shadow: var(--shadow-red);
@@ -233,7 +234,7 @@ a.card:hover { color: var(--ink); }
 }
 .day:nth-child(3n + 1) { transform: rotate(-2deg); }
 .day:nth-child(3n) { transform: rotate(2deg); }
-.day[aria-pressed="true"], .day[aria-current] {
+.day[aria-pressed="true"], .day[aria-selected="true"], .day[aria-current] {
   z-index: 3;
   background: var(--red); color: var(--white);
   transform: translateY(-10px) rotate(-2deg);
@@ -249,7 +250,7 @@ a.card:hover { color: var(--ink); }
   border-radius: 28px;
   box-shadow: 10px 10px 0 var(--red);
 }
-.days + .events { margin-top: -28px; }
+.days:not([hidden]) ~ .events { margin-top: -28px; }
 .event { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; padding: 22px 0; border-bottom: 2px dashed var(--dash); }
 .event__time { min-width: 120px; font-family: var(--font-display); font-size: 18px; color: var(--red); }
 .event__name { flex: 1 1 260px; font-family: var(--font-display); font-size: 22px; }

@@ -220,6 +220,7 @@
     </div><!-- end all-->
            
     <!--#include virtual="html/script.html" -->
+    <!--#include virtual="html/script-legacy.html" -->
     <script>$("#nav-schedule").addClass("active");</script>
     <script>$("#nav-full-schedule").addClass("active");</script>
   </body>

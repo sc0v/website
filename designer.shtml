@@ -55,6 +55,7 @@
 </div>
 
 <!--#include virtual="html/script.html" -->
+<!--#include virtual="html/script-legacy.html" -->
 <script src="js/jquery.cookie.js"></script>
 <script src="js/animation.js"></script>
 <script>$("#nav-theme").addClass("active");</script>

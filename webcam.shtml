@@ -53,6 +53,7 @@
     </div><!-- end all-->
            
     <!--#include virtual="html/script.html" -->
+    <!--#include virtual="html/script-legacy.html" -->
     <script>$("#nav-webcam").addClass("active");</script>
   </body>
 </html>

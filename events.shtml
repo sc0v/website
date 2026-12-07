@@ -104,6 +104,7 @@
     </div><!-- end all-->
            
     <!--#include virtual="html/script.html" -->
+    <!--#include virtual="html/script-legacy.html" -->
     <script>$("#nav-schedule").addClass("active");</script>
     <script>$("#nav-events").addClass("active");</script>
   </body>

@@ -79,6 +79,7 @@
     </body>
 </html>
 <!--#include virtual="html/script.html" -->
+<!--#include virtual="html/script-legacy.html" -->
 <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 <script>$("#nav-schedule").addClass("active");</script>
 <script>$("#nav-booth-status").addClass("active");</script>
