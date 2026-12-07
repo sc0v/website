@@ -1,225 +1,156 @@
 <!doctype html>
-<html class="no-js" lang="en">
-  <head>
-    <title>Event Schedule - Carnegie Mellon Spring Carnival</title>
-    <!--#include virtual="html/head.html" -->
-  </head>
-  <body>
-    <!--#include virtual="html/google-tag-manager.html" -->
+<html lang="en">
 
-    <div id="all">      
-      <header class="row header schedule">
-        <!--#include virtual="html/header.html" -->
-      </header>
+<head>
+  <title>Event Schedule - Carnegie Mellon Spring Carnival</title>
+  <!--#include virtual="html/head.html" -->
+  <link rel="stylesheet" href="css/inner.css" />
+</head>
 
-      <!--#include virtual="html/navigation.html" -->
-          
-      <article class="main">  
-        <div class="row">
-          <h1>
-            <center><b>Event Schedule</b></center>
-          </h1>
+<body>
+  <!--#include virtual="html/google-tag-manager.html" -->
+  <!--#include virtual="html/header.html" -->
+
+  <header class="page-hero on-red">
+    <!--#include virtual="html/navigation.html" -->
+    <div class="wrap page-hero__inner">
+      <div class="page-hero__text">
+        <p class="eyebrow">Schedule</p>
+        <h1 class="page-hero__title">Event Schedule</h1>
+        <!-- TO DO: Add link to full schedule when we get full schedule from alumni -->
+        <p class="page-hero__lede">We have so many fun events planned for Spring Carnival 2024! Check out the <a href="https://www.cmu.edu/engage/alumni/events/campus/spring-carnival/schedule/index.html">full schedule</a> for more.</p>
+      </div>
+      <div class="ticket page-hero__ticket" aria-hidden="true">
+        <div class="ticket__body"><span class="ticket__kicker">Admit all</span><span class="ticket__big">Thu–Sat</span><span class="ticket__small">Spring Carnival</span></div>
+        <div class="ticket__stub">Schedule</div>
+      </div>
+    </div>
+  </header>
+
+  <div class="tapes" aria-hidden="true">
+    <div class="tape tape--back"><div class="tape-track"><span>Thursday ★ Friday ★ Saturday ★ Thursday ★ Friday ★ Saturday ★</span><span>Thursday ★ Friday ★ Saturday ★ Thursday ★ Friday ★ Saturday ★</span></div></div>
+    <div class="tape tape--front"><div class="tape-track"><span>Event schedule ● Spring Carnival ● Event schedule ● Spring Carnival ●</span><span>Event schedule ● Spring Carnival ● Event schedule ● Spring Carnival ●</span></div></div>
+  </div>
+
+  <main id="main" class="wrap page">
+    <section class="schedule-days" aria-label="Events by day">
+      <div class="days" id="days" hidden>
+        <button type="button" class="day" id="day-tab-thu" aria-controls="day-thu"><span class="day__name">Thu</span><span class="day__date">April 3</span></button>
+        <button type="button" class="day" id="day-tab-fri" aria-controls="day-fri"><span class="day__name">Fri</span><span class="day__date">April 4</span></button>
+        <button type="button" class="day" id="day-tab-sat" aria-controls="day-sat"><span class="day__name">Sat</span><span class="day__date">April 5</span></button>
+      </div>
+
+      <div class="events" id="day-thu">
+        <h2 class="events__day">Thursday, April 3rd</h2>
+        <div class="event">
+          <h3 class="event__name">Midway Opening Ceremony</h3>
+          <span class="event__time">3:00pm – 3:30pm</span>
+          <span class="event__place">Pavillion</span>
+          <p class="event__desc">Join us for the official opening ceremony for Midway as we unveil the newly-completed booths! Our students have worked day and night, implementing technology and creativity to build an amazing gallery of talent!</p>
         </div>
-
-        <br/>
-        <div class="row">
-          <div class="large-10 large-centered columns">
-            <!-- TO DO: Add link to full schedule when we get full schedule from alumni -->
-            <p>We have so many fun events planned for Spring Carnival 2024! Check out the <a href="https://www.cmu.edu/engage/alumni/events/campus/spring-carnival/schedule/index.html">full schedule</a> for more. </p>
-          </div>
+        <div class="event">
+          <h3 class="event__name">Kiltie Band Performance</h3>
+          <span class="event__time">3:30pm – 4:15pm</span>
+          <span class="event__place">Kirr Commons</span>
+          <p class="event__desc">Carnegie Mellon's own Kiltie Band consists of musicians and colorguard and will be playing after our opening ceremony!</p>
         </div>
-               
-        <br />
-        <!-- <div class="content active"> -->  
-
-        <div class="row">
-          <div class="large-10 large-centered columns">
-            <h2>Thursday, April 3rd:</h2><br />
-          </div>
+        <div class="event">
+          <h3 class="event__name">Activities Tent</h3>
+          <span class="event__time">3:30pm – 7:00pm</span>
+          <span class="event__place">The Cut</span>
+          <p class="event__desc">Join Spring Carnival for a variety of fun activities at various tents at the center of CMU's greens!</p>
         </div>
-                        
-        <div class="row">
-          <div class="large-10 push-1 smalltype">
-            <h3>Midway Opening Ceremony</h3>
-            <h5>3:00pm - 3:30pm @ Pavillion</h5>
-            <p>Join us for the official opening ceremony for Midway as we unveil the newly-completed booths! Our students have worked day and night, implementing technology and creativity to build an amazing gallery of talent!<br /><br /></p>
-          </div>
+        <div class="event">
+          <h3 class="event__name">Scavenger Hunt Kickoff</h3>
+          <span class="event__time">4:00pm</span>
+          <span class="event__place">Activities Tent</span>
+          <p class="event__desc">Join us on a 24-hour Scavenger Hunt starting at the Activities Tent on Thursday! Form a team of 1-4 and compete to snap photos of various challenges across campus. Submit your finds via our Google Form to win exciting prizes like Squishmellows, Lego sets, and more. If you can, join us at the Activities Tent Thursday 4pm and Saturday noon for brief opening and prize ceremonies. Everyone gets a Participation Prize (while supplies last)! Don't miss out—join the adventure!</p>
         </div>
-
-        <br class="spacer" />
-
-        <div class="row">
-          <div class="large-10 push-1 smalltype">
-            <h3>Kiltie Band Performance</h3>
-            <h5>3:30pm - 4:15pm @ Kirr Commons</h5>
-            <p>Carnegie Mellon's own Kiltie Band consists of musicians and colorguard and will be playing after our opening ceremony!<br /><br /></p>
-          </div>
+        <div class="event">
+          <h3 class="event__name">C# Performance</h3>
+          <span class="event__time">5:00pm – 7:00pm</span>
+          <span class="event__place">Legacy Plaza</span>
+          <p class="event__desc">Get excited for CMU's largest singing organization to perform a variety of accapella numbers!</p>
         </div>
-
-        <br class="spacer" />
-
-        <div class="row">
-          <div class="large-10 push-1 smalltype">
-            <h3>Activities Tent</h3>
-            <h5>3:30pm - 7:00pm @ The Cut</h5>
-            <p>Join Spring Carnival for a variety of fun activities at various tents at the center of CMU's greens!<br /><br /></p>
-          </div>
+        <div class="event">
+          <h3 class="event__name">Tartans Got Talent</h3>
+          <span class="event__time">7:00pm – 9:00pm</span>
+          <span class="event__place">Legacy Plaza</span>
+          <p class="event__desc">Prepare to be enthralled by a mesmerizing array of performances, including beatboxing, soul-stirring vocals, classical melodies, and dynamic dance routines. Join us for an unforgettable evening and witness the magic as these talented Tartans showcase their skills. Don't miss out on this extraordinary showcase of talent happening on Thursday 7-9pm in McConomy!</p>
         </div>
-
-        <br class="spacer" />
-
-        <div class="row">
-          <div class="large-10 push-1 smalltype">
-            <h3>Scavenger Hunt Kickoff</h3>
-            <h5>4:00pm @ Activities Tent</h5>
-            <p>Join us on a 24-hour Scavenger Hunt starting at the Activities Tent on Thursday! Form a team of 1-4 and compete to snap photos of various challenges across campus. Submit your finds via our Google Form to win exciting prizes like Squishmellows, Lego sets, and more. If you can, join us at the Activities Tent Thursday 4pm and Saturday noon for brief opening and prize ceremonies. Everyone gets a Participation Prize (while supplies last)! Don't miss out—join the adventure!<br /><br /></p>
-          </div>
+      </div>
+      <div class="events" id="day-fri">
+        <h2 class="events__day">Friday, April 4th</h2>
+        <div class="event">
+          <h3 class="event__name">Activities Tent</h3>
+          <span class="event__time">11:00am – 7:00pm</span>
+          <span class="event__place">The Cut</span>
+          <p class="event__desc">Join Spring Carnival for a variety of fun activities at various tents at the center of CMU's greens!</p>
         </div>
-
-        <br class="spacer" />
-
-        <div class="row">
-          <div class="large-10 push-1 smalltype">
-            <h3>C# Performance</h3>
-            <h5>5:00pm - 7:00pm @ Legacy Plaza</h5>
-            <p>Get excited for CMU's largest singing organization to perform a variety of accapella numbers!<br /><br /></p>
-          </div>
+        <div class="event">
+          <h3 class="event__name">Accapella Show</h3>
+          <span class="event__time">11:00am – 1:00pm</span>
+          <span class="event__place">Kirr Commons</span>
+          <p class="event__desc">Get ready to be blown away by CMU's finest vocal talents at our annual A Cappella Showcase. Join us on Friday, April 4th, from 11:00 AM to 1:00 PM in Kirr Commons for an unforgettable performance featuring renowned singing groups: Soundbytes, Counterpoint, Joyful Noise, Treblemakers, Saans, and Originals.</p>
         </div>
-
-        <br class="spacer" />
-
-        <div class="row">
-          <div class="large-10 push-1 smalltype">
-            <h3>Tartans Got Talent</h3>
-            <h5>7:00pm - 9:00pm @ Legacy Plaza</h5>
-            <p>Prepare to be enthralled by a mesmerizing array of performances, including beatboxing, soul-stirring vocals, classical melodies, and dynamic dance routines. Join us for an unforgettable evening and witness the magic as these talented Tartans showcase their skills. Don't miss out on this extraordinary showcase of talent happening on Thursday 7-9pm in McConomy!<br /><br /></p>
-          </div>
+        <div class="event">
+          <h3 class="event__name">CMU Swing</h3>
+          <span class="event__time">2:00pm</span>
+          <span class="event__place">Kirr Commons</span>
+          <p class="event__desc">Come out and meet CMU's very own brass quintet playing a selection of favorites, such as Les Mis, Dream a Little Dream of Me, and others!</p>
         </div>
-
-        <br class="spacer" />
-
-        <div class="row">
-          <div class="large-10 large-centered columns">
-            <h2>Friday, April 4th:</h2><br />
-          </div>
+        <div class="event">
+          <h3 class="event__name">Dance Show</h3>
+          <span class="event__time">2:30pm – 4:00pm</span>
+          <span class="event__place">Wiegand</span>
+          <p class="event__desc">Get ready to groove at our Dance Showcase! Join us on Friday, April 4th, from 2:30 to 4:00 PM in Wiegand for a dynamic display of talent featuring CMU's top dance groups. Our lineup includes Ballroom Dance Club, CMU Street Styles, Tartan Salsa, CMU KPDC, and En Pointe. With a variety of styles and mesmerizing routines, this event promises to captivate audiences of all ages.</p>
         </div>
-
-        <div class="row">
-          <div class="large-10 push-1 smalltype">
-            <h3>Activities Tent</h3>
-            <h5>11:00am - 7:00pm @ The Cut</h5>
-            <p>Join Spring Carnival for a variety of fun activities at various tents at the center of CMU's greens!<br /><br /></p>
-          </div>
+      </div>
+      <div class="events" id="day-sat">
+        <h2 class="events__day">Saturday, April 5th</h2>
+        <div class="event">
+          <h3 class="event__name">Activities Tent</h3>
+          <span class="event__time">11:00am – 7:00pm</span>
+          <span class="event__place">The Cut</span>
+          <p class="event__desc">Join Spring Carnival for a variety of fun activities at various tents at the center of CMU's greens!</p>
         </div>
-
-        <br class="spacer" />
-
-        <div class="row">
-          <div class="large-10 push-1 smalltype">
-            <h3>Accapella Show</h3>
-            <h5>11:00am - 1:00pm @ Kirr Commons</h5>
-            <p>Get ready to be blown away by CMU's finest vocal talents at our annual A Cappella Showcase. Join us on Friday, April 4th, from 11:00 AM to 1:00 PM in Kirr Commons for an unforgettable performance featuring renowned singing groups: Soundbytes, Counterpoint, Joyful Noise, Treblemakers, Saans, and Originals.<br /><br /></p>
-          </div>
+        <div class="event">
+          <h3 class="event__name">Crepe Party</h3>
+          <span class="event__time">11:00am – 1:00pm</span>
+          <span class="event__place">General Motors Room, University Center 2nd Floor</span>
+          <p class="event__desc">Indulge in a sweet treat and mingle with fellow Tartans at our Crepe Party featuring Pgh Crepes! Come early to ensure you get a crepe while supplies last and make unforgettable memories with your friends. Don't miss out on this event—it's sure to be a spectacular time!</p>
         </div>
-
-        <br class="spacer" />
-
-        <div class="row">
-          <div class="large-10 push-1 smalltype">
-            <h3>CMU Swing</h3>
-            <h5>2:00pm @ Kirr Commons</h5>
-            <p>Come out and meet CMU's very own brass quintet playing a selection of favorites, such as Les Mis, Dream a Little Dream of Me, and others!<br /><br /></p>
-          </div>
+        <div class="event">
+          <h3 class="event__name">Scavenger Hunt Winner Announcement</h3>
+          <span class="event__time">12:00pm</span>
+          <span class="event__place">Activities Tent</span>
+          <p class="event__desc">Join us on a as we announce the winners of the Spring Carnival Scavenger Hunt!</p>
         </div>
-
-        <br class="spacer" />
-
-        <div class="row">
-          <div class="large-10 push-1 smalltype">
-            <h3>Dance Show</h3>
-            <h5>2:30pm - 4:00pm @ Wiegand</h5>
-            <p>Get ready to groove at our Dance Showcase! Join us on Friday, April 4th, from 2:30 to 4:00 PM in Wiegand for a dynamic display of talent featuring CMU's top dance groups. Our lineup includes Ballroom Dance Club, CMU Street Styles, Tartan Salsa, CMU KPDC, and En Pointe. With a variety of styles and mesmerizing routines, this event promises to captivate audiences of all ages.<br /><br /></p>
-          </div>
+        <div class="event">
+          <h3 class="event__name">Tartan Tuba</h3>
+          <span class="event__time">2:00pm</span>
+          <span class="event__place">McConomy Auditorium</span>
+          <p class="event__desc">Carnegie Mellon's own tuba and euphonium ensemble will be performing for Carnival attendees!</p>
         </div>
-
-        <br class="spacer" />
-
-        <div class="row">
-          <div class="large-10 large-centered columns">
-            <h2>Saturday, April 5th:</h2><br />
-          </div>
+        <div class="event">
+          <h3 class="event__name">Costume Dog Party</h3>
+          <span class="event__time">3:00pm – 4:00pm</span>
+          <span class="event__place">Doghouses outside the University Center</span>
+          <p class="event__desc">Get ready for some tail-wagging fun at our Dog Costume Contest, where faculty and students can dress up their adorable pups for a chance to win a basket of delicious dog treats. Get ready to unleash the excitement!</p>
         </div>
-
-        <div class="row">
-          <div class="large-10 push-1 smalltype">
-            <h3>Activities Tent</h3>
-            <h5>11:00am - 7:00pm @ The Cut</h5>
-            <p>Join Spring Carnival for a variety of fun activities at various tents at the center of CMU's greens!<br /><br /></p>
-          </div>
+        <div class="event">
+          <h3 class="event__name">Booth and Buggy Awards</h3>
+          <span class="event__time">4:30pm – 5:45pm</span>
+          <span class="event__place">Wiegand Gym</span>
+          <p class="event__desc">After all of the excitement of booth and buggy during Carnival, join us to celebrate the best booths and buggy teams in our annual awards ceremony!</p>
         </div>
+      </div>
+    </section>
+  </main>
 
-        <br class="spacer" />
+  <!--#include virtual="html/footer.html" -->
+  <!--#include virtual="html/script.html" -->
+  <script src="js/carnival-ui.js"></script>
+</body>
 
-        <div class="row">
-          <div class="large-10 push-1 smalltype">
-            <h3>Crepe Party</h3>
-            <h5>11:00am - 1:00pm @ General Motors Room, University Center 2nd Floor</h5>
-            <p>Indulge in a sweet treat and mingle with fellow Tartans at our Crepe Party featuring Pgh Crepes! Come early to ensure you get a crepe while supplies last and make unforgettable memories with your friends. Don't miss out on this event—it's sure to be a spectacular time!<br /><br /></p>
-          </div>
-        </div>
-
-        <br class="spacer" />
-
-        <div class="row">
-          <div class="large-10 push-1 smalltype">
-            <h3>Scavenger Hunt Winner Announcement</h3>
-            <h5>12:00pm @ Activities Tent</h5>
-            <p>Join us on a as we announce the winners of the Spring Carnival Scavenger Hunt!<br /><br /></p>
-          </div>
-        </div>
-
-        <br class="spacer" />
-
-        <div class="row">
-          <div class="large-10 push-1 smalltype">
-            <h3>Tartan Tuba</h3>
-            <h5>2:00pm @ McConomy Auditorium</h5>
-            <p>Carnegie Mellon's own tuba and euphonium ensemble will be performing for Carnival attendees!<br /><br /></p>
-          </div>
-        </div>
-
-        <br class="spacer" />
-
-        <div class="row">
-          <div class="large-10 push-1 smalltype">
-            <h3>Costume Dog Party</h3>
-            <h5>3:00pm - 4:00pm @ Doghouses outside the University Center</h5>
-            <p>Get ready for some tail-wagging fun at our Dog Costume Contest, where faculty and students can dress up their adorable pups for a chance to win a basket of delicious dog treats. Get ready to unleash the excitement!<br /><br /></p>
-          </div>
-        </div>
-
-        <br class="spacer" />
-
-        <br class="spacer" />
-
-        <div class="row">
-          <div class="large-10 push-1 smalltype">
-            <h3>Booth and Buggy Awards</h3>
-            <h5>4:30pm - 5:45pm @ Wiegand Gym</h5>
-            <p>After all of the excitement of booth and buggy during Carnival, join us to celebrate the best booths and buggy teams in our annual awards ceremony!<br /><br /></p>
-          </div>
-        </div>
-            
-        <br class="spacer" />
-    
-        <br class="largespacer" />
-      </article>
-
-      <!--#include virtual="html/footer.html" -->
-    </div><!-- end all-->
-           
-    <!--#include virtual="html/script.html" -->
-    <script>$("#nav-schedule").addClass("active");</script>
-    <script>$("#nav-full-schedule").addClass("active");</script>
-  </body>
 </html>

@@ -1,171 +1,234 @@
 <!doctype html>
-<html class="no-js" lang="en">
+<html lang="en">
 
 <head>
   <title>Carnegie Mellon Spring Carnival</title>
   <!--#include virtual="html/head.html" -->
+  <link rel="stylesheet" href="css/home.css" />
 </head>
 
-<body>
+<body class="home">
   <!--#include virtual="html/google-tag-manager.html" -->
+  <!--#include virtual="html/header.html" -->
 
-  <!-- Animation on page load-->
-  <div id="animation">
-    <div class="logo">
-      <a href="/"><img src="img/logo_white.png" width="850" alt="Carnegie Mellon Spring Carnival logo" /></a>
-    </div>
-    <div class="panel" id="panel1"></div>
-    <div class="panel" id="panel2"></div>
-    <div class="panel" id="panel3"></div>
-    <div class="panel" id="panel4"></div>
-    <div class="panel" id="panel5"></div>
-    <div class="panel" id="panel6"></div>
-    <div class="panel" id="panel7"></div>
-    <div class="panel" id="panel8"></div>
-    <div class="panel" id="panel9"></div>
-    <div class="panel" id="panel10"></div>
-  </div> <!-- end animation-->
-
-  <div id="all">
-    <header class="row header home">
-      <!--#include virtual="html/header.html" -->
-    </header>
-
-    <!-- Old Decoration (Arcade) -->
-   <div id="decoration" style="display:flex; position:absolute; left:30px; top:350px;z-index:0;transform: rotate(-10deg);" >
-      <img class="decor" style="width:300px;" src="img/website_deco_abbyx.png"/>
-    </div>
-    <div id="decoration" style="display:flex; position:absolute; left:-20px; top:650px;z-index:0;transform: rotate(-10deg);" >
-      <img class="decor" style="width:300px;" src="img/website_deco_abbyx4.png"/>
-    </div>
-    <div id="decoration" style="display:flex; position:absolute; right:40px; top:650px;z-index:0;transform: rotate(5deg);" >
-      <img class="decor" style="width:200px;" src="img/website_deco_abbyx3.png"/>
-    </div>
-    <div id="decoration" style="display:flex; position:absolute; right:50px; top:350px;z-index:0;transform: rotate(5deg);" >
-      <img class="decor" style="width:300px;" src="img/website_deco_abbyx2.png"/>
-    </div>
+  <!-- Hero: 3D marquee sign (js/carnival-scene.js, started by js/carnival-ui.js).
+       .hero--static shows a plain red title until the scene is running, and
+       stays if WebGL or the script is unavailable. -->
+  <section class="hero hero--static on-red" aria-labelledby="hero-title">
     <!--#include virtual="html/navigation.html" -->
 
-    <article class="main">
-       <!-- <div class="show-for-small-only">
-          <p class="panel">
-              Checkout this year's <a href="https://youtu.be/xiNpa-VRiuw">Promo Video</a>!
-          </p>
-        </div>  -->
+    <canvas id="carnival-canvas" role="img" aria-label="3D marquee sign spelling Spring Carnival in white letters, ringed by chasing lights, with a Ferris wheel, a striped tent, a racing buggy and dice on a checkered board"></canvas>
+    <h1 id="hero-title" class="sr-only">Carnegie Mellon Spring Carnival 2027</h1>
+    <p class="hero__static" aria-hidden="true"><span>Spring</span><span>Carnival</span></p>
 
-      <!-- <div class="show-for-medium-up">
-          <p class="panel">
-              Checkout this year's <a href="https://youtu.be/xiNpa-VRiuw">Promo Video</a>!
-          </p>
-        </div> -->
+    <div class="sticker ticket hero__ticket lift">
+      <div class="ticket__body">
+        <span class="display ticket__kicker">Admit all</span>
+        <span class="display ticket__date">Apr 15–17</span>
+        <span class="ticket__where">Carnegie Mellon · 2027</span>
+      </div>
+      <div class="ticket__stub">No. 2027</div>
+    </div>
 
+    <div class="badge hero__badge">
+      <svg class="spin" viewBox="0 0 150 150" aria-hidden="true" focusable="false"><defs><path id="badge-ring" d="M75 75 m-56 0 a56 56 0 1 1 112 0 a56 56 0 1 1 -112 0"/></defs><circle cx="75" cy="75" r="72" fill="#fff" stroke="#1B1B1F" stroke-width="3"/><text font-family="Bungee, sans-serif" font-size="14" fill="#C41230"><textPath href="#badge-ring" textLength="346" lengthAdjust="spacing">Board games • 2027 theme • </textPath></text></svg>
+      <div class="badge__center"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true" focusable="false"><rect x="3" y="3" width="38" height="38" rx="9" fill="#C41230"/><circle cx="13" cy="13" r="3.5" fill="#fff"/><circle cx="31" cy="13" r="3.5" fill="#fff"/><circle cx="22" cy="22" r="3.5" fill="#fff"/><circle cx="13" cy="31" r="3.5" fill="#fff"/><circle cx="31" cy="31" r="3.5" fill="#fff"/></svg></div>
+    </div>
 
-      <div class="row">
-        <div class="large-10 large-centered columns">
-          <h1>
-            <center><b>Spring Carnival</b></center>
-          </h1>
-          <br>
-          <p>Carnegie Mellon's Spring Carnival is three days of amusement
-            park rides, adventures in booths, unhealthy snacks, buggy races, and more! </p>
-            <p>Join us <strong>April 15-17, 2027</strong> as we celebrate over 100 years of fun, laughter,
-            booth, buggy, and all things Tartan! </p>
+    <p class="hero__hint">Hover the letters · click them · click anywhere for confetti</p>
+
+    <button type="button" class="sticker hero__roll lift" id="roll-btn">
+      <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#C41230" stroke-width="2.2" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1.2" fill="#C41230"/><circle cx="15.5" cy="15.5" r="1.2" fill="#C41230"/><circle cx="12" cy="12" r="1.2" fill="#C41230"/></svg>
+      Roll the dice
+    </button>
+
+    <div class="sticker hero__countdown bob">
+      <span class="display hero__countdown-label">Midway opens in</span>
+      <div class="countdown">
+        <div class="countdown__unit"><span class="countdown__num" id="cd-days">–</span><span class="countdown__label">Days</span></div>
+        <div class="countdown__unit"><span class="countdown__num" id="cd-hours">–</span><span class="countdown__label">Hrs</span></div>
+        <div class="countdown__unit"><span class="countdown__num" id="cd-mins">–</span><span class="countdown__label">Min</span></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="tapes" aria-hidden="true">
+    <div class="tape tape--back"><div class="tape-track"><span>Booth ★ Buggy ★ Mobot ★ Rides ★ Booth ★ Buggy ★ Mobot ★ Rides ★</span><span>Booth ★ Buggy ★ Mobot ★ Rides ★ Booth ★ Buggy ★ Mobot ★ Rides ★</span></div></div>
+    <div class="tape tape--front"><div class="tape-track"><span>Spring Carnival ● April 15–17, 2027 ● Board Games ● Spring Carnival ● April 15–17, 2027 ● Board Games ●</span><span>Spring Carnival ● April 15–17, 2027 ● Board Games ● Spring Carnival ● April 15–17, 2027 ● Board Games ●</span></div></div>
+  </div>
+
+  <main id="main" class="wrap home-main">
+
+    <!-- Welcome -->
+    <section class="intro" aria-labelledby="intro-title">
+      <h2 class="h2" id="intro-title">Over 100 years of fun</h2>
+      <div class="intro__text">
+        <p class="intro__lede">Carnegie Mellon's Spring Carnival is three days of amusement park rides, adventures in booths, unhealthy snacks, buggy races, and more!</p>
+        <p>Join us <strong>April 15–17, 2027</strong> as we celebrate over 100 years of fun, laughter, booth, buggy, and all things Tartan!</p>
+      </div>
+    </section>
+
+    <!-- 01 Traditions -->
+    <section class="traditions" aria-labelledby="traditions-title">
+      <div class="fan" id="fan">
+        <button type="button" class="card lift" aria-pressed="true"><span class="card__corner" aria-hidden="true">B</span><span class="card__big" aria-hidden="true">B</span><span class="card__title">Booth</span></button>
+        <button type="button" class="card lift" aria-pressed="false"><span class="card__corner" aria-hidden="true">S</span><span class="card__big" aria-hidden="true">S</span><span class="card__title">Buggy</span></button>
+        <button type="button" class="card lift" aria-pressed="false"><span class="card__corner" aria-hidden="true">M</span><span class="card__big" aria-hidden="true">M</span><span class="card__title">Mobot</span></button>
+      </div>
+      <div class="picks" aria-live="polite">
+        <h2 class="eyebrow" id="traditions-title">01 · Traditions · Pick a card</h2>
+        <div class="pick">
+          <h3 class="h2">Booth</h3>
+          <p>Booth is one of the biggest showpieces of Spring Carnival. Student organizations build multi-story structures around our chosen theme, with interactive games and elaborate decorations, on Midway at the College of Fine Arts parking lot. Admission is free to see booths!</p>
+          <a class="pick__link" href="booth.shtml">Explore the booths →</a>
+        </div>
+        <div class="pick">
+          <h3 class="h2">Buggy</h3>
+          <p>Buggy, also known as Sweepstakes, is a competition where Greek and independent organizations race their buggies: small, low, aerodynamic vehicles powered only by gravity and human pushers. At its fastest, a buggy can reach speeds up to 35 miles per hour.</p>
+          <a class="pick__link" href="buggy.shtml">Learn about Buggy →</a>
+        </div>
+        <div class="pick">
+          <h3 class="h2">Mobot</h3>
+          <p>Mobot is Carnegie Mellon's beloved abbreviation of mobile robots. Participants race the "MObile roBOTs" they have built along a slalom-type course on the paved walk in front of Wean Hall.</p>
+          <a class="pick__link" href="mobot.shtml">Meet the Mobots →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 Theme -->
+    <section class="theme on-red" aria-labelledby="theme-title">
+      <div class="theme__text">
+        <img class="theme__logo" src="img/theme2627.png" width="1466" height="787" alt="Board Games, the Spring Carnival 2027 theme logo, with a game pawn, a die and a playing card showing a Scottie dog">
+        <p class="eyebrow">02 · The 2027 theme</p>
+        <h2 class="theme__title" id="theme-title">Board Games</h2>
+        <p>Roll the dice and claim your spot on the board at this year's CMU Spring Carnival, where <strong>Board Games</strong> meet campus spirit! Join us for a playful celebration filled with friendly competition, from carnival games to board game–themed booths. Immerse yourself in classics old and new, whether you prefer strategy or luck, trading or racing to the finish, building empires or solving mysteries. Any board game or game component goes, from tiles and tokens to spinners and game pieces. Come celebrate spring with us and make your move at Spring Carnival 2027!</p>
+        <p class="theme__credit">Theme logo designed by Suhl Hong.</p>
+        <div class="button-row">
+          <a class="pill pill--white lift" href="designer.shtml">Meet the designer</a>
+          <a class="pill pill--ghost-white lift" href="pastThemes.shtml">Past themes</a>
+        </div>
+      </div>
+      <!-- Wheel slices: the labels are read from the <text> elements, so edit them here only. -->
+      <div class="wheel">
+        <div class="wheel__stage">
+          <svg class="wheel__svg" id="wheel-svg" viewBox="0 0 360 360" aria-hidden="true" focusable="false"><circle cx="180" cy="180" r="178" fill="#1B1B1F"/><path d="M180 180 L94.0 31.0 A172 172 0 0 1 266.0 31.0 Z" fill="#C41230" stroke="#1B1B1F" stroke-width="3"></path><text x="180" y="62" transform="rotate(0 180 180)" text-anchor="middle" font-family="Bungee, sans-serif" font-size="20" fill="#FFFFFF">BOOTH</text><path d="M180 180 L266.0 31.0 A172 172 0 0 1 352.0 180.0 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3"></path><text x="180" y="62" transform="rotate(60 180 180)" text-anchor="middle" font-family="Bungee, sans-serif" font-size="20" fill="#C41230">BUGGY</text><path d="M180 180 L352.0 180.0 A172 172 0 0 1 266.0 329.0 Z" fill="#C41230" stroke="#1B1B1F" stroke-width="3"></path><text x="180" y="62" transform="rotate(120 180 180)" text-anchor="middle" font-family="Bungee, sans-serif" font-size="20" fill="#FFFFFF">MOBOT</text><path d="M180 180 L266.0 329.0 A172 172 0 0 1 94.0 329.0 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3"></path><text x="180" y="62" transform="rotate(180 180 180)" text-anchor="middle" font-family="Bungee, sans-serif" font-size="20" fill="#C41230">RIDES</text><path d="M180 180 L94.0 329.0 A172 172 0 0 1 8.0 180.0 Z" fill="#C41230" stroke="#1B1B1F" stroke-width="3"></path><text x="180" y="62" transform="rotate(240 180 180)" text-anchor="middle" font-family="Bungee, sans-serif" font-size="20" fill="#FFFFFF">FOOD</text><path d="M180 180 L8.0 180.0 A172 172 0 0 1 94.0 31.0 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3"></path><text x="180" y="62" transform="rotate(300 180 180)" text-anchor="middle" font-family="Bungee, sans-serif" font-size="20" fill="#C41230">CONCERT</text><circle cx="180" cy="180" r="30" fill="#fff" stroke="#1B1B1F" stroke-width="3"/><circle cx="180" cy="180" r="10" fill="#C41230"/></svg>
+          <svg class="wheel__pointer" width="44" height="50" viewBox="0 0 44 50" aria-hidden="true" focusable="false"><path d="M4 4 H40 L22 46 Z" fill="#fff" stroke="#1B1B1F" stroke-width="3" stroke-linejoin="round"/></svg>
+        </div>
+        <button type="button" class="pill pill--white lift wheel__button" id="spin-btn">Spin the wheel</button>
+        <p class="wheel__result" id="wheel-result" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- 03 Schedule. Times come from the Buggy, Mobot and Booth pages. -->
+    <section class="schedule" aria-labelledby="schedule-title">
+      <div class="row-between">
+        <div class="stack-sm">
+          <p class="eyebrow">03 · Schedule</p>
+          <h2 class="h2" id="schedule-title">Pick your day</h2>
+        </div>
+        <div class="button-row">
+          <a class="pill pill--ghost-red lift" href="downtime.shtml">Booth status</a>
+          <a class="pill pill--red lift" href="https://web.cvent.com/event/61f1dc48-6f4b-4c65-bc57-d9470b510f81/websitePage:645d57e4-75eb-4769-b2c0-f201a0bfc6ce">Full schedule</a>
         </div>
       </div>
 
-      <br class="spacer" />
-
-      <!-- Home image slideshow -->
-      <div class="row">
-        <div class="large-11 large-centered columns">
-          <div class="slickslider">
-            <div><img class="border" src="img/home/slides/home1.jpg" /></div>
-            <div><img class="border" src="img/home/slides/home2.jpg" /></div>
-            <div><img class="border" src="img/home/slides/home3.jpg" /></div>
-            <div><img class="border" src="img/home/slides/home4.jpg" /></div>
-            <div><img class="border" src="img/home/slides/home5.jpg" /></div>
-            <div><img class="border" src="img/home/slides/home6.jpg" /></div>
-            <div><img class="border" src="img/home/slides/home7.jpg" /></div>
-            <div><img class="border" src="img/home/slides/home8.jpg" /></div>
-            <div><img class="border" src="img/home/slides/home9.jpg" /></div>
-            <div><img class="border" src="img/home/slides/home10.jpg" /></div>
-            <div><img class="border" src="img/home/slides/home11.jpg" /></div>
-            <div><img class="border" src="img/home/slides/home12.jpg" /></div>
-            <div><img class="border" src="img/home/slides/home13.jpg" /></div>
-          </div>
-          <span class="title">Carnegie Mellon's oldest tradition is a favorite of students, alumni, faculty, and
-            staff!</span>
-        </div>
+      <div class="days" id="days" hidden>
+        <button type="button" class="day" id="day-tab-thu" aria-controls="day-thu"><span class="day__name">Thu</span><span class="day__date">April 15</span></button>
+        <button type="button" class="day" id="day-tab-fri" aria-controls="day-fri"><span class="day__name">Fri</span><span class="day__date">April 16</span></button>
+        <button type="button" class="day" id="day-tab-sat" aria-controls="day-sat"><span class="day__name">Sat</span><span class="day__date">April 17</span></button>
       </div>
 
-      <br class="spacer" />
+      <div class="events" id="day-thu">
+        <h3 class="events__day">Thursday, April 15</h3>
+        <div class="event"><span class="event__time">3pm</span><span class="event__name">Midway Opening Ceremony</span><span class="event__place">Midway, College of Fine Arts parking lot</span></div>
+        <p class="events__note">Booths open to the public on Thursday afternoon.</p>
+      </div>
+      <div class="events" id="day-fri">
+        <h3 class="events__day">Friday, April 16</h3>
+        <div class="event"><span class="event__time">8am–noon</span><span class="event__name">Buggy Preliminary Races</span><span class="event__place">Buggy course, Schenley Park</span></div>
+        <div class="event"><span class="event__time">Noon</span><span class="event__name">Mobot Races</span><span class="event__place">Walkway in front of Wean Hall</span></div>
+        <div class="event"><span class="event__time">3pm</span><span class="event__name">Mobot Award Ceremony</span><span class="event__place">Rashid Auditorium</span></div>
+      </div>
+      <div class="events" id="day-sat">
+        <h3 class="events__day">Saturday, April 17</h3>
+        <div class="event"><span class="event__time">8am</span><span class="event__name">Buggy Exhibition Races</span><span class="event__place">Buggy course, Schenley Park</span></div>
+        <div class="event"><span class="event__time">9am–noon</span><span class="event__name">Buggy Sweepstakes Final Races</span><span class="event__place">Buggy course, Schenley Park</span></div>
+      </div>
+      <p class="schedule__note">The AB concert and comedy show are on [DAY, TIME AND LOCATION]. See <a href="events.shtml">featured events</a>, or find every listing on the <a href="https://web.cvent.com/event/61f1dc48-6f4b-4c65-bc57-d9470b510f81/websitePage:645d57e4-75eb-4769-b2c0-f201a0bfc6ce">Cvent schedule</a>.</p>
+    </section>
 
-      <div class="row">
-        <div class="large-10 large-centered columns">
-          <p>Each year, Carnival is planned and executed by our own Spring
-            Carnival Committee. We love what we do. Alumni Association provides
-            us with access to our amazing alumni network and helps with scheduling,
-            and the Activities Board puts on our big events, such as the concert and
-            comedian. Buggy is held by Sweepstakes Committee. Carnival is the best
-            time of the year for us. Come see what we’re talking about!</p>
+    <!-- 04 Photos -->
+    <section class="photos" aria-labelledby="photos-title">
+      <div class="row-between">
+        <div class="stack-sm">
+          <p class="eyebrow">04 · Photos</p>
+          <h2 class="h2" id="photos-title">Carnegie Mellon's oldest tradition</h2>
+          <p class="photos__caption">A favorite of students, alumni, faculty, and staff!</p>
+        </div>
+        <div class="button-row" id="reel-controls" hidden>
+          <button type="button" class="pill pill--white reel__btn" id="reel-prev"><span aria-hidden="true">←</span><span class="sr-only">Previous photo</span></button>
+          <button type="button" class="pill pill--white reel__btn" id="reel-next"><span aria-hidden="true">→</span><span class="sr-only">Next photo</span></button>
         </div>
       </div>
+      <ul class="reel" id="reel-track" tabindex="0" aria-label="Spring Carnival photos, scrolls sideways">
+        <li><img src="img/home/slides/home1.jpg" width="933" height="450" loading="lazy" alt="A pipe band in kilts marches down Midway past painted booths"></li>
+        <li><img src="img/home/slides/home2.jpg" width="933" height="450" loading="lazy" alt="A Ferris wheel lit up in rainbow colors against the night sky"></li>
+        <li><img src="img/home/slides/home3.jpg" width="933" height="450" loading="lazy" alt="Three smiling students wearing colorful balloon-animal hats"></li>
+        <li><img src="img/home/slides/home4.jpg" width="933" height="450" loading="lazy" alt="A crowd at an outdoor concert stage lit with blue spotlights"></li>
+        <li><img src="img/home/slides/home5.jpg" width="933" height="450" loading="lazy" alt="A man in a suit and tie waves while speaking into a microphone outdoors"></li>
+        <li><img src="img/home/slides/home6.jpg" width="933" height="450" loading="lazy" alt="A smiling child sits in an orange tiger-striped buggy"></li>
+        <li><img src="img/home/slides/home7.jpg" width="933" height="450" loading="lazy" alt="A performer raises one arm on stage under bright colored lights"></li>
+        <li><img src="img/home/slides/home8.jpg" width="933" height="450" loading="lazy" alt="A comedian in a vest gestures at the audience while holding a microphone"></li>
+        <li><img src="img/home/slides/home9.jpg" width="933" height="450" loading="lazy" alt="A woman in a Carnegie Mellon alumni sweatshirt poses with two girls in CMU shirts"></li>
+        <li><img src="img/home/slides/home10.jpg" width="933" height="450" loading="lazy" alt="A performer in a plaid shirt and beanie sings into a microphone on stage"></li>
+        <li><img src="img/home/slides/home11.jpg" width="933" height="450" loading="lazy" alt="A packed audience in a tent leans forward with arms outstretched"></li>
+        <li><img src="img/home/slides/home12.jpg" width="931" height="450" loading="lazy" alt="Icona Pop performs under red and white stage lights with their name spelled out in lights behind them"></li>
+        <li><img src="img/home/slides/home13.jpg" width="933" height="450" loading="lazy" alt="Alumni, students, faculty and staff gather on the porch of a brick house hung with Spring Carnival Weekend welcome banners"></li>
+      </ul>
+    </section>
 
-      <br class="spacer" />
-      <br class="spacer" />
-      <br/>
+    <!-- 05 Midway camera and timelapse -->
+    <section class="midway-cam" aria-labelledby="cam-title">
+      <div class="stack-sm">
+        <p class="eyebrow">05 · Timelapse</p>
+        <h2 class="h2" id="cam-title">Watch the Midway rise</h2>
+      </div>
+      <div class="tv">
+        <div class="tv__screen">
+          <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M10 8l6 4-6 4z" fill="#fff"/></svg>
+          <p>See booths being built in real time on the Midway camera. The timelapse is posted after Carnival.</p>
+          <a class="pill pill--white lift" href="timelapse.shtml">Go to the Midway camera</a>
+        </div>
+        <div class="tv__tag" aria-hidden="true">Now showing</div>
+      </div>
+    </section>
 
-      <div class="row">
-        <div class="large-10 large-centered columns">
-          <h1>
-            <center><b>Carnival Theme 2027:</b></center>
-            <center><b>Board Games</b></center>
-          </h1>
-          <br class="spacer" />
-          <br class="spacer" />
-          <center><img src="img/theme2627.png" width="500" style="" /></center>
-          <br class="spacer" />
-          <br class="spacer" />
-          <p>Roll the dice and claim your spot on the board at this year’s CMU Spring Carnival,
-            where <strong>Board Games</strong> meet campus spirit! Join us for a playful celebration filled with
-            friendly competition, from carnival games to board game–themed booths. Immerse yourself
-            in classics old and new, whether you prefer strategy or luck, trading or racing to the finish,
-            building empires or solving mysteries. Any board game or game component goes, from tiles and
-            tokens to spinners and game pieces. Come celebrate spring with us and make your move at Spring
-            Carnival 2027!
-          </p>
+    <!-- 06 Who runs Carnival -->
+    <section class="committee" aria-labelledby="committee-title">
+      <div class="committee__text">
+        <p class="eyebrow">06 · Who runs Carnival</p>
+        <h2 class="h2" id="committee-title">The Spring Carnival Committee</h2>
+        <p>Each year, Carnival is planned and executed by our own Spring Carnival Committee. We love what we do. Alumni Association provides us with access to our amazing alumni network and helps with scheduling, and the Activities Board puts on our big events, such as the concert and comedian. Buggy is held by Sweepstakes Committee. Carnival is the best time of the year for us. Come see what we're talking about!</p>
+        <ul class="chips" aria-label="Partners">
+          <li class="chip">Alumni Association</li>
+          <li class="chip">Activities Board</li>
+          <li class="chip">Sweepstakes Committee</li>
+        </ul>
+        <a class="pill pill--red lift" href="committee.shtml">Meet the committee</a>
+      </div>
+      <div class="sticker ticket committee__funding">
+        <div class="ticket__body">
+          <a href="http://cmu.edu" target="_blank" rel="noopener"><img src="img/home/cmulogo.png" width="800" height="83" alt="Carnegie Mellon University (opens in a new tab)"></a>
+          <p>Carnegie Mellon's Spring Carnival is funded in part by your student activities fee!</p>
         </div>
       </div>
+    </section>
+  </main>
 
-      <br class="spacer" />
-      <br/>
-
-      <br class="largespacer" />
-
-      <div class="row">
-        <div class="large-12 large-centered columns" >
-          <p class="text-center plainfont" style="background-color: rgba(255, 255, 255,50%); border-radius: 25px;padding:1rem;">
-            <a href="http://cmu.edu" target="_blank"><img src="img/home/cmulogo.png" width="400"
-                alt="Carnegie Mellon University Logo" /></a>
-            <br />
-            Carnegie Mellon’s Spring Carnival is funded in part by your
-            student activities fee!
-          </p>
-        </div>
-      </div>
-      <br class="largespacer" />
-      <!-- Lower-Right Decoration (Cupcake) -->
-      <!-- <div id="decoration" style="display:flex; position:relative;" >
-        <img class="decor2" style="width:150px;" src="img/website_deco_cupcake.png"/>
-      </div> -->
-
-  </div><!-- end all-->
   <!--#include virtual="html/footer.html" -->
 
   <!--#include virtual="html/script.html" -->
-  <script src="js/jquery.cookie.js"></script>
-  <script src="js/animation.js"></script>
-  <script>$("#nav-home").addClass("active");</script>
+  <script src="js/carnival-ui.js"></script>
 </body>
 
 </html>

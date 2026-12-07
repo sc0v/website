@@ -1,71 +1,69 @@
 <!doctype html>
-<html class="no-js" lang="en">
+<html lang="en">
 
 <head>
   <title>Mobot - Carnegie Mellon Spring Carnival</title>
   <!--#include virtual="html/head.html" -->
+  <link rel="stylesheet" href="css/inner.css" />
 </head>
 
 <body>
   <!--#include virtual="html/google-tag-manager.html" -->
+  <!--#include virtual="html/header.html" -->
 
-  <div id="all">
-    <header class="row header mobot">
-      <!--#include virtual="html/header.html" -->
-    </header>
-
+  <header class="page-hero on-red">
     <!--#include virtual="html/navigation.html" -->
-
-    <article class="main">
-      <div class="row">
-        <div class="large-10 large-centered columns">
-          <h1>
-            <center><b>Mobot</b></center>
-          </h1>
-          <br>
-          <p>Mobot is Carnegie Mellon’s beloved abbreviation of mobile robots. Participants will race the "MObile
-            roBOTs" they have built along a slalom-type
-            course on the paved walk in front of Wean Hall. For a complete background, registration information, and a
-            more detailed schedule, please visit the official <a href="http://www.cs.cmu.edu/mobot/index.html"
-              target="_blank">Mobot website</a>.</p>
-          <br>
-        </div>
+    <div class="wrap page-hero__inner">
+      <div class="page-hero__text">
+        <p class="eyebrow">Traditions</p>
+        <h1 class="page-hero__title">Mobot</h1>
+        <p class="page-hero__lede">Mobot is Carnegie Mellon’s beloved abbreviation of mobile robots. Participants will race the "MObile roBOTs" they have built along a slalom-type course on the paved walk in front of Wean Hall. For a complete background, registration information, and a more detailed schedule, please visit the official <a href="http://www.cs.cmu.edu/mobot/index.html" target="_blank" rel="noopener">Mobot website<span class="sr-only"> (opens in a new tab)</span></a>.</p>
       </div>
-
-      <!-- Mobot image slideshow -->
-      <div class="row">
-        <div class="large-11 large-centered columns">
-          <div class="slickslider">
-            <div><img class="border" src="img/mobot/slides/mobot1.jpg" /></div>
-            <div><img class="border" src="img/mobot/slides/mobot2.jpg" /></div>
-            <div><img class="border" src="img/mobot/slides/mobot3.jpg" /></div>
-            <div><img class="border" src="img/mobot/slides/mobot4.jpg" /></div>
-            <div><img class="border" src="img/mobot/slides/mobot5.jpg" /></div>
-            <div><img class="border" src="img/mobot/slides/mobot6.jpg" /></div>
-          </div>
-          <span class="title">10+ teams of Carnegie Mellon students compete for over $2000 in prizes!</span>
-        </div>
+      <div class="page-hero__cards" aria-hidden="true">
+        <div class="card"><span class="card__corner">S</span><span class="card__big">S</span><span class="card__title">Buggy</span></div>
+        <div class="card"><span class="card__corner">M</span><span class="card__big">M</span><span class="card__title">Mobot</span></div>
       </div>
+    </div>
+  </header>
 
-      <br class="spacer" />
+  <div class="tapes" aria-hidden="true">
+    <div class="tape tape--back"><div class="tape-track"><span>Mobile ★ Robots ★ Slalom ★ Wean Hall ★ Mobile ★ Robots ★ Slalom ★ Wean Hall ★</span><span>Mobile ★ Robots ★ Slalom ★ Wean Hall ★ Mobile ★ Robots ★ Slalom ★ Wean Hall ★</span></div></div>
+    <div class="tape tape--front"><div class="tape-track"><span>Mobot ● Spring Carnival ● Mobot ● Spring Carnival ● Mobot ● Spring Carnival ●</span><span>Mobot ● Spring Carnival ● Mobot ● Spring Carnival ● Mobot ● Spring Carnival ●</span></div></div>
+  </div>
 
-      <div class="row">
-        <div class="large-10 large-centered columns">
-          <p>The Mobot races will take place Friday at noon on the walkway course in front of Wean Hall with the award
-            ceremony following at 3pm in Rashid Auditorium. Join us for an afternoon event of technological excitement
-            and see what our students create!</p>
-        </div>
+  <main id="main" class="wrap page">
+
+    <figure class="gallery">
+      <ul class="photo-grid">
+        <li><img src="img/mobot/slides/mobot1.jpg" width="1000" height="667" alt="A small wheeled robot follows a painted white line through a gate flagged 6" /></li>
+        <li><img src="img/mobot/slides/mobot2.jpg" width="1000" height="667" alt="A tracked robot rolls through the gate flagged 4 on the Mobot course" loading="lazy" /></li>
+        <li><img src="img/mobot/slides/mobot3.jpg" width="1000" height="667" alt="A student works at a laptop beside a robot car numbered 63 on a checkered table" loading="lazy" /></li>
+        <li><img src="img/mobot/slides/mobot4.jpg" width="1000" height="667" alt="Pit Row tables on the lawn, with Hamerschlag Hall and the Cathedral of Learning behind" loading="lazy" /></li>
+        <li><img src="img/mobot/slides/mobot5.jpg" width="1000" height="667" alt="Spectators behind a rope watch a robot car set off from the start line" loading="lazy" /></li>
+        <li><img src="img/mobot/slides/mobot6.jpg" width="1000" height="667" alt="Mobot competitors line up on the course holding their robots" loading="lazy" /></li>
+      </ul>
+      <figcaption>10+ teams of Carnegie Mellon students compete for over $2000 in prizes!</figcaption>
+    </figure>
+
+    <section class="callout on-red" aria-labelledby="when-title">
+      <div class="callout__text">
+        <h2 id="when-title">Race day</h2>
+        <p>The Mobot races will take place Friday at noon on the walkway course in front of Wean Hall with the award ceremony following at 3pm in Rashid Auditorium. Join us for an afternoon event of technological excitement and see what our students create!</p>
       </div>
+      <a class="pill pill--white lift" href="http://www.cs.cmu.edu/mobot/index.html" target="_blank" rel="noopener">Mobot website ↗<span class="sr-only"> (opens in a new tab)</span></a>
+    </section>
 
-      <br class="largespacer" />
-    </article>
+    <nav class="more" aria-labelledby="more-title">
+      <h2 class="eyebrow" id="more-title">More traditions</h2>
+      <div class="more-cards">
+        <a class="card lift" href="booth.shtml"><span class="card__corner" aria-hidden="true">B</span><span class="card__big" aria-hidden="true">B</span><span class="card__title">Booth</span></a>
+        <a class="card lift" href="buggy.shtml"><span class="card__corner" aria-hidden="true">S</span><span class="card__big" aria-hidden="true">S</span><span class="card__title">Buggy</span></a>
+      </div>
+    </nav>
+  </main>
 
-    <!--#include virtual="html/footer.html" -->
-  </div><!-- end all-->
-
+  <!--#include virtual="html/footer.html" -->
   <!--#include virtual="html/script.html" -->
-  <script>$("#nav-traditions").addClass("active");</script>
-  <script>$("#nav-mobot").addClass("active");</script>
 </body>
 
 </html>

@@ -1,49 +1,52 @@
 <!doctype html>
-<html class="no-js" lang="en">
+<html lang="en">
 
 <head>
   <title>Timelapse - Carnegie Mellon Spring Carnival</title>
   <!--#include virtual="html/head.html" -->
+  <link rel="stylesheet" href="css/inner.css" />
 </head>
 
 <body>
   <!--#include virtual="html/google-tag-manager.html" -->
+  <!--#include virtual="html/header.html" -->
 
-  <div id="all">
-    <header class="row header webcam">
-      <!--#include virtual="html/header.html" -->
-    </header>
-
+  <header class="page-hero on-red">
     <!--#include virtual="html/navigation.html" -->
-
-
-    <br />
-
-    <article class="main">
-      <div class="row">
-        <div class="large-10 large-centered columns">
-          <p>Watch the 2025 midway cam and see booths being built in real-time. Timelapse will be posted after the completion of Carnival. </p>
-        </div>
+    <div class="wrap page-hero__inner">
+      <div class="page-hero__text">
+        <p class="eyebrow">Midway camera</p>
+        <h1 class="page-hero__title">Timelapse</h1>
+        <p class="page-hero__lede">Watch the 2025 midway cam and see booths being built in real-time. Timelapse will be posted after the completion of Carnival.</p>
       </div>
+    </div>
+  </header>
 
+  <div class="tapes" aria-hidden="true">
+    <div class="tape tape--back"><div class="tape-track"><span>Walls ★ Stairs ★ Paint ★ Lights ★ Walls ★ Stairs ★ Paint ★ Lights ★</span><span>Walls ★ Stairs ★ Paint ★ Lights ★ Walls ★ Stairs ★ Paint ★ Lights ★</span></div></div>
+    <div class="tape tape--front"><div class="tape-track"><span>Midway cam ● Live ● Midway cam ● Live ● Midway cam ● Live ●</span><span>Midway cam ● Live ● Midway cam ● Live ● Midway cam ● Live ●</span></div></div>
+  </div>
 
-      <br />
-
-      <div class="row">
-        <div class="large-11 large-centered columns">
-          <div class="flex-video widescreen" style="padding-top: 0">
-	    <iframe width="896" height="504" src="https://www.youtube.com/embed/live_stream?channel=UCU9POVg8y6XmdT_seh6nHDA" title="Spring Carnival 2025 Midway Camera" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-          </div>
-          <br />
-         <span class="title">Live 2025 Midway Camera Here!</span>
-        </div>
+  <main id="main" class="wrap page">
+    <figure class="tv tv--video">
+      <div class="tv__screen tv__screen--video">
+        <iframe width="896" height="504" src="https://www.youtube.com/embed/live_stream?channel=UCU9POVg8y6XmdT_seh6nHDA" title="Spring Carnival 2025 Midway Camera" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
       </div>
+      <div class="tv__tag" aria-hidden="true">Live</div>
+      <figcaption class="tv__caption">Live 2025 Midway Camera Here!</figcaption>
+    </figure>
 
-    <!--#include virtual="html/footer.html" -->
-  </div><!-- end all-->
+    <section class="callout on-red" aria-labelledby="booth-cta">
+      <div class="callout__text">
+        <h2 id="booth-cta">What are they building?</h2>
+        <p>See last year's booth organizations, their themes and the winners.</p>
+      </div>
+      <a class="pill pill--white lift" href="booth.shtml">Explore the booths</a>
+    </section>
+  </main>
 
+  <!--#include virtual="html/footer.html" -->
   <!--#include virtual="html/script.html" -->
-  <script>$("#nav-timelapse").addClass("active");</script>
 </body>
 
 </html>

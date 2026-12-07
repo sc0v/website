@@ -1,0 +1,204 @@
+/* ==========================================================================
+   Homepage (index.shtml) only. Shared tokens and components are in
+   carnival.css; this file places them and styles the homepage sections.
+   ========================================================================== */
+
+.home-main { display: flex; flex-direction: column; gap: 120px; padding-top: 40px; }
+
+/* --------------------------------------------------------------------------
+   Hero
+   -------------------------------------------------------------------------- */
+.hero { position: relative; height: 860px; min-height: 640px; background: var(--red); }
+.hero canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
+
+/* Shown until the 3D scene runs, and kept if it can't */
+.hero__static { display: none; }
+.hero--static canvas, .hero--static .hero__hint, .hero--static .hero__roll { display: none; }
+.hero--static .hero__static {
+  position: absolute; inset: 0;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  margin: 0; padding-top: 40px;
+  color: var(--white);
+  font-family: var(--font-shade); font-size: clamp(56px, 14vw, 150px); line-height: .95;
+  text-align: center;
+  text-shadow: 6px 6px 0 var(--red-deep);
+}
+
+.hero__ticket { top: 128px; left: 4%; transform: rotate(-8deg); }
+.ticket__kicker { font-size: 13px; color: var(--red-deep); }
+.ticket__date { font-size: 26px; line-height: 1.1; color: var(--red); }
+.ticket__where { font-size: 14px; font-weight: 500; }
+
+.hero__badge { position: absolute; top: 118px; right: 4%; z-index: 5; }
+
+.hero__hint {
+  position: absolute; left: 50%; bottom: 150px; z-index: 4;
+  transform: translateX(-50%);
+  max-width: 86%;
+  margin: 0; padding: 10px 18px;
+  background: var(--ink); color: var(--white);
+  border-radius: 999px;
+  font-size: 15px; font-weight: 500;
+  text-align: center;
+  pointer-events: none;
+}
+
+.hero__roll {
+  right: 6%; bottom: 110px;
+  width: 132px; height: 132px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
+  padding: 0 18px;
+  border-radius: 50%;
+  box-shadow: var(--shadow-red);
+  transform: rotate(-8deg);
+  color: var(--red);
+  font-family: var(--font-display); font-size: 15px; line-height: 1.1; text-align: center;
+  cursor: pointer;
+}
+
+.hero__countdown {
+  left: 6%; bottom: -58px; z-index: 8;
+  display: flex; flex-direction: column; gap: 8px;
+  padding: 14px 18px;
+  border-radius: 18px;
+  box-shadow: var(--shadow-ink);
+  transform: rotate(3deg);
+}
+.hero__countdown-label { font-size: 13px; color: var(--red-deep); }
+.countdown { display: flex; gap: 14px; }
+.countdown__unit { display: flex; flex-direction: column; align-items: center; }
+.countdown__num { font-family: var(--font-display); font-size: 34px; line-height: 1; color: var(--red); }
+.countdown__label { font-size: 12px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+
+/* --------------------------------------------------------------------------
+   Welcome
+   -------------------------------------------------------------------------- */
+.intro { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 24px 64px; }
+.intro .h2 { flex: 1 1 360px; }
+.intro__text { flex: 1 1 440px; display: flex; flex-direction: column; gap: 14px; font-size: 20px; }
+.intro__text p { margin: 0; }
+.intro__lede { font-size: clamp(22px, 2.2vw, 28px); font-weight: 500; line-height: 1.4; }
+.intro strong { color: var(--red); font-weight: 600; }
+
+/* --------------------------------------------------------------------------
+   01 Traditions: card fan + the picked tradition
+   -------------------------------------------------------------------------- */
+.traditions { display: flex; flex-wrap: wrap; align-items: center; gap: 48px; }
+.traditions .fan { flex: 1 1 520px; min-width: 0; }
+/* Without JS, fan the cards with Booth picked (the script takes over) */
+.fan:not(.fan--live) > .card:nth-child(1) { z-index: 10; transform: translateX(-130px) translateY(-26px) scale(1.06); }
+.fan:not(.fan--live) > .card:nth-child(2) { z-index: 4; }
+.fan:not(.fan--live) > .card:nth-child(3) { z-index: 3; transform: translateX(130px) translateY(14px) rotate(10deg); }
+.picks { flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 18px; }
+.pick { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; }
+.pick p { margin: 0; max-width: 480px; font-size: 20px; line-height: 1.55; }
+.pick__link { font-family: var(--font-display); font-size: 17px; text-decoration: none; }
+
+/* --------------------------------------------------------------------------
+   02 Theme: red block, logo sticker and prize wheel poking out of the top
+   -------------------------------------------------------------------------- */
+.theme {
+  position: relative;
+  display: flex; flex-wrap: wrap; align-items: flex-start; gap: 40px;
+  margin-top: 60px;
+  padding: 64px 56px;
+  background: var(--red);
+  border: var(--outline-thick);
+  border-radius: 36px;
+  box-shadow: 12px 12px 0 var(--ink);
+}
+.theme__text { flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 20px; }
+.theme__text p { margin: 0; max-width: 560px; font-size: 18px; line-height: 1.6; }
+.theme__logo {
+  width: min(320px, 85%);
+  margin-top: -130px;
+  padding: 12px 16px;
+  background: var(--white);
+  border: var(--outline);
+  border-radius: 22px;
+  box-shadow: var(--shadow-ink);
+  transform: rotate(-4deg);
+}
+.theme__title { margin: 0; color: var(--white); font-family: var(--font-shade); font-weight: 400; font-size: clamp(52px, 7vw, 96px); line-height: .95; }
+.theme__credit { font-weight: 600; }
+
+.wheel { flex: 0 1 380px; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 16px; margin-top: -110px; }
+.wheel__stage { position: relative; width: min(380px, 100%); aspect-ratio: 1; }
+.wheel__svg { display: block; width: 100%; height: 100%; transition: transform 3.6s cubic-bezier(.12, .75, .15, 1); }
+.wheel__pointer { position: absolute; top: -18px; left: 50%; transform: translateX(-50%); }
+.wheel__button { padding: 14px 28px; font-size: 18px; }
+.theme .wheel__result { min-height: 28px; font-size: 18px; font-weight: 600; }
+
+/* --------------------------------------------------------------------------
+   03 Schedule
+   -------------------------------------------------------------------------- */
+.schedule { display: flex; flex-direction: column; gap: 36px; }
+.schedule__note { margin: 0; color: var(--muted); font-size: 16px; }
+
+/* --------------------------------------------------------------------------
+   04 Photos: scroll-snap reel of framed photos
+   -------------------------------------------------------------------------- */
+.photos { display: flex; flex-direction: column; gap: 28px; }
+.photos__caption { margin: 0; font-size: 20px; }
+.reel {
+  display: flex; gap: 28px;
+  margin: 0 -32px; padding: 16px 32px 32px;
+  list-style: none;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 32px;
+  overscroll-behavior-x: contain;
+}
+.reel li { flex: 0 0 min(560px, 80vw); scroll-snap-align: start; }
+.reel img {
+  display: block; width: 100%; height: auto;
+  aspect-ratio: 933 / 450; object-fit: cover;
+  background: var(--ink);
+  border: var(--outline-thick);
+  border-radius: 20px;
+  box-shadow: 8px 8px 0 var(--ink);
+}
+.reel li:nth-child(odd) img { rotate: -1.2deg; }
+.reel li:nth-child(even) img { rotate: 1.2deg; }
+.reel__btn { min-width: 60px; font-size: 20px; }
+.reel__btn:disabled { opacity: .4; box-shadow: none; cursor: default; }
+
+/* --------------------------------------------------------------------------
+   05 Midway camera
+   -------------------------------------------------------------------------- */
+.midway-cam { display: flex; flex-direction: column; gap: 28px; }
+.tv__screen p { margin: 0; max-width: 520px; font-size: 18px; }
+
+/* --------------------------------------------------------------------------
+   06 Committee
+   -------------------------------------------------------------------------- */
+.committee { display: flex; flex-wrap: wrap; align-items: center; gap: 48px; }
+.committee__text { flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 18px; }
+.committee__text p { margin: 0; max-width: 640px; font-size: 18px; line-height: 1.6; }
+.committee__funding { position: relative; flex: 0 1 360px; transform: rotate(3deg); }
+.committee__funding .ticket__body { gap: 14px; padding: 22px; }
+.committee__funding img { display: block; width: 100%; height: auto; }
+.committee__funding p { margin: 0; font-size: 16px; font-weight: 500; }
+
+/* --------------------------------------------------------------------------
+   Phones
+   -------------------------------------------------------------------------- */
+@media (max-width: 720px) {
+  .home-main { gap: 88px; }
+  .hero { height: 720px; min-height: 0; }
+  .hero__ticket { top: 104px; left: 3%; scale: .78; transform-origin: top left; }
+  .hero__badge { top: 104px; right: 2%; scale: .66; transform-origin: top right; }
+  .hero__hint { display: none; }
+  .hero__roll { bottom: 96px; width: 108px; height: 108px; padding: 0 14px; font-size: 12px; }
+  .hero__countdown { left: 4%; }
+  .traditions .fan { flex-basis: 100%; }
+  .theme { padding: 40px 24px; }
+  .theme__logo { margin-top: -96px; }
+  .wheel { align-self: center; margin-top: 0; }
+  .tv__screen { aspect-ratio: auto; min-height: 280px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wheel__svg { transition: none; }
+  .reel { scroll-behavior: auto; }
+}

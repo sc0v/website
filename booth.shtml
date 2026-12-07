@@ -1,265 +1,222 @@
 <!doctype html>
-<html class="no-js" lang="en">
+<html lang="en">
 
 <head>
   <title>Booth - Carnegie Mellon Spring Carnival</title>
   <!--#include virtual="html/head.html" -->
+  <link rel="stylesheet" href="css/inner.css" />
 </head>
 
 <body>
   <!--#include virtual="html/google-tag-manager.html" -->
+  <!--#include virtual="html/header.html" -->
 
-  <div id="all">
-    <header class="row header booth">
-      <!--#include virtual="html/header.html" -->
-    </header>
-
+  <header class="page-hero on-red">
     <!--#include virtual="html/navigation.html" -->
+    <div class="wrap page-hero__inner">
+      <div class="page-hero__text">
+        <p class="eyebrow">Traditions</p>
+        <h1 class="page-hero__title">Booth</h1>
+        <p class="page-hero__lede">Booth is one of the biggest showpieces of Spring Carnival. Student organizations build multi-story structures around our chosen theme, such as last year's theme Arcade. These booths include interactive games and elaborate decorations. The booths are located on Midway, at the College of Fine Arts parking lot. Admission is free to see booths!</p>
+      </div>
+      <div class="page-hero__cards" aria-hidden="true">
+        <div class="card"><span class="card__corner">S</span><span class="card__big">S</span><span class="card__title">Buggy</span></div>
+        <div class="card"><span class="card__corner">B</span><span class="card__big">B</span><span class="card__title">Booth</span></div>
+      </div>
+    </div>
+  </header>
 
-    <article class="main">
-      <div class="row">
-        <div class="large-10 large-centered columns">
-          <h1>
-            <center><b>Booth</b></center>
-          </h1>
-          <br>
-          <p>Booth is one of the biggest showpieces of Spring Carnival. Student organizations build multi-story
-            structures around our chosen theme, such as last year's theme Arcade. These booths include interactive games and elaborate
-            decorations. The booths are located on Midway, at the College of Fine Arts parking lot. Admission is free to
-            see booths! </p>
-          <br>
+  <div class="tapes" aria-hidden="true">
+    <div class="tape tape--back"><div class="tape-track"><span>Sorority ★ Fraternity ★ Independent ★ Blitz ★ Doghouse ★ Sorority ★ Fraternity ★ Independent ★ Blitz ★ Doghouse ★</span><span>Sorority ★ Fraternity ★ Independent ★ Blitz ★ Doghouse ★ Sorority ★ Fraternity ★ Independent ★ Blitz ★ Doghouse ★</span></div></div>
+    <div class="tape tape--front"><div class="tape-track"><span>Booth ● Midway ● Spring Carnival ● Booth ● Midway ● Spring Carnival ●</span><span>Booth ● Midway ● Spring Carnival ● Booth ● Midway ● Spring Carnival ●</span></div></div>
+  </div>
+
+  <main id="main" class="wrap page">
+
+    <figure class="gallery">
+      <ul class="photo-grid photo-grid--lead">
+        <li><img src="img/booth/slides/booth1.jpg" width="1600" height="772" alt="Crowds on Midway beside an Avatar booth with a giant sky bison on its roof, a Ferris wheel behind" /></li>
+        <li><img src="img/booth/slides/booth2.jpg" width="1600" height="772" alt="Visitors queue at a wooden pirate-ship booth with a green tentacle curling up its side" loading="lazy" /></li>
+        <li><img src="img/booth/slides/booth3.jpg" width="1600" height="772" alt="Close-up of a Despicable Me booth's brick wall, decorated with bright orange and teal gears" loading="lazy" /></li>
+        <li><img src="img/booth/slides/booth4.jpg" width="1600" height="772" alt="A crowd in front of a red Peanuts doghouse booth with Snoopy lying on the roof" loading="lazy" /></li>
+        <li><img src="img/booth/slides/booth5.jpg" width="1600" height="772" alt="Two builders in hi-vis jackets pose with a giant blue caterpillar and a pineapple house" loading="lazy" /></li>
+        <li><img src="img/booth/slides/booth6.jpg" width="1600" height="772" alt="An Enchanted Garden booth covered in giant paper flowers, beside a castle tower" loading="lazy" /></li>
+        <li><img src="img/booth/slides/booth7.jpg" width="1600" height="772" alt="Visitors gather at a booth entrance while one points up at the Entrance sign" loading="lazy" /></li>
+        <li><img src="img/booth/slides/booth8.jpg" width="1600" height="772" alt="A Lord of the Rings booth built as a white cottage with a scalloped tile roof" loading="lazy" /></li>
+      </ul>
+      <figcaption>Midway booth highlights upon opening to the public!</figcaption>
+    </figure>
+
+    <section class="prose" aria-labelledby="categories-title">
+      <h2 class="sr-only" id="categories-title">Booth categories</h2>
+      <p>There are five competitive categories for booth: Sorority, Fraternity, Independent, Blitz, and Dog House (smaller) booths. Below are last year’s participating organizations and their chosen themes:</p>
+      <ul class="chips">
+        <li><a class="chip" href="#sorority">Sorority</a></li>
+        <li><a class="chip" href="#fraternity">Fraternity</a></li>
+        <li><a class="chip" href="#independent">Independent &amp; Blitz</a></li>
+        <li><a class="chip" href="#doghouses">Doghouses</a></li>
+        <li><a class="chip" href="#awards">Awards</a></li>
+      </ul>
+    </section>
+
+    <section class="split" id="sorority" aria-labelledby="sorority-title">
+      <div class="split__text">
+        <h2 class="h2" id="sorority-title">Sorority</h2>
+        <dl class="lineup">
+          <div><dt>Alpha Chi Omega</dt><dd>Wicked</dd></div>
+          <div><dt>Alpha Phi</dt><dd>Coco</dd></div>
+          <div><dt>Delta Delta Delta</dt><dd>2010's</dd></div>
+          <div><dt>Delta Gamma</dt><dd>British Rock</dd></div>
+          <div><dt>Kappa Alpha Theta</dt><dd>Eras Tour Taylor Swift</dd></div>
+          <div><dt>Kappa Kappa Gamma</dt><dd>Princess and the Frog</dd></div>
+        </dl>
+        <div class="winners">
+          <h3>2026 Sorority Winners</h3>
+          <ol>
+            <li><span class="winners__place">1st</span> Kappa Alpha Theta</li>
+            <li><span class="winners__place">2nd</span> Delta Gamma</li>
+            <li><span class="winners__place">3rd</span> Alpha Phi</li>
+          </ol>
         </div>
       </div>
+      <figure class="split__media frame">
+        <img src="img/booth/kapalptheta_booth.jpeg" width="1267" height="1600" loading="lazy" alt="A jungle hut with penguins, a palm tree and rocks in front of a painted New York skyline topped by the Statue of Liberty" />
+        <figcaption>Kappa Alpha Theta's booth from 2019 Carnival.</figcaption>
+      </figure>
+    </section>
 
-      <!-- Booth image slideshow -->
-      <div class="row">
-        <div class="large-11 large-centered columns">
-          <div class="slickslider">
-            <div><img class="border" src="img/booth/slides/booth1.jpg" /></div>
-            <div><img class="border" src="img/booth/slides/booth2.jpg" /></div>
-            <div><img class="border" src="img/booth/slides/booth3.jpg" /></div>
-            <div><img class="border" src="img/booth/slides/booth4.jpg" /></div>
-            <div><img class="border" src="img/booth/slides/booth5.jpg" /></div>
-            <div><img class="border" src="img/booth/slides/booth6.jpg" /></div>
-            <div><img class="border" src="img/booth/slides/booth7.jpg" /></div>
-            <div><img class="border" src="img/booth/slides/booth8.jpg" /></div>
-          </div>
-          <span class="title">Midway booth highlights upon opening to the public!</span>
+    <section class="split split--flip" id="fraternity" aria-labelledby="fraternity-title">
+      <div class="split__text">
+        <h2 class="h2" id="fraternity-title">Fraternity</h2>
+        <dl class="lineup">
+          <div><dt>Alpha Epsilon Pi</dt><dd>Just Dance</dd></div>
+          <div><dt>Alpha Phi Omega</dt><dd>Jukebox Diner</dd></div>
+          <div><dt>Phi Delta Theta</dt><dd>Tame Impala</dd></div>
+          <div><dt>Sigma Phi Epsilon</dt><dd>Evolution of Audio Formats</dd></div>
+        </dl>
+        <div class="winners">
+          <h3>2026 Fraternity Winners</h3>
+          <ol>
+            <li><span class="winners__place">1st</span> Sigma Phi Epsilon</li>
+            <li><span class="winners__place">2nd</span> Phi Delta Theta</li>
+            <li><span class="winners__place">3rd</span> Alpha Epsilon Pi</li>
+          </ol>
         </div>
       </div>
+      <figure class="split__media frame">
+        <img src="img/booth/deltataudelta_booth.jpeg" width="1267" height="1600" loading="lazy" alt="A tall red two-story booth with green trim and a pagoda-style roof, signed Spirited Away" />
+        <figcaption>Delta Tau Delta booth from 2019 Carnival.</figcaption>
+      </figure>
+    </section>
 
-      <br class="spacer" />
-
-      <div class="row">
-        <div class="large-10 large-centered columns">
-          <p>There are five competitive categories for booth: Sorority, Fraternity, Independent, Blitz, and Dog House (smaller)
-            booths. Below
-            are last year’s participating organizations and their chosen themes:</p>
+    <section class="split" id="independent" aria-labelledby="independent-title">
+      <div class="split__text">
+        <h2 class="h2" id="independent-title">Independent &amp; Blitz</h2>
+        <dl class="lineup">
+          <div><dt>Asian Students Association</dt><dd>K-Pop Demon Hunters</dd></div>
+          <div><dt>Sustainable Earth, TPEG, and ASCE</dt><dd>Hadestown</dd></div>
+          <div><dt>Chinese Students Association</dt><dd>Traditional Chinese Music</dd></div>
+          <div><dt>Fringe</dt><dd>Sea Shanties</dd></div>
+          <div><dt>KGB and Roboclub</dt><dd>Toby Fox</dd></div>
+          <div><dt>MENASA and SPRIT</dt><dd>Childish Gambino</dd></div>
+          <div><dt>Society Of Women Engineers</dt><dd>Mama Mia</dd></div>
+          <div><dt>Student Dormitory Council</dt><dd>Beauty and The Beast</dd></div>
+          <div><dt>TSA, HKSA</dt><dd>Tangled</dd></div>
+        </dl>
+        <div class="winners">
+          <h3>2026 Independent Winners</h3>
+          <ol>
+            <li><span class="winners__place">1st</span> Student Dormitory Council</li>
+            <li><span class="winners__place">2nd</span> Asian Students Association</li>
+            <li><span class="winners__place">3rd</span> Fringe</li>
+          </ol>
+        </div>
+        <div class="winners">
+          <h3>2026 Blitz Winners</h3>
+          <ol>
+            <li><span class="winners__place">1st</span> Sustainable Earth, TPEG, and ASCE</li>
+            <li><span class="winners__place">2nd</span> MENASA and Spirit</li>
+            <li><span class="winners__place">3rd</span> Society Of Women Engineers</li>
+          </ol>
         </div>
       </div>
+      <figure class="split__media frame">
+        <img src="img/booth/asce_tpeg_booth.jpg" width="1200" height="1600" loading="lazy" alt="A narrow booth with a red-roofed tower signed Motion Sim, next to an ASCE and TPEG Booth sign" />
+        <figcaption>American Society of Civil Engineers and Theme Park Engineering Group's booth from 2024 Carnival.</figcaption>
+      </figure>
+    </section>
 
-      <br class="spacer" />
-
-      <!-- Sorority themes for the year -->
-      <div class="row">
-        <div class="large-5 push-1 columns smalltype">
-          <h3>Sorority</h3>
-          <p>
-            <b>Alpha Chi Omega:</b> Wicked<br />
-            <b>Alpha Phi:</b> Coco<br />
-            <b>Delta Delta Delta:</b> 2010's<br />
-            <b>Delta Gamma:</b> British Rock<br />
-            <b>Kappa Alpha Theta:</b> Eras Tour Taylor Swift<br />
-            <b>Kappa Kappa Gamma:</b> Princess and the Frog<br />
-            <br />
-          </p>
-          <h4>2026 Sorority Winners</h4>
-          <p>
-            <b>1st: Kappa Alpha Theta</b> <br/>
-            <b>2nd: Delta Gamma</b> <br/>
-            <b>3rd: Alpha Phi</b> <br/>
-            <br />
-          </p>
-          <p><span class="title-left">Pictured right: Kappa Alpha Theta's booth from 2019 Carnival.</span></p>
-        </div>
-        <div class="large-5 pull-1 columns">
-          <img class="border" src="img/booth/kapalptheta_booth.jpeg" alt="Kappa Alpha Theta booth 2019" />
-        </div>
-      </div>
-
-      <br class="spacer" />
-
-      <!-- Fraternity themes for the year -->
-      <div class="row">
-        <div class="large-5 push-1 columns">
-          <img class="border" src="img/booth/deltataudelta_booth.jpeg" alt="Delta Tau Delta booth 2019" />
-        </div>
-        <div class="large-5 pull-1 columns smalltype">
-          <h3>Fraternity</h3>
-          <p>
-            <b>Alpha Epsilon Pi:</b> Just Dance<br />
-            <b>Alpha Phi Omega:</b> Jukebox Diner<br />
-            <b>Phi Delta Theta:</b> Tame Impala<br />
-            <b>Sigma Phi Epsilon:</b> Evolution of Audio Formats<br />
-            <br />
-          </p>
-          <h4>2026 Fraternity Winners</h4>
-          <p>
-            <b>1st: Sigma Phi Epsilon</b> <br/>
-            <b>2nd: Phi Delta Theta</b> <br/>
-            <b>3rd: Alpha Epsilon Pi</b> <br/>
-
-            <br />
-          </p>
-          <p><span class="title-left">Pictured left: Delta Tau Delta booth from 2019 Carnival.</span></p>
+    <section class="split split--flip" id="doghouses" aria-labelledby="doghouses-title">
+      <div class="split__text">
+        <h2 class="h2" id="doghouses-title">Doghouses</h2>
+        <dl class="lineup">
+          <div><dt>Awareness of Roots in Chinese Culture</dt><dd>Big Fish</dd></div>
+          <div><dt>Biological Sciences Student Advisory Council</dt><dd>Little Shop of Horrors</dd></div>
+          <div><dt>IEEE/WinECE</dt><dd>Cars</dd></div>
+          <div><dt>Multicultural Greek Council</dt><dd>Electronic Dance Music (EDM)</dd></div>
+          <div><dt>SASE</dt><dd>Studio Ghibli</dd></div>
+          <div><dt>ScottyLabs</dt><dd>Sabrina Carpenter</dd></div>
+          <div><dt>Mayur South Asian Student Association</dt><dd>South Asian Wedding Musical</dd></div>
+          <div><dt>TartanAUV</dt><dd>Sonar</dd></div>
+          <div><dt>SHPE/SALSA/LGSA</dt><dd>Scotties Latin World Tour</dd></div>
+        </dl>
+        <div class="winners">
+          <h3>2026 Dog House Winners</h3>
+          <ol>
+            <li><span class="winners__place">1st</span> Institute for Electrical and Electronics Engineers x Women in Electrical and Computer Engineering</li>
+            <li><span class="winners__place">2nd</span> Scottylabs</li>
+            <li><span class="winners__place">3rd</span> Mayur South Asian Student Association</li>
+            <li><span class="winners__place">Penny's Choice</span> Scotch'n'Soda</li>
+          </ol>
         </div>
       </div>
+      <figure class="split__media frame">
+        <img src="img/booth/asa_doghouse.jpeg" width="1200" height="1600" loading="lazy" alt="A small red doghouse on the grass, painted with Kung Fu Panda characters" />
+        <figcaption>Asian Students Association doghouse from 2019 Carnival.</figcaption>
+      </figure>
+    </section>
 
-      <br class="spacer" />
-
-      <!-- Independent & Blitz themes for the year -->
-      <div class="row">
-        <div class="large-5 push-1 columns smalltype">
-          <h3>Independent & Blitz</h3>
-          <p>
-            <b>Asian Students Association:</b> K-Pop Demon Hunters<br />
-            <b>Sustainable Earth, TPEG, and ASCE:</b> Hadestown<br />
-            <b>Chinese Students Association:</b> Traditional Chinese Music<br />
-            <b>Fringe:</b> Sea Shanties<br />
-            <b>KGB and Roboclub:</b> Toby Fox<br />
-            <b>MENASA and SPRIT:</b> Childish Gambino<br />
-            <b>Society Of Women Engineers:</b> Mama Mia<br />
-            <b>Student Dormatory Council:</b> Beauty and The Beast<br />
-            <b>TSA, HKSA:</b> Tangled<br />
-            <br />
-          </p>
-
-          <h4>2026 Independent Winners</h4>
-          <p>
-            <b>1st: Student Dormatory Council</b> <br/>
-            <b>2nd: Asian Students Association</b> <br/>
-            <b>3rd: Fringe</b> <br/>
-            <br />
-          </p>
-          <h4>2026 Blitz Winners</h4>
-          <p>
-            <b>1st: Sustainable Earth, TPEG, and ASCE</b> <br/>
-            <b>2nd: MENASA and Spirit</b> <br/>
-            <b>3rd: Society Of Women Engineers</b> <br/>
-            <br />
-          </p>
-          <p><span class="title-left">Pictured right: American Society of Civil Engineers and Theme Park Engineering Group's booth from 2024 Carnival.</span></p>
-        </div>
-        <div class="large-5 pull-1 columns">
-          <img class="border" src="img/booth/asce_tpeg_booth.jpg" alt="ASCE/TPEG booth 2024" />
-        </div>
+    <section class="split" id="awards" aria-labelledby="awards-title">
+      <div class="split__text">
+        <h2 class="h2" id="awards-title">Awards</h2>
+        <p>We also have some additional awards to shout out booths that are exceptionally safe, environmentally friendly, or just plain cool!</p>
+        <dl class="lineup">
+          <div><dt>Robert Andrig Safety Award</dt><dd>TSA/HKSA</dd></div>
+          <div><dt>Environmental Award - Design and Planning</dt><dd>Fringe</dd></div>
+          <div><dt>Environmental Award - Energy Use</dt><dd>Student Dormitory Council</dd></div>
+          <div><dt>Environmental Award - On-Site Practices</dt><dd>Kappa Kappa Gamma</dd></div>
+          <div><dt>Environmental Award - Clean Energy</dt><dd>Chinese Students Association</dd></div>
+          <div><dt>People's Choice Award</dt><dd>Kappa Kappa Gamma</dd></div>
+          <div><dt>T-Shirt Competition</dt><dd>Fringe</dd></div>
+          <div><dt>Chairman's Choice Award</dt><dd>AXO</dd></div>
+          <div><dt>Overall Winner</dt><dd>Student Dormitory Council</dd></div>
+        </dl>
       </div>
+      <figure class="split__media frame">
+        <img src="img/booth/tsa_booth.jpeg" width="1600" height="1067" loading="lazy" alt="A row of booth fronts with an Animal Crossing sign and a red bus with a smiling face" />
+        <figcaption>Taiwan Students Association's booth from 2019 Carnival.</figcaption>
+      </figure>
+    </section>
 
-      <br class="spacer" />
-
-      <!-- doghouses for the year -->
-      <div class="row">
-        <div class="large-5 push-1 columns">
-          <img class="border" src="img/booth/asa_doghouse.jpeg" alt="ASA doghouse 2019" />
-        </div>
-        <div class="large-5 pull-1 columns smalltype">
-          <h3>Doghouses</h3>
-          <p>
-            <b>Awareness of Roots in Chinese Culture:</b> Big Fish<br />
-            <b>Biological Sciences Student Advisory Council:</b> Little Shop of Horrors<br />
-            <b>IEEE/WinECE:</b> Cars<br />
-            <b>Multicultural Greek Council:</b> Electronic Dance Music (EDM)<br />
-            <b>SASE:</b> Studio Ghibli<br />
-            <b>ScottyLabs:</b> Sabrina Carpenter<br />
-            <b>Mayur South Asian Student Association:</b> South Asian Wedding Musical<br />
-            <b>TartanAUV:</b> Sonar<br />
-            <b>SHPE/SALSA/LGSA:</b> Scotties Latin World Tour<br />
-            <br />
-          </p>
-
-          <h4>2026 Dog House Winners</h4>
-          <p>
-            <b>1st: Institute for Electrical and Electronics Engineers x Women in Electrical and Computer Engineering</b> <br/>
-            <b>2nd: Scottylabs</b> <br/>
-            <b>3rd: Mayur South Asian Student Association</b> <br/>
-
-            <b>Penny's Choice: Scotch'n'Soda</b> <br/>
-            <br />
-          </p>
-          <p><span class="title-left">Pictured left: Asian Students Association doghouse from 2019 Carnival.</span></p>
-        </div>
+    <section class="callout on-red" aria-labelledby="build-title">
+      <div class="callout__text">
+        <h2 id="build-title">Building Midway</h2>
+        <p>All organizations move onto Midway the Friday night before Carnival weekend, and keep building until opening for the public Thursday afternoon! Midway is a frenzy of activity for several days. Students go from putting up walls to constructing staircase railings to painting paper mache decorations! The finished products are really a sight to see.</p>
       </div>
+      <a class="pill pill--white lift" href="timelapse.shtml">Watch the timelapse</a>
+    </section>
 
-      <br class="spacer" />
-
-      <!--
-      <div class="row">
-        <div class="large-5 push-1 columns">
-          <img class="border" src="img/booth/booth-blitz.jpg" alt="ACE booth 2019" />
-        </div>
-        <div class="large-5 pull-1 columns smalltype">
-          <h3>Blitz</h3>
-          <p>
-            <b>American Society of Civil Engineers:</b> Wall-E<br />
-            <b>Astronomy Club:</b> Roswell, New Mexico<br />
-            <b>Kappa Sigma:</b> Italy<br />
-            <b>Math Club:</b> Seasons<br />
-            <br />
-          </p>
-          <p><span class="title-left">Pictured left: American Society of Civil Engineers's Wall-E, winning first place
-              in 2019.</span></p>
-        </div>
-      </div>-->
-
-      <br class="spacer" />
-      <div class="row">
-        <div class="large-10 large-centered columns">
-          <p>We also have some additional awards to shout out booths that are 
-            exceptionally safe, enviornmentally friendly, or just plain cool!</p>
-        </div>
+    <nav class="more" aria-labelledby="more-title">
+      <h2 class="eyebrow" id="more-title">More traditions</h2>
+      <div class="more-cards">
+        <a class="card lift" href="buggy.shtml"><span class="card__corner" aria-hidden="true">S</span><span class="card__big" aria-hidden="true">S</span><span class="card__title">Buggy</span></a>
+        <a class="card lift" href="mobot.shtml"><span class="card__corner" aria-hidden="true">M</span><span class="card__big" aria-hidden="true">M</span><span class="card__title">Mobot</span></a>
       </div>
+    </nav>
+  </main>
 
-      <br class="spacer" />
-      <div class="row">
-        <div class="large-5 push-1 columns smalltype">
-          <p>
-            <b>Robert Andrig Safety Award:</b> TSA/HKSA<br />
-            <b>Environmental Award - Design and Planning:</b> Fringe<br />
-            <b>Environmental Award - Energy Use:</b> Student Dormitory Council<br />
-            <b>Environmental Award - On-Site Practices:</b> Kappa Kappa Gamma<br />
-            <b>Environmental Award - Clean Energy:</b> Chinese Students Association<br />
-            <b>People's Choice Award:</b> Kappa Kappa Gamma<br />
-            <b>T-Shirt Competition:</b> Fringe<br />
-            <b>Chairman's Choice Award:</b> AXO<br />
-            <b>Overall Winner:</b> Student Dormitory Council<br />
-            <br />
-          </p>
-          <p><span class="title-left">Pictured right: Taiwan Students Association's booth from 2019 Carnival.</span></p>
-        </div>
-        <div class="large-5 pull-1 columns">
-          <img class="border" src="img/booth/tsa_booth.jpeg" alt="TSA booth 2019" />
-        </div>
-      </div>
-
-      <br class="spacer" />
-      <div class="row">
-        <div class="large-10 large-centered columns">
-          <p>All organizations move onto Midway the Friday night before Carnival weekend, and keep building until
-            opening for the public Thursday afternoon! Midway is a frenzy of activity for several days. Students go from
-            putting up walls to constructing staircase railings to painting paper mache decorations! The finished
-            products are really a sight to see.</p>
-        </div>
-      </div>
-
-      <br class="largespacer" />
-    </article>
-
-    <!--#include virtual="html/footer.html" -->
-  </div><!-- end all-->
-
+  <!--#include virtual="html/footer.html" -->
   <!--#include virtual="html/script.html" -->
-  <script>$("#nav-traditions").addClass("active");</script>
-  <script>$("#nav-booth").addClass("active");</script>
 </body>
 
 </html>
