@@ -249,6 +249,14 @@
 .status-pill--closed .status-pill__dot { background: transparent; box-shadow: inset 0 0 0 2px currentColor; }
 
 /* --------------------------------------------------------------------------
+   Midway camera: the .tv frame around a video embed
+   -------------------------------------------------------------------------- */
+.tv--video { margin: 24px 0 0; }
+.tv__screen--video { aspect-ratio: 16 / 9; padding: 0; }
+.tv__screen--video iframe { display: block; width: 100%; height: 100%; border: 0; }
+.tv__caption { margin-top: 16px; color: var(--white); font-family: var(--font-display); font-size: 18px; text-align: center; }
+
+/* --------------------------------------------------------------------------
    Phones
    -------------------------------------------------------------------------- */
 @media (max-width: 720px) {
@@ -272,6 +280,9 @@
   .theme-entry:nth-child(even) .logo-plate { order: 0; }
   .top-event:nth-child(even) .frame { order: 0; }
   .page-hero__ticket { transform: rotate(4deg); }
+  .tv--video { padding: 12px; }
+  .tv__screen--video { border-width: 4px; }
+  .tv__caption { font-size: 15px; }
   .logo-plate { flex-basis: 100%; }
   .more-cards .card { flex: 1 1 0; width: auto; height: auto; aspect-ratio: 23 / 33; max-width: 190px; padding: 14px; }
   .more-cards .card__big { font-size: 56px; }
