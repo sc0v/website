@@ -35,14 +35,14 @@
 
     <figure class="gallery">
       <ul class="photo-grid photo-grid--lead">
-        <li><img src="img/booth/slides/booth1.jpg" width="1970" height="950" alt="Crowds on Midway beside an Avatar booth with a giant sky bison on its roof, a Ferris wheel behind" /></li>
-        <li><img src="img/booth/slides/booth2.jpg" width="1970" height="950" alt="Visitors queue at a wooden pirate-ship booth with a green tentacle curling up its side" loading="lazy" /></li>
-        <li><img src="img/booth/slides/booth3.jpg" width="1970" height="950" alt="Close-up of a Despicable Me booth's brick wall, decorated with bright orange and teal gears" loading="lazy" /></li>
-        <li><img src="img/booth/slides/booth4.jpg" width="1970" height="950" alt="A crowd in front of a red Peanuts doghouse booth with Snoopy lying on the roof" loading="lazy" /></li>
-        <li><img src="img/booth/slides/booth5.jpg" width="1970" height="950" alt="Two builders in hi-vis jackets pose with a giant blue caterpillar and a pineapple house" loading="lazy" /></li>
-        <li><img src="img/booth/slides/booth6.jpg" width="1970" height="950" alt="An Enchanted Garden booth covered in giant paper flowers, beside a castle tower" loading="lazy" /></li>
-        <li><img src="img/booth/slides/booth7.jpg" width="1970" height="950" alt="Visitors gather at a booth entrance while one points up at the Entrance sign" loading="lazy" /></li>
-        <li><img src="img/booth/slides/booth8.jpg" width="1970" height="950" alt="A Lord of the Rings booth built as a white cottage with a scalloped tile roof" loading="lazy" /></li>
+        <li><img src="img/booth/slides/booth1.jpg" width="1600" height="772" alt="Crowds on Midway beside an Avatar booth with a giant sky bison on its roof, a Ferris wheel behind" /></li>
+        <li><img src="img/booth/slides/booth2.jpg" width="1600" height="772" alt="Visitors queue at a wooden pirate-ship booth with a green tentacle curling up its side" loading="lazy" /></li>
+        <li><img src="img/booth/slides/booth3.jpg" width="1600" height="772" alt="Close-up of a Despicable Me booth's brick wall, decorated with bright orange and teal gears" loading="lazy" /></li>
+        <li><img src="img/booth/slides/booth4.jpg" width="1600" height="772" alt="A crowd in front of a red Peanuts doghouse booth with Snoopy lying on the roof" loading="lazy" /></li>
+        <li><img src="img/booth/slides/booth5.jpg" width="1600" height="772" alt="Two builders in hi-vis jackets pose with a giant blue caterpillar and a pineapple house" loading="lazy" /></li>
+        <li><img src="img/booth/slides/booth6.jpg" width="1600" height="772" alt="An Enchanted Garden booth covered in giant paper flowers, beside a castle tower" loading="lazy" /></li>
+        <li><img src="img/booth/slides/booth7.jpg" width="1600" height="772" alt="Visitors gather at a booth entrance while one points up at the Entrance sign" loading="lazy" /></li>
+        <li><img src="img/booth/slides/booth8.jpg" width="1600" height="772" alt="A Lord of the Rings booth built as a white cottage with a scalloped tile roof" loading="lazy" /></li>
       </ul>
       <figcaption>Midway booth highlights upon opening to the public!</figcaption>
     </figure>
@@ -80,7 +80,7 @@
         </div>
       </div>
       <figure class="split__media frame">
-        <img src="img/booth/kapalptheta_booth.jpeg" width="4000" height="5052" loading="lazy" alt="A jungle hut with penguins, a palm tree and rocks in front of a painted New York skyline topped by the Statue of Liberty" />
+        <img src="img/booth/kapalptheta_booth.jpeg" width="1267" height="1600" loading="lazy" alt="A jungle hut with penguins, a palm tree and rocks in front of a painted New York skyline topped by the Statue of Liberty" />
         <figcaption>Kappa Alpha Theta's booth from 2019 Carnival.</figcaption>
       </figure>
     </section>
@@ -104,7 +104,7 @@
         </div>
       </div>
       <figure class="split__media frame">
-        <img src="img/booth/deltataudelta_booth.jpeg" width="4000" height="5050" loading="lazy" alt="A tall red two-story booth with green trim and a pagoda-style roof, signed Spirited Away" />
+        <img src="img/booth/deltataudelta_booth.jpeg" width="1267" height="1600" loading="lazy" alt="A tall red two-story booth with green trim and a pagoda-style roof, signed Spirited Away" />
         <figcaption>Delta Tau Delta booth from 2019 Carnival.</figcaption>
       </figure>
     </section>
@@ -141,7 +141,7 @@
         </div>
       </div>
       <figure class="split__media frame">
-        <img src="img/booth/asce_tpeg_booth.jpg" width="4032" height="3024" loading="lazy" alt="A narrow booth with a red-roofed tower signed Motion Sim, next to an ASCE and TPEG Booth sign" />
+        <img src="img/booth/asce_tpeg_booth.jpg" width="1200" height="1600" loading="lazy" alt="A narrow booth with a red-roofed tower signed Motion Sim, next to an ASCE and TPEG Booth sign" />
         <figcaption>American Society of Civil Engineers and Theme Park Engineering Group's booth from 2024 Carnival.</figcaption>
       </figure>
     </section>
@@ -171,7 +171,7 @@
         </div>
       </div>
       <figure class="split__media frame">
-        <img src="img/booth/asa_doghouse.jpeg" width="4032" height="3024" loading="lazy" alt="A small red doghouse on the grass, painted with Kung Fu Panda characters" />
+        <img src="img/booth/asa_doghouse.jpeg" width="1200" height="1600" loading="lazy" alt="A small red doghouse on the grass, painted with Kung Fu Panda characters" />
         <figcaption>Asian Students Association doghouse from 2019 Carnival.</figcaption>
       </figure>
     </section>
@@ -193,7 +193,7 @@
         </dl>
       </div>
       <figure class="split__media frame">
-        <img src="img/booth/tsa_booth.jpeg" width="6000" height="4000" loading="lazy" alt="A row of booth fronts with an Animal Crossing sign and a red bus with a smiling face" />
+        <img src="img/booth/tsa_booth.jpeg" width="1600" height="1067" loading="lazy" alt="A row of booth fronts with an Animal Crossing sign and a red bus with a smiling face" />
         <figcaption>Taiwan Students Association's booth from 2019 Carnival.</figcaption>
       </figure>
     </section>

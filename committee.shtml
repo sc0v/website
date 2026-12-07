@@ -109,7 +109,7 @@
       <h2 class="h2" id="team-finance-title">Finance</h2>
       <ul class="members">
         <li class="member">
-          <img class="member__photo" src="img/committee/GraceShan.png" width="800" height="800" alt="Portrait of Grace Shan" loading="lazy" />
+          <img class="member__photo" src="img/committee/GraceShan.jpg" width="800" height="800" alt="Portrait of Grace Shan" loading="lazy" />
           <div class="member__text">
             <h3 class="member__name">Grace Shan</h3>
             <p class="member__role">Head of Finance</p>
@@ -238,7 +238,7 @@
       <h2 class="h2" id="team-booth-directors-title">Booth Directors</h2>
       <ul class="members">
         <li class="member">
-          <img class="member__photo" src="img/committee/AshantiRamirez.jpeg" width="2667" height="2667" alt="Portrait of Ashanti Ramirez" loading="lazy" />
+          <img class="member__photo" src="img/committee/AshantiRamirez.jpeg" width="800" height="800" alt="Portrait of Ashanti Ramirez" loading="lazy" />
           <div class="member__text">
             <h3 class="member__name">Ashanti Ramirez</h3>
             <p class="member__role">Booth Director for Fraternities</p>
@@ -246,7 +246,7 @@
           </div>
         </li>
         <li class="member">
-          <img class="member__photo" src="img/committee/YaoWang.png" width="911" height="911" alt="Portrait of Yao Wang" loading="lazy" />
+          <img class="member__photo" src="img/committee/YaoWang.jpg" width="800" height="800" alt="Portrait of Yao Wang" loading="lazy" />
           <div class="member__text">
             <h3 class="member__name">Yao Wang</h3>
             <p class="member__role">Co-Booth Director for Independents</p>
@@ -254,7 +254,7 @@
           </div>
         </li>
         <li class="member">
-          <img class="member__photo" src="img/committee/EvaXu.JPG" width="1812" height="1811" alt="Portrait of Eva Xu" loading="lazy" />
+          <img class="member__photo" src="img/committee/EvaXu.JPG" width="800" height="800" alt="Portrait of Eva Xu" loading="lazy" />
           <div class="member__text">
             <h3 class="member__name">Eva Xu</h3>
             <p class="member__role">Co-Booth Director for Blitz &amp; Doghouse</p>
@@ -262,7 +262,7 @@
           </div>
         </li>
         <li class="member">
-          <img class="member__photo" src="img/committee/AvniKhetan.jpeg" width="2115" height="2115" alt="Portrait of Avni Khetan" loading="lazy" />
+          <img class="member__photo" src="img/committee/AvniKhetan.jpeg" width="800" height="800" alt="Portrait of Avni Khetan" loading="lazy" />
           <div class="member__text">
             <h3 class="member__name">Avni Khetan</h3>
             <p class="member__role">Co-Booth Director for Sororities</p>
@@ -270,7 +270,7 @@
           </div>
         </li>
         <li class="member">
-          <img class="member__photo" src="img/committee/MarraStorey.jpg" width="1970" height="1970" alt="Portrait of Marra Storey" loading="lazy" />
+          <img class="member__photo" src="img/committee/MarraStorey.jpg" width="800" height="800" alt="Portrait of Marra Storey" loading="lazy" />
           <div class="member__text">
             <h3 class="member__name">Marra Storey</h3>
             <p class="member__role">Co-Booth Director for Sororities</p>

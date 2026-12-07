@@ -35,14 +35,14 @@
 
     <figure class="gallery">
       <ul class="photo-grid photo-grid--lead">
-        <li><img src="img/buggy/slides/buggy1.jpg" width="1970" height="950" alt="A pusher sprints behind a sleek black buggy as spectators watch from the curb" /></li>
-        <li><img src="img/buggy/slides/buggy2.jpg" width="1970" height="950" alt="Two pushers race buggies painted like an orca and a dolphin side by side past a crowd" loading="lazy" /></li>
-        <li><img src="img/buggy/slides/buggy3.jpg" width="1970" height="950" alt="A pusher in neon yellow chases a blue and green buggy down the course" loading="lazy" /></li>
-        <li><img src="img/buggy/slides/buggy4.jpg" width="1970" height="950" alt="A racer in a Raceday 2012 shirt ties back her hair among teammates" loading="lazy" /></li>
-        <li><img src="img/buggy/slides/buggy5.jpg" width="1970" height="950" alt="A pusher in a purple tank top drives a buggy along a street lined with spectators" loading="lazy" /></li>
-        <li><img src="img/buggy/slides/buggy6.jpg" width="1970" height="950" alt="A pusher leans hard into the push bar mid-stride" loading="lazy" /></li>
-        <li><img src="img/buggy/slides/buggy7.jpg" width="1970" height="950" alt="A pusher in green runs behind an orange and teal buggy as spectators take photos" loading="lazy" /></li>
-        <li><img src="img/buggy/slides/buggy8.jpg" width="1970" height="950" alt="A pusher drives a black buggy around the course past a large crowd" loading="lazy" /></li>
+        <li><img src="img/buggy/slides/buggy1.jpg" width="1600" height="772" alt="A pusher sprints behind a sleek black buggy as spectators watch from the curb" /></li>
+        <li><img src="img/buggy/slides/buggy2.jpg" width="1600" height="772" alt="Two pushers race buggies painted like an orca and a dolphin side by side past a crowd" loading="lazy" /></li>
+        <li><img src="img/buggy/slides/buggy3.jpg" width="1600" height="772" alt="A pusher in neon yellow chases a blue and green buggy down the course" loading="lazy" /></li>
+        <li><img src="img/buggy/slides/buggy4.jpg" width="1600" height="772" alt="A racer in a Raceday 2012 shirt ties back her hair among teammates" loading="lazy" /></li>
+        <li><img src="img/buggy/slides/buggy5.jpg" width="1600" height="772" alt="A pusher in a purple tank top drives a buggy along a street lined with spectators" loading="lazy" /></li>
+        <li><img src="img/buggy/slides/buggy6.jpg" width="1600" height="772" alt="A pusher leans hard into the push bar mid-stride" loading="lazy" /></li>
+        <li><img src="img/buggy/slides/buggy7.jpg" width="1600" height="772" alt="A pusher in green runs behind an orange and teal buggy as spectators take photos" loading="lazy" /></li>
+        <li><img src="img/buggy/slides/buggy8.jpg" width="1600" height="772" alt="A pusher drives a black buggy around the course past a large crowd" loading="lazy" /></li>
       </ul>
       <figcaption>Buggy Sweepstakes has been held on or behind campus every year since 1920!</figcaption>
     </figure>

@@ -39,13 +39,13 @@
         <li><a class="card lift" href="#theme-2027"><span class="card__corner">2027</span><span class="card__logo"><img src="img/2027_logo.png" width="1466" height="787" alt="" loading="lazy" /></span><span class="card__title">Board Games</span></a></li>
         <li><a class="card lift" href="#theme-2026"><span class="card__corner">2026</span><span class="card__logo"><img src="img/2026_logo.png" width="810" height="1080" alt="" loading="lazy" /></span><span class="card__title">Scotty's Playlist</span></a></li>
         <li><a class="card lift" href="#theme-2025"><span class="card__corner">2025</span><span class="card__logo"><img src="img/2025_logo.png" width="719" height="269" alt="" loading="lazy" /></span><span class="card__title">Hollywood</span></a></li>
-        <li><a class="card lift" href="#theme-2024"><span class="card__corner">2024</span><span class="card__logo"><img src="img/2024_logo.png" width="5266" height="5266" alt="" loading="lazy" /></span><span class="card__title">Arcade</span></a></li>
-        <li><a class="card lift" href="#theme-2023"><span class="card__corner">2023</span><span class="card__logo"><img src="img/2023_logo.png" width="4883" height="4870" alt="" loading="lazy" /></span><span class="card__title">Scotty in Wonderland</span></a></li>
-        <li><a class="card lift" href="#theme-2022"><span class="card__corner">2022</span><span class="card__logo"><img src="img/2022_logo.png" width="4033" height="4129" alt="" loading="lazy" /></span><span class="card__title">Ad Astra</span></a></li>
-        <li><a class="card lift" href="#theme-2020"><span class="card__corner">2020</span><span class="card__logo"><img src="img/2020_logo.png" width="5000" height="5000" alt="" loading="lazy" /></span><span class="card__title">Adventure Awaits</span></a></li>
+        <li><a class="card lift" href="#theme-2024"><span class="card__corner">2024</span><span class="card__logo"><img src="img/2024_logo.png" width="800" height="800" alt="" loading="lazy" /></span><span class="card__title">Arcade</span></a></li>
+        <li><a class="card lift" href="#theme-2023"><span class="card__corner">2023</span><span class="card__logo"><img src="img/2023_logo.png" width="800" height="798" alt="" loading="lazy" /></span><span class="card__title">Scotty in Wonderland</span></a></li>
+        <li><a class="card lift" href="#theme-2022"><span class="card__corner">2022</span><span class="card__logo"><img src="img/2022_logo.png" width="781" height="800" alt="" loading="lazy" /></span><span class="card__title">Ad Astra</span></a></li>
+        <li><a class="card lift" href="#theme-2020"><span class="card__corner">2020</span><span class="card__logo"><img src="img/2020_logo.png" width="800" height="800" alt="" loading="lazy" /></span><span class="card__title">Adventure Awaits</span></a></li>
         <li><a class="card lift" href="#theme-2019"><span class="card__corner">2019</span><span class="card__logo"><img src="img/2019_logo.jpeg" width="350" height="350" alt="" loading="lazy" /></span><span class="card__title">Planet Earth</span></a></li>
         <li><a class="card lift" href="#theme-2018"><span class="card__corner">2018</span><span class="card__logo"><img src="img/2018_logo.png" width="1152" height="703" alt="" loading="lazy" /></span><span class="card__title">Myth &amp; Legends</span></a></li>
-        <li><a class="card lift" href="#theme-2017"><span class="card__corner">2017</span><span class="card__logo"><img src="img/2017_logo.png" width="5239" height="1955" alt="" loading="lazy" /></span><span class="card__title">Timehop</span></a></li>
+        <li><a class="card lift" href="#theme-2017"><span class="card__corner">2017</span><span class="card__logo"><img src="img/2017_logo.png" width="800" height="299" alt="" loading="lazy" /></span><span class="card__title">Timehop</span></a></li>
         <li><a class="card lift" href="#theme-2016"><span class="card__corner">2016</span><span class="card__logo"><img src="img/2016_logo.png" width="1000" height="400" alt="" loading="lazy" /></span><span class="card__title">Game Night</span></a></li>
         <li><a class="card lift" href="#theme-2015"><span class="card__corner">2015</span><span class="card__logo card__logo--dark"><img src="img/2015_logo.png" width="1400" height="1082" alt="" loading="lazy" /></span><span class="card__title">Living Library</span></a></li>
       </ul>
@@ -81,7 +81,7 @@
           </div>
         </li>
         <li class="theme-entry" id="theme-2024">
-          <div class="logo-plate"><img src="img/2024_logo.png" width="5266" height="5266" alt="Arcade logo: a neon arcade cabinet whose screen shows a Scottie dog in a buggy and the words Let the games begin" loading="lazy" /></div>
+          <div class="logo-plate"><img src="img/2024_logo.png" width="800" height="800" alt="Arcade logo: a neon arcade cabinet whose screen shows a Scottie dog in a buggy and the words Let the games begin" loading="lazy" /></div>
           <div class="theme-entry__text">
             <h3><span class="theme-entry__year">2024</span>Arcade</h3>
             <p>Get ready to step into a virtual world with Spring Carnival's 2024 Theme, <strong>Arcade</strong>! From retro arcade games to modern classics, nothing says fun like relaxing and playing games with friends. This year's theme will merge CMU's beloved Spring Carnival tradition with our favorite virtual experiences, crafting a creative event like no other. Let the games begin at <strong>Spring Carnival 2024!</strong></p>
@@ -89,7 +89,7 @@
           </div>
         </li>
         <li class="theme-entry" id="theme-2023">
-          <div class="logo-plate"><img src="img/2023_logo.png" width="4883" height="4870" alt="Scotty in Wonderland logo: Scotty peeking out of a red teapot set in a clock face" loading="lazy" /></div>
+          <div class="logo-plate"><img src="img/2023_logo.png" width="800" height="798" alt="Scotty in Wonderland logo: Scotty peeking out of a red teapot set in a clock face" loading="lazy" /></div>
           <div class="theme-entry__text">
             <h3><span class="theme-entry__year">2023</span>Scotty in Wonderland</h3>
             <p>Get ready to step into an alternate universe with Spring Carnival’s 2023 Theme, <strong>Scotty in Wonderland</strong>. Inspired by the <i>Alice in Wonderland</i> book and film, we wanted to make it more fitting to our Tartan tradition by replacing Alice with Scotty! This year’s theme will be a way for organizations to embrace CMU’s beloved Scotty dog into one of our oldest traditions, which is Carnival, in a fun and creative way. Anything that is impossible or seems impossible in our world can come true at Spring Carnival 2023!</p>
@@ -97,7 +97,7 @@
           </div>
         </li>
         <li class="theme-entry" id="theme-2022">
-          <div class="logo-plate"><img src="img/2022_logo.png" width="4033" height="4129" alt="Ad Astra logo: a rocket, stars and a crescent moon on a round black badge reading To the Stars" loading="lazy" /></div>
+          <div class="logo-plate"><img src="img/2022_logo.png" width="781" height="800" alt="Ad Astra logo: a rocket, stars and a crescent moon on a round black badge reading To the Stars" loading="lazy" /></div>
           <div class="theme-entry__text">
             <h3><span class="theme-entry__year">2022</span>Ad Astra</h3>
             <p>Spring Carnival 2022 is headed to the stars with our theme, Ad Astra! Don’t forget your spirit of exploration and discovery because we are inviting YOU to journey with us beyond galaxies! Midway will be transformed into an out of this world experience for visitors to embark on, Buggy will blast off through the hills, and for Mobot, well, the competitive venture is just getting started. Explore the boundaries of space, marvel at awe-inspiring celestial wonders, and accomplish colossal feats set forth for you at Spring Carnival 2022!</p>
@@ -105,7 +105,7 @@
           </div>
         </li>
         <li class="theme-entry" id="theme-2020">
-          <div class="logo-plate"><img src="img/2020_logo.png" width="5000" height="5000" alt="Adventure Awaits logo: mountains, trees and a rising sun above a banner" loading="lazy" /></div>
+          <div class="logo-plate"><img src="img/2020_logo.png" width="800" height="800" alt="Adventure Awaits logo: mountains, trees and a rising sun above a banner" loading="lazy" /></div>
           <div class="theme-entry__text">
             <h3><span class="theme-entry__year">2020</span>Adventure Awaits</h3>
             <p>Spring Carnival 2020 is inviting you on a wild adventure! Grab your binoculars and don't forget your spirit of exploration! Midway will become an immersive, adrenalizing quest, with dozens of storylines to partake in: climb the peaks of Everest, submarine the ocean floor, and traverse the jungle with Indiana Jones. Buggy will continue the exciting journey around the hill for their big 100th year. Mobot will evoke the thrills of competition. Explore all the exhilarating corners of our Spring Carnival 2020, reminiscence in classical adventure tales, and accomplish colossal feats set forth for you. Adventure Awaits!</p>
@@ -127,7 +127,7 @@
           </div>
         </li>
         <li class="theme-entry theme-entry--compact" id="theme-2017">
-          <div class="logo-plate"><img src="img/2017_logo.png" width="5239" height="1955" alt="Timehop logo: bold black lettering with a pocket watch in place of the O" loading="lazy" /></div>
+          <div class="logo-plate"><img src="img/2017_logo.png" width="800" height="299" alt="Timehop logo: bold black lettering with a pocket watch in place of the O" loading="lazy" /></div>
           <div class="theme-entry__text">
             <h3><span class="theme-entry__year">2017</span>Timehop</h3>
             <a class="back-to-wall" href="#theme-wall-title">↑ Back to the cards</a>

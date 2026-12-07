@@ -43,7 +43,7 @@
             </div>
             <div class="ticket__stub" aria-hidden="true">No. 1</div>
           </div>
-          <figure class="frame"><img src="img/schedule/top1.jpg" width="5400" height="3594" alt="Speakers in coats cut a ribbon with large scissors to open Midway" /></figure>
+          <figure class="frame"><img src="img/schedule/top1.jpg" width="1600" height="1065" alt="Speakers in coats cut a ribbon with large scissors to open Midway" /></figure>
         </li>
         <li class="top-event" aria-labelledby="top-2">
           <div class="ticket">
