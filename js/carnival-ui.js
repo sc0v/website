@@ -68,7 +68,7 @@
     var picks = all('.pick');
     var selected = 0;
     var layout = function () {
-      var spread = Math.max(56, Math.min(130, (fan.clientWidth - cards[0].offsetWidth) / 2 + 10));
+      var spread = Math.max(48, Math.min(130, (fan.clientWidth - cards[0].offsetWidth) / 2 - 10));
       cards.forEach(function (c, i) {
         var d = i - 1, on = i === selected;
         c.style.transform = 'translateX(' + (d * spread) + 'px) translateY(' + (on ? -26 : Math.abs(d) * 14) + 'px) rotate(' + (on ? 0 : d * 10) + 'deg) scale(' + (on ? 1.06 : 1) + ')';
