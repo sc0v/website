@@ -3,6 +3,7 @@
     <head>
         <title>Events - Carnegie Mellon Spring Carnival</title>
         <!--#include virtual="html/head.html" -->
+        <!--#include virtual="html/head-legacy.html" -->
         <style>
           .closed_class {
             background-color: #ff6b6b;

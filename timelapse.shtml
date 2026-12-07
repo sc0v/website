@@ -4,6 +4,7 @@
 <head>
   <title>Timelapse - Carnegie Mellon Spring Carnival</title>
   <!--#include virtual="html/head.html" -->
+  <!--#include virtual="html/head-legacy.html" -->
 </head>
 
 <body>

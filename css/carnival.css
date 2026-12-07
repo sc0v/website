@@ -1,0 +1,309 @@
+/* ==========================================================================
+   Spring Carnival: red and white "Board Games" styles
+   Design tokens, base type and the shared components (pills, stickers,
+   tickets, badges, marquee tapes, playing cards, day tickets, TV frame).
+   Chunky ink outlines and hard offset shadows instead of flat panels.
+
+   Pages that are not rebuilt yet still load Foundation and global.css
+   (html/head-legacy.html) after this file, so their old look wins there.
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   Tokens
+   -------------------------------------------------------------------------- */
+:root {
+  /* Colour */
+  --red: #C41230;        /* CMU red: the one brand red, used everywhere */
+  --red-deep: #8C0E24;   /* sides of the 3D letters, red shadows, back tape */
+  --white: #FFFFFF;
+  --ink: #1B1B1F;        /* outlines and hard shadows */
+  --pink-text: #FFD6DC;  /* small light text on red: 4.58:1 on --red */
+  --muted: #5B4A4E;      /* secondary text on white: 8.3:1 */
+  --dash: #E7B3BB;       /* dashed dividers */
+  --focus: var(--ink);   /* focus ring; set to --white inside red blocks */
+
+  /* Type: Bungee has one weight (400). Fredoka body at 400, 500 and 600 */
+  --font-display: Bungee, sans-serif;
+  --font-shade: "Bungee Shade", Bungee, sans-serif;
+  --font-body: Fredoka, system-ui, sans-serif;
+
+  /* Shape */
+  --outline: 3px solid var(--ink);
+  --outline-thick: 4px solid var(--ink);
+  --shadow-red: 6px 6px 0 var(--red-deep);
+  --shadow-ink: 6px 6px 0 var(--ink);
+
+  /* Motion */
+  --ease-spring: cubic-bezier(.3, 1.4, .5, 1);
+}
+
+/* --------------------------------------------------------------------------
+   Base
+   -------------------------------------------------------------------------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { overflow-x: clip; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--white);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 18px;
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+  /* Stickers, tapes and fanned cards hang past the edges on purpose. clip
+     (not hidden) stops phones panning sideways without breaking sticky. */
+  overflow-x: clip;
+}
+img, svg, video, canvas, iframe { max-width: 100%; }
+img { height: auto; }
+h1, h2, h3, h4 { margin: 0; font-family: var(--font-display); font-weight: 400; line-height: 1.05; }
+a { color: var(--red); text-underline-offset: .15em; }
+a:hover { color: var(--red-deep); }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+
+.sr-only {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  margin: -1px; padding: 0; border: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0); clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Inside red blocks: light focus ring (ink on red is only 2.8:1) */
+.on-red { --focus: var(--white); color: var(--white); }
+
+/* --------------------------------------------------------------------------
+   Type helpers
+   -------------------------------------------------------------------------- */
+.display { font-family: var(--font-display); font-weight: 400; }
+.shade { font-family: var(--font-shade); font-weight: 400; }
+.eyebrow { font-family: var(--font-display); font-weight: 400; font-size: 15px; color: var(--red-deep); }
+.on-red .eyebrow { color: var(--pink-text); }
+.h2 { margin: 0; font-family: var(--font-display); font-weight: 400; font-size: clamp(44px, 5vw, 64px); line-height: 1; color: var(--red); }
+
+/* --------------------------------------------------------------------------
+   Layout helpers
+   -------------------------------------------------------------------------- */
+/* Page-width wrapper (not .container: the Booth Status page already uses that id/class) */
+.wrap { width: 100%; max-width: 1200px; margin-inline: auto; padding-inline: 32px; }
+.row-between { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px; }
+
+/* --------------------------------------------------------------------------
+   Motion
+   Spin (badge), marquee tapes, bob (floating stickers) and lift (hover).
+   All of it is switched off under prefers-reduced-motion at the end of
+   this file.
+   -------------------------------------------------------------------------- */
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes tape { to { transform: translateX(-50%); } }
+@keyframes bob { 0%, 100% { translate: 0 0; } 50% { translate: 0 -10px; } }
+
+.spin { animation: spin 16s linear infinite; }
+.bob { animation: bob 4s ease-in-out infinite; }
+.lift { transition: translate .2s ease, scale .2s ease; }
+.lift:focus-visible { translate: 0 -10px; scale: 1.03; }
+@media (hover: hover) {
+  .lift:hover { translate: 0 -10px; scale: 1.03; }
+}
+
+/* --------------------------------------------------------------------------
+   Pills (buttons and button-like links)
+   -------------------------------------------------------------------------- */
+.pill {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 44px;
+  padding: 14px 22px;
+  border: var(--outline);
+  border-radius: 999px;
+  background: none;
+  font-family: var(--font-display); font-weight: 400; font-size: 15px; line-height: 1.1;
+  text-decoration: none;
+  cursor: pointer;
+}
+.pill--white, .pill--white:hover { background: var(--white); color: var(--red); box-shadow: 4px 4px 0 var(--ink); }
+.pill--red, .pill--red:hover { background: var(--red); color: var(--white); box-shadow: 4px 4px 0 var(--ink); }
+.pill--ghost-red, .pill--ghost-red:hover { background: transparent; color: var(--red); border-color: var(--red); }
+.pill--ghost-white, .pill--ghost-white:hover { background: transparent; color: var(--white); border-color: var(--white); }
+/* Pressed: the pill sinks into its shadow */
+.pill:active { box-shadow: 1px 1px 0 var(--ink); translate: 3px 3px; }
+
+/* --------------------------------------------------------------------------
+   Stickers, tickets, badges and chips
+   -------------------------------------------------------------------------- */
+/* A sticker sits on top of a section edge: place it with top/left/right/bottom
+   and a rotate() in the section's own rules. */
+.sticker { position: absolute; z-index: 5; background: var(--white); border: var(--outline); }
+
+/* Ticket: body plus a dashed, vertical red stub */
+.ticket {
+  display: flex;
+  overflow: hidden;
+  background: var(--white);
+  border: var(--outline);
+  border-radius: 12px;
+  box-shadow: var(--shadow-red);
+}
+.ticket__body { display: flex; flex-direction: column; gap: 2px; padding: 14px 18px; }
+.ticket__stub {
+  padding: 10px 8px;
+  border-left: 3px dashed var(--ink);
+  background: var(--red); color: var(--white);
+  font-family: var(--font-display); font-size: 14px;
+  writing-mode: vertical-rl;
+  text-align: center;
+}
+
+/* Circular badge: an SVG ring of text (textPath) that spins, with an icon in the middle */
+.badge { position: relative; width: 150px; height: 150px; }
+.badge > svg { display: block; width: 100%; height: 100%; }
+.badge:hover .spin { animation-duration: 3s; }
+.badge__center { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; pointer-events: none; }
+
+.chip {
+  display: inline-block;
+  padding: 8px 16px;
+  background: var(--white); color: var(--red);
+  border: var(--outline);
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+/* --------------------------------------------------------------------------
+   Marquee tapes: two bands crossing at about ±2.5deg. Repeat the text in two
+   identical children of .tape-track so the loop is seamless.
+   -------------------------------------------------------------------------- */
+.tapes { position: relative; z-index: 6; height: 150px; margin-top: -34px; overflow-x: clip; }
+.tape {
+  position: absolute; left: -5%; right: -5%;
+  overflow: hidden;
+  border-block: var(--outline);
+  font-family: var(--font-display);
+}
+.tape--back { top: 28px; transform: rotate(2deg); padding: 10px 0; background: var(--red-deep); color: var(--white); font-size: 22px; }
+.tape--front { top: 14px; transform: rotate(-2.5deg); padding: 12px 0; background: var(--white); color: var(--red); font-size: 26px; }
+.tape-track { display: flex; width: max-content; white-space: nowrap; animation: tape 22s linear infinite; }
+.tape-track > * { padding-inline-end: 36px; }
+.tape--back .tape-track { animation-direction: reverse; }
+
+/* --------------------------------------------------------------------------
+   Playing cards
+   -------------------------------------------------------------------------- */
+.card {
+  position: relative;
+  width: 230px; height: 330px;
+  padding: 20px;
+  display: flex; flex-direction: column; justify-content: space-between;
+  background: var(--white); color: var(--ink);
+  border: var(--outline-thick);
+  border-radius: 20px;
+  box-shadow: 8px 8px 0 var(--ink);
+  font: inherit; font-family: var(--font-body);
+  text-align: left; text-decoration: none;
+  transition: transform .45s var(--ease-spring), translate .2s ease, scale .2s ease;
+}
+a.card, button.card { cursor: pointer; }
+a.card:hover { color: var(--ink); }
+.card[aria-pressed="true"], .card[aria-current] { border-color: var(--red); }
+.card__corner { font-family: var(--font-display); font-size: 26px; line-height: 1; color: var(--red); }
+.card__big { font-family: var(--font-shade); font-size: 86px; line-height: 1; color: var(--red); text-align: center; }
+.card__title { font-family: var(--font-display); font-size: 24px; line-height: 1.1; }
+
+/* A fanned hand: script sets each card's transform and z-index */
+.fan { position: relative; height: 440px; }
+.fan > .card { position: absolute; top: 40px; left: 50%; margin-left: -115px; }
+
+/* --------------------------------------------------------------------------
+   Day tickets and the event list they sit on
+   -------------------------------------------------------------------------- */
+.days { display: flex; flex-wrap: wrap; gap: 4px; padding-left: 12px; }
+.day {
+  position: relative;
+  display: flex; flex-direction: column; align-items: flex-start;
+  margin-right: -10px;
+  padding: 14px 26px;
+  background: var(--white); color: var(--red);
+  border: var(--outline);
+  border-radius: 14px;
+  box-shadow: 4px 4px 0 var(--ink);
+  font: inherit; font-family: var(--font-body);
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform .3s var(--ease-spring);
+}
+.day:nth-child(3n + 1) { transform: rotate(-2deg); }
+.day:nth-child(3n) { transform: rotate(2deg); }
+.day[aria-pressed="true"], .day[aria-current] {
+  z-index: 3;
+  background: var(--red); color: var(--white);
+  transform: translateY(-10px) rotate(-2deg);
+}
+.day__name { font-family: var(--font-display); font-size: 22px; line-height: 1.1; }
+.day__date { font-size: 15px; font-weight: 500; }
+
+.events {
+  position: relative; z-index: 1;
+  padding: 12px 32px;
+  background: var(--white);
+  border: var(--outline-thick);
+  border-radius: 28px;
+  box-shadow: 10px 10px 0 var(--red);
+}
+.days + .events { margin-top: -28px; }
+.event { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; padding: 22px 0; border-bottom: 2px dashed var(--dash); }
+.event__time { min-width: 120px; font-family: var(--font-display); font-size: 18px; color: var(--red); }
+.event__name { flex: 1 1 260px; font-family: var(--font-display); font-size: 22px; }
+.event__place { font-size: 17px; color: var(--muted); }
+
+/* --------------------------------------------------------------------------
+   TV frame: red set, dotted bulb border round a dark screen, "Now showing" tag
+   -------------------------------------------------------------------------- */
+.tv {
+  position: relative;
+  padding: 22px;
+  background: var(--red);
+  border: var(--outline-thick);
+  border-radius: 28px;
+  box-shadow: 10px 10px 0 var(--ink);
+  --focus: var(--white);
+}
+.tv__screen {
+  aspect-ratio: 16 / 7;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px;
+  padding: 20px;
+  overflow: hidden;
+  background: var(--ink); color: var(--white);
+  border: 6px dotted var(--white);
+  border-radius: 16px;
+  text-align: center;
+}
+.tv__tag {
+  position: absolute; top: -26px; right: 40px;
+  transform: rotate(6deg);
+  padding: 8px 16px;
+  background: var(--white); color: var(--red);
+  border: var(--outline);
+  border-radius: 10px;
+  box-shadow: 4px 4px 0 var(--ink);
+  font-family: var(--font-display); font-size: 18px;
+}
+
+/* --------------------------------------------------------------------------
+   Phones
+   -------------------------------------------------------------------------- */
+@media (max-width: 720px) {
+  .fan { height: 420px; }
+  .card { width: 190px; height: 280px; }
+  .fan > .card { margin-left: -95px; }
+  .card__big { font-size: 64px; }
+  .events { padding: 8px 20px; }
+}
+
+/* --------------------------------------------------------------------------
+   Reduced motion: no spinning, scrolling, bobbing, lifting or springing
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  .spin, .tape-track, .bob { animation: none; }
+  .lift, .card, .day { transition: none; }
+  .lift:hover, .lift:focus-visible { translate: none; scale: none; }
+}
