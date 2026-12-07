@@ -1,7 +1,10 @@
-/* Homepage interactions: the 3D hero, countdown, traditions card fan, prize
-   wheel, schedule day tabs and the photo reel. No dependencies. Everything
-   here is an enhancement: without JavaScript the page shows a static red hero,
-   all three traditions, every day's events and a scrollable photo strip. */
+/* Page interactions for the homepage and the schedule pages: the 3D hero,
+   countdown, traditions card fan, prize wheel, schedule day tabs and the
+   photo reel. Each part runs only when its elements are on the page, and
+   Three.js is fetched only where the hero canvas exists. No dependencies.
+   Everything here is an enhancement: without JavaScript the pages show a
+   static red hero, all three traditions, every day's events and a
+   scrollable photo strip. */
 (function () {
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var byId = function (id) { return document.getElementById(id); };
