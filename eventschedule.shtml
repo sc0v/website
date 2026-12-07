@@ -16,7 +16,7 @@
     <div class="wrap page-hero__inner">
       <div class="page-hero__text">
         <p class="eyebrow">Schedule</p>
-        <h1 class="page-hero__title">Event Schedule</h1>
+        <h1 class="page-hero__title page-hero__title--long">Event Schedule</h1>
         <!-- TO DO: Add link to full schedule when we get full schedule from alumni -->
         <p class="page-hero__lede">We have so many fun events planned for Spring Carnival 2024! Check out the <a href="https://www.cmu.edu/engage/alumni/events/campus/spring-carnival/schedule/index.html">full schedule</a> for more.</p>
       </div>

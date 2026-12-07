@@ -19,6 +19,7 @@
   overflow-wrap: anywhere;
 }
 .page-hero__title--long { font-size: clamp(36px, 7.4vw, 100px); }
+@media (max-width: 400px) { .page-hero__title--long { font-size: clamp(28px, 9vw, 36px); } }
 .page-hero__lede { margin: 0; max-width: 640px; font-size: 20px; line-height: 1.6; }
 .page-hero__lede a { color: var(--white); text-decoration-thickness: 2px; }
 .page-hero__lede a:hover { color: var(--pink-text); }

@@ -16,7 +16,7 @@
     <div class="wrap page-hero__inner">
       <div class="page-hero__text">
         <p class="eyebrow">Schedule</p>
-        <h1 class="page-hero__title">Featured Events</h1>
+        <h1 class="page-hero__title page-hero__title--long">Featured Events</h1>
         <p class="page-hero__lede">Here are the top 5 events you won't want to miss this Carnival!</p>
         <a class="pill pill--white lift" href="https://web.cvent.com/event/61f1dc48-6f4b-4c65-bc57-d9470b510f81/websitePage:645d57e4-75eb-4769-b2c0-f201a0bfc6ce">Full schedule ↗<span class="sr-only"> (on Cvent)</span></a>
       </div>

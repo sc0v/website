@@ -82,6 +82,8 @@ a:hover { color: var(--red-deep); }
 .eyebrow { margin: 0; font-family: var(--font-display); font-weight: 400; font-size: 15px; color: var(--red-deep); }
 .on-red .eyebrow { color: var(--pink-text); }
 .h2 { margin: 0; font-family: var(--font-display); font-weight: 400; font-size: clamp(44px, 5vw, 64px); line-height: 1; color: var(--red); }
+/* Phones: let long single words ("Entertainment") fit the column */
+@media (max-width: 480px) { .h2 { font-size: clamp(30px, 9vw, 44px); } }
 
 /* --------------------------------------------------------------------------
    Layout helpers
