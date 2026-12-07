@@ -257,6 +257,40 @@
 .tv__caption { margin-top: 16px; color: var(--white); font-family: var(--font-display); font-size: 18px; text-align: center; }
 
 /* --------------------------------------------------------------------------
+   Committee: member cards that tilt toward the pointer on hover
+   -------------------------------------------------------------------------- */
+.team { display: flex; flex-direction: column; gap: 32px; scroll-margin-top: 24px; }
+.team .h2 { margin: 0; }
+.members { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 36px 28px; margin: 0; padding: 0; list-style: none; }
+.member {
+  display: flex; flex-direction: column;
+  overflow: hidden;
+  background: var(--white);
+  border: var(--outline-thick);
+  border-radius: 22px;
+  box-shadow: 8px 8px 0 var(--ink);
+  transition: transform .45s var(--ease-spring), box-shadow .2s ease, border-color .2s ease;
+}
+.member:nth-child(3n + 1) { rotate: -1.2deg; }
+.member:nth-child(3n + 2) { rotate: .8deg; }
+.member:nth-child(3n) { rotate: -.4deg; }
+@media (hover: hover) {
+  .member:hover { transform: perspective(700px) rotateX(4deg) rotateY(-7deg) translateY(-8px); border-color: var(--red); box-shadow: 12px 12px 0 var(--red); }
+  .member:nth-child(even):hover { transform: perspective(700px) rotateX(4deg) rotateY(7deg) translateY(-8px); }
+}
+.member__photo { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-bottom: var(--outline-thick); }
+.member__photo--initials {
+  display: flex; align-items: center; justify-content: center;
+  background: var(--red); color: var(--white);
+  font-family: var(--font-shade); font-size: 96px;
+  text-shadow: 5px 5px 0 var(--red-deep);
+}
+.member__text { display: flex; flex-direction: column; gap: 6px; padding: 18px 20px 22px; }
+.member__name { margin: 0; color: var(--ink); font-size: 21px; line-height: 1.15; }
+.member__role { margin: 0; color: var(--red); font-weight: 600; font-size: 16px; }
+.member__bio { margin: 4px 0 0; font-size: 16px; line-height: 1.55; }
+
+/* --------------------------------------------------------------------------
    Phones
    -------------------------------------------------------------------------- */
 @media (max-width: 720px) {

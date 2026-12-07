@@ -502,6 +502,7 @@ a.card:hover { color: var(--ink); }
    -------------------------------------------------------------------------- */
 @media (prefers-reduced-motion: reduce) {
   .spin, .tape-track, .bob { animation: none; }
-  .lift, .card, .day, .site-nav__caret { transition: none; }
+  .lift, .card, .day, .site-nav__caret, .member { transition: none; }
+  .member:hover { transform: none !important; }
   .lift:hover, .lift:focus-visible { translate: none; scale: none; }
 }
