@@ -133,8 +133,6 @@
    03 Schedule
    -------------------------------------------------------------------------- */
 .schedule { display: flex; flex-direction: column; gap: 36px; }
-.events__day { margin: 14px 0 0; color: var(--red-deep); font-size: 15px; }
-.events__note { margin: 0; padding: 18px 0 10px; color: var(--muted); font-size: 16px; }
 .schedule__note { margin: 0; color: var(--muted); font-size: 16px; }
 
 /* --------------------------------------------------------------------------

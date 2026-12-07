@@ -260,9 +260,12 @@ a.card:hover { color: var(--ink); }
 }
 .days:not([hidden]) ~ .events { margin-top: -28px; }
 .event { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; padding: 22px 0; border-bottom: 2px dashed var(--dash); }
-.event__time { min-width: 120px; font-family: var(--font-display); font-size: 18px; color: var(--red); }
-.event__name { flex: 1 1 260px; font-family: var(--font-display); font-size: 22px; }
+.event__time { order: -1; min-width: 120px; font-family: var(--font-display); font-size: 18px; color: var(--red); }
+.event__name { flex: 1 1 260px; margin: 0; color: var(--ink); font-family: var(--font-display); font-weight: 400; font-size: 22px; line-height: 1.2; }
 .event__place { font-size: 17px; color: var(--muted); }
+.events__day { margin: 14px 0 0; color: var(--red-deep); font-size: 15px; }
+.events__note { margin: 0; padding: 18px 0 10px; color: var(--muted); font-size: 16px; }
+.event__desc { flex-basis: 100%; margin: 0; max-width: 760px; font-size: 17px; line-height: 1.6; }
 
 /* --------------------------------------------------------------------------
    TV frame: red set, dotted bulb border round a dark screen, "Now showing" tag

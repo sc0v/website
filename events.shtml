@@ -1,111 +1,106 @@
 <!doctype html>
-<html class="no-js" lang="en">
-  <head>
-    <title>Events - Carnegie Mellon Spring Carnival</title>
-    <!--#include virtual="html/head.html" -->
-    <!--#include virtual="html/head-legacy.html" -->
-  </head>
-  <body>
-    <!--#include virtual="html/google-tag-manager.html" -->
+<html lang="en">
 
-    <div id="all">      
-      <header class="row header schedule">
-        <!--#include virtual="html/header.html" -->
-      </header>
+<head>
+  <title>Events - Carnegie Mellon Spring Carnival</title>
+  <!--#include virtual="html/head.html" -->
+  <link rel="stylesheet" href="css/inner.css" />
+</head>
 
-      <!--#include virtual="html/navigation.html" -->
-          
-      <article class="main" id="main">  
-        <div class="row">
-          <div class="large-10 large-centered columns">
-            <!-- TO DO: Add link to full schedule when we get full schedule from alumni -->
-            <p>Here are the top 5 events you won't want to miss this Carnival! <!-- Check out the <a href="http://carnival2015.mobmovr.com">full schedule</a> for more.--> </p>
-          </div>
-        </div>
-               
-        <br />
-        <!-- <div class="content active"> -->  
+<body>
+  <!--#include virtual="html/google-tag-manager.html" -->
+  <!--#include virtual="html/header.html" -->
 
-        <div class="row">
-          <div class="large-10 large-centered columns">
-            <h2>TOP 5 EVENTS:</h2><br />
-          </div>
-        </div>
-                        
-        <div class="row">
-          <div class="large-5 push-1 columns smalltype">
-            <h3>1. MIDWAY OPENING CEREMONY</h3>
-            <p>Join us for the official opening ceremony for Midway as we unveil the newly-completed booths! Our students have worked day and night, implementing technology and creativity to build an amazing gallery of talent!<br /><br /></p>
-            <!-- TO DO: Add location date, time, and location -->
-          </div>
-          <div class="large-5 pull-1 columns">
-            <img class="border" src="img/schedule/top1.jpg" alt="Opening Ceremony" />
-          </div>
-        </div>
+  <header class="page-hero on-red">
+    <!--#include virtual="html/navigation.html" -->
+    <div class="wrap page-hero__inner">
+      <div class="page-hero__text">
+        <p class="eyebrow">Schedule</p>
+        <h1 class="page-hero__title">Featured Events</h1>
+        <p class="page-hero__lede">Here are the top 5 events you won't want to miss this Carnival!</p>
+        <a class="pill pill--white lift" href="https://web.cvent.com/event/61f1dc48-6f4b-4c65-bc57-d9470b510f81/websitePage:645d57e4-75eb-4769-b2c0-f201a0bfc6ce">Full schedule ↗<span class="sr-only"> (on Cvent)</span></a>
+      </div>
+      <div class="ticket page-hero__ticket" aria-hidden="true">
+        <div class="ticket__body"><span class="ticket__kicker">Admit all</span><span class="ticket__big">Top 5</span><span class="ticket__small">Spring Carnival</span></div>
+        <div class="ticket__stub">Events</div>
+      </div>
+    </div>
+  </header>
 
-        <br class="spacer" />
+  <div class="tapes" aria-hidden="true">
+    <div class="tape tape--back"><div class="tape-track"><span>Midway ★ Buggy ★ Concert ★ Comedian ★ Mobot ★ Midway ★ Buggy ★ Concert ★ Comedian ★ Mobot ★</span><span>Midway ★ Buggy ★ Concert ★ Comedian ★ Mobot ★ Midway ★ Buggy ★ Concert ★ Comedian ★ Mobot ★</span></div></div>
+    <div class="tape tape--front"><div class="tape-track"><span>Top 5 events ● Spring Carnival ● Top 5 events ● Spring Carnival ●</span><span>Top 5 events ● Spring Carnival ● Top 5 events ● Spring Carnival ●</span></div></div>
+  </div>
 
-        <div class="row">
-          <div class="large-5 push-1 columns">
-            <img class="border" src="img/schedule/top2.jpg" alt="Buggy Final Races" />
+  <main id="main" class="wrap page">
+    <!-- TO DO: Add date, time, and location for each event -->
+    <ol class="top-events" aria-label="Top 5 events">
+        <li class="top-event" aria-labelledby="top-1">
+          <div class="ticket">
+            <div class="ticket__body">
+              <h2 id="top-1"><span class="sr-only">1. </span>Midway Opening Ceremony</h2>
+              <p>Join us for the official opening ceremony for Midway as we unveil the newly-completed booths! Our students have worked day and night, implementing technology and creativity to build an amazing gallery of talent!</p>
+            </div>
+            <div class="ticket__stub" aria-hidden="true">No. 1</div>
           </div>
-          <div class="large-5 pull-1 columns smalltype">
-            <h3>2. BUGGY FINAL RACES</h3>
-            <p>Teams of 5 atheletes (the pushers) push an un-motorized vehicle (a buggy) containing a driver around a 0.84 mile course in a relay format where the vehicle serves as the baton.<br /><br /></p>
-            <!-- TO DO: Add location date, time, and location -->
+          <figure class="frame"><img src="img/schedule/top1.jpg" width="5400" height="3594" alt="Speakers in coats cut a ribbon with large scissors to open Midway" /></figure>
+        </li>
+        <li class="top-event" aria-labelledby="top-2">
+          <div class="ticket">
+            <div class="ticket__body">
+              <h2 id="top-2"><span class="sr-only">2. </span>Buggy Final Races</h2>
+              <p>Teams of 5 athletes (the pushers) push an un-motorized vehicle (a buggy) containing a driver around a 0.84 mile course in a relay format where the vehicle serves as the baton.</p>
+            </div>
+            <div class="ticket__stub" aria-hidden="true">No. 2</div>
           </div>
-        </div>        
-            
-        <br class="spacer" />    
-            
-        <div class="row">
-          <div class="large-5 push-1 columns smalltype">
-            <h3>3. CONCERT</h3>
-            <p>AB Concerts has brought incredible artists to campus for Carnival every year. Previous acts include Mac Miller, Icona Pop, Lupe Fiasco, Passion Pit. AB also features local talent like student Kai Roberts (Tepper '15)<br /><br /></p>
-            <!-- TO DO: Add location date, time, and location -->
+          <figure class="frame"><img src="img/schedule/top2.jpg" width="700" height="550" alt="A pusher drives a blue and green buggy past spectators lining the course" loading="lazy" /></figure>
+        </li>
+        <li class="top-event" aria-labelledby="top-3">
+          <div class="ticket">
+            <div class="ticket__body">
+              <h2 id="top-3"><span class="sr-only">3. </span>Concert</h2>
+              <p>AB Concerts has brought incredible artists to campus for Carnival every year. Previous acts include Mac Miller, Icona Pop, Lupe Fiasco, Passion Pit. AB also features local talent like student Kai Roberts (Tepper '15)</p>
+            </div>
+            <div class="ticket__stub" aria-hidden="true">No. 3</div>
           </div>
-          <div class="large-5 pull-1 columns">
-            <img class="border" src="img/schedule/top3.jpg" alt="Concert" />
+          <figure class="frame"><img src="img/schedule/top3.jpg" width="700" height="550" alt="A rapper in a grey hoodie performs at the Carnival concert under pink and red stage lights" loading="lazy" /></figure>
+        </li>
+        <li class="top-event" aria-labelledby="top-4">
+          <div class="ticket">
+            <div class="ticket__body">
+              <h2 id="top-4"><span class="sr-only">4. </span>Comedian</h2>
+              <p>In addition to the concert, AB also hosts a comedy show every Carnival. Recent acts include Hannibal Buress and Nick Offerman. So many people come that we often only have standing room!</p>
+            </div>
+            <div class="ticket__stub" aria-hidden="true">No. 4</div>
           </div>
-        </div>
-           
-        <br class="spacer" />
+          <figure class="frame"><img src="img/schedule/top4.jpg" width="700" height="550" alt="A comedian with a microphone performs under a white tent" loading="lazy" /></figure>
+        </li>
+        <li class="top-event" aria-labelledby="top-5">
+          <div class="ticket">
+            <div class="ticket__body">
+              <h2 id="top-5"><span class="sr-only">5. </span>Mobot Races</h2>
+              <p>Showing off Carnegie Mellon’s technological prowess are the MoBot races! The Robotics club on campus works all year to bring these little guys to life during Carnival weekend!</p>
+            </div>
+            <div class="ticket__stub" aria-hidden="true">No. 5</div>
+          </div>
+          <figure class="frame"><img src="img/schedule/top5.jpg" width="700" height="550" alt="Spectators line a roped-off walkway painted with the white Mobot course and its gates" loading="lazy" /></figure>
+        </li>
+    </ol>
 
-        <div class="row">
-          <div class="large-5 push-1 columns">
-            <img class="border" src="img/schedule/top4.jpg" alt="Concert" />
-          </div>
-          <div class="large-5 pull-1 columns smalltype">
-            <h3>4. COMEDIAN</h3>
-            <p>In addition to the concert, AB also hosts a comedy show every Carnival. Recent acts include Hannibal Buress and Nick Offerman. So many people come that we often only have standing room!<br /><br /></p>
-            <!-- TO DO: Add location date, time, and location -->
-          </div>
-        </div>
-            
-        <br class="spacer" />
-        
-        <div class="row">
-          <div class="large-5 push-1 columns smalltype">
-            <h3>5. MOBOT RACES</h3>
-            <p>Showing off Carnegie Mellon’s technological prowess are the MoBot races! The Robotics club on campus works all year to bring these little guys to life during Carnival weekend!<br /><br /></p>
-            <!-- TO DO: Add location date, time, and location -->
-          </div>
-          <div class="large-5 pull-1 columns">
-            <img class="border" src="img/schedule/top5.jpg" alt="Mobot Races" />
-          </div>
-        </div>
-            
-        <br class="spacer" />
-    
-        <br class="largespacer" />
-      </article>
+    <section class="callout on-red" aria-labelledby="full-title">
+      <div class="callout__text">
+        <h2 id="full-title">Everything else</h2>
+        <p>Find every listing on the Cvent schedule, and check which booths are open on Booth Status.</p>
+      </div>
+      <div class="button-row">
+        <a class="pill pill--white lift" href="https://web.cvent.com/event/61f1dc48-6f4b-4c65-bc57-d9470b510f81/websitePage:645d57e4-75eb-4769-b2c0-f201a0bfc6ce">Full schedule ↗<span class="sr-only"> (on Cvent)</span></a>
+        <a class="pill pill--ghost-white lift" href="downtime.shtml">Booth status</a>
+      </div>
+    </section>
+  </main>
 
-      <!--#include virtual="html/footer.html" -->
-    </div><!-- end all-->
-           
-    <!--#include virtual="html/script.html" -->
-    <!--#include virtual="html/script-legacy.html" -->
-    <script>$("#nav-schedule").addClass("active");</script>
-    <script>$("#nav-events").addClass("active");</script>
-  </body>
+  <!--#include virtual="html/footer.html" -->
+  <!--#include virtual="html/script.html" -->
+</body>
+
 </html>

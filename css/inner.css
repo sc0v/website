@@ -14,11 +14,11 @@
   margin: 0;
   color: var(--white);
   font-family: var(--font-shade); font-weight: 400;
-  font-size: clamp(56px, 10vw, 136px); line-height: .95;
+  font-size: clamp(40px, 11.4vw, 136px); line-height: .95;
   text-shadow: 6px 6px 0 var(--red-deep);
   overflow-wrap: anywhere;
 }
-.page-hero__title--long { font-size: clamp(44px, 7.4vw, 100px); }
+.page-hero__title--long { font-size: clamp(36px, 7.4vw, 100px); }
 .page-hero__lede { margin: 0; max-width: 640px; font-size: 20px; line-height: 1.6; }
 .page-hero__lede a { color: var(--white); text-decoration-thickness: 2px; }
 .page-hero__lede a:hover { color: var(--pink-text); }
@@ -178,6 +178,32 @@
 .page-hero__cards--logo .card:last-child .card__logo { padding: 6px 0; }
 
 /* --------------------------------------------------------------------------
+   Schedule pages: ticket in the header, day tabs, top events
+   -------------------------------------------------------------------------- */
+.page-hero__ticket { position: relative; flex: 0 0 auto; transform: rotate(7deg); }
+.page-hero__ticket .ticket__body { padding: 26px 32px; gap: 4px; }
+.page-hero__ticket .ticket__stub { padding: 12px 10px; font-size: 17px; }
+.page-hero__ticket .ticket__kicker { font-family: var(--font-display); font-size: 16px; color: var(--red-deep); }
+.page-hero__ticket .ticket__big { font-family: var(--font-display); font-size: 46px; line-height: 1.1; color: var(--red); }
+.page-hero__ticket .ticket__small { font-size: 17px; font-weight: 500; }
+
+.schedule-days { display: flex; flex-direction: column; gap: 36px; }
+.schedule-days .event__time { min-width: 200px; }
+.schedule-days .event { gap: 10px 28px; }
+
+.top-events { display: flex; flex-direction: column; gap: 88px; margin: 0; padding: 0; list-style: none; }
+.top-event { display: flex; flex-wrap: wrap; align-items: center; gap: 40px 64px; }
+.top-event:nth-child(even) .frame { order: -1; }
+.top-event .frame { flex: 1 1 380px; min-width: 0; max-width: 500px; }
+.top-event:nth-child(odd) .frame img { rotate: 2deg; }
+.top-event:nth-child(even) .frame img { rotate: -2deg; }
+.top-event .ticket { flex: 1 1 440px; min-width: 0; }
+.top-event .ticket__body { flex: 1 1 auto; gap: 12px; padding: 28px 30px; }
+.top-event h2 { margin: 0; color: var(--red); font-size: clamp(26px, 3vw, 36px); line-height: 1.1; }
+.top-event p { margin: 0; font-size: 18px; line-height: 1.6; }
+.top-event .ticket__stub { font-size: 18px; }
+
+/* --------------------------------------------------------------------------
    Phones
    -------------------------------------------------------------------------- */
 @media (max-width: 720px) {
@@ -199,6 +225,8 @@
   .theme-wall .card { width: 160px; height: 220px; padding: 12px; }
   .theme-wall .card__title { font-size: 14px; }
   .theme-entry:nth-child(even) .logo-plate { order: 0; }
+  .top-event:nth-child(even) .frame { order: 0; }
+  .page-hero__ticket { transform: rotate(4deg); }
   .logo-plate { flex-basis: 100%; }
   .more-cards .card { flex: 1 1 0; width: auto; height: auto; aspect-ratio: 23 / 33; max-width: 190px; padding: 14px; }
   .more-cards .card__big { font-size: 56px; }
