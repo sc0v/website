@@ -1,59 +1,53 @@
 <!doctype html>
-<html class="no-js" lang="en">
-  <head>
-    <title>Webcam - Carnegie Mellon Spring Carnival</title>
-    <!--#include virtual="html/head.html" -->
-    <!--#include virtual="html/head-legacy.html" -->
-  </head>
-  <body>
-    <!--#include virtual="html/google-tag-manager.html" -->
+<html lang="en">
 
-    <div id="all">      
-      <header class="row header webcam">
-        <!--#include virtual="html/header.html" -->
-      </header>
+<head>
+  <title>Webcam - Carnegie Mellon Spring Carnival</title>
+  <!--#include virtual="html/head.html" -->
+  <link rel="stylesheet" href="css/inner.css" />
+</head>
 
-      <!--#include virtual="html/navigation.html" -->
-      
-      <article class="main" id="main">  
-        <div class="row">
-          <div class="large-10 large-centered columns">
-            <p>Check out Build Week and Carnival 2019 &mdash; live!</p>
-          </div>
-        </div>
+<body>
+  <!--#include virtual="html/google-tag-manager.html" -->
+  <!--#include virtual="html/header.html" -->
 
-        <div class="row">
-          <div class="large-11 large-centered columns">
-            <div class="flex-video widescreen" style="padding-top: 0">
-              <iframe src="https://www.youtube.com/embed/ElSc-MjWoy4?autoplay=1&rel=0&showinfo=0" frameborder="0" allowfullscreen></iframe>
-            </div>
-            <br />
-            <span class="title">A live video of the Carnival 2019 Midway</span>
-          </div>
-        </div>
+  <header class="page-hero on-red">
+    <!--#include virtual="html/navigation.html" -->
+    <div class="wrap page-hero__inner">
+      <div class="page-hero__text">
+        <p class="eyebrow">Midway camera</p>
+        <h1 class="page-hero__title">Webcam</h1>
+        <p class="page-hero__lede">Check out Build Week and Carnival 2019 &mdash; live!</p>
+      </div>
+    </div>
+  </header>
 
-        <!--
-        <br class="largespacer">
+  <div class="tapes" aria-hidden="true">
+    <div class="tape tape--back"><div class="tape-track"><span>Build Week ★ Midway ★ Build Week ★ Midway ★ Build Week ★ Midway ★</span><span>Build Week ★ Midway ★ Build Week ★ Midway ★ Build Week ★ Midway ★</span></div></div>
+    <div class="tape tape--front"><div class="tape-track"><span>Webcam ● Live ● Webcam ● Live ● Webcam ● Live ●</span><span>Webcam ● Live ● Webcam ● Live ● Webcam ● Live ●</span></div></div>
+  </div>
 
-        <div class="row">
-          <div class="large-11 large-centered columns">
-            <div class="flex-video widescreen" style="padding-top: 0">
-              <iframe src="https://www.youtube.com/embed/49hrfaUvADY?autoplay=1&rel=0&showinfo=0" frameborder="0" allowfullscreen></iframe>
-            </div>
-            <br />
-            <span class="title">A live video of the Carnival 2017 Rides</span>
-          </div>
-        </div>
-        -->
+  <main id="main" class="wrap page">
+    <figure class="tv tv--video">
+      <div class="tv__screen tv__screen--video">
+        <iframe src="https://www.youtube.com/embed/ElSc-MjWoy4?autoplay=1&rel=0&showinfo=0" title="A live video of the Carnival 2019 Midway" frameborder="0" allowfullscreen></iframe>
+      </div>
+      <div class="tv__tag" aria-hidden="true">Live</div>
+      <figcaption class="tv__caption">A live video of the Carnival 2019 Midway</figcaption>
+    </figure>
 
-        <br class="largespacer" />
-      </article>
+    <!--
+    <figure class="tv tv--video">
+      <div class="tv__screen tv__screen--video">
+        <iframe src="https://www.youtube.com/embed/49hrfaUvADY?autoplay=1&rel=0&showinfo=0" title="A live video of the Carnival 2017 Rides" frameborder="0" allowfullscreen></iframe>
+      </div>
+      <figcaption class="tv__caption">A live video of the Carnival 2017 Rides</figcaption>
+    </figure>
+    -->
+  </main>
 
-      <!--#include virtual="html/footer.html" -->
-    </div><!-- end all-->
-           
-    <!--#include virtual="html/script.html" -->
-    <!--#include virtual="html/script-legacy.html" -->
-    <script>$("#nav-webcam").addClass("active");</script>
-  </body>
+  <!--#include virtual="html/footer.html" -->
+  <!--#include virtual="html/script.html" -->
+</body>
+
 </html>
