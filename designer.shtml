@@ -1,65 +1,62 @@
 <!doctype html>
-<html class="no-js" lang="en">
+<html lang="en">
 
 <head>
-  <title>Theme Designer - Carnegie Mellon Spring Carnival</title>
+  <title>Theme Logo Designer - Carnegie Mellon Spring Carnival</title>
   <!--#include virtual="html/head.html" -->
-  <!--#include virtual="html/head-legacy.html" -->
+  <link rel="stylesheet" href="css/inner.css" />
 </head>
 
 <body>
   <!--#include virtual="html/google-tag-manager.html" -->
+  <!--#include virtual="html/header.html" -->
 
-  <div id="all">
-    <header class="row header home">
-      <!--#include virtual="html/header.html" -->
-    </header>
-
+  <header class="page-hero on-red">
     <!--#include virtual="html/navigation.html" -->
+    <div class="wrap page-hero__inner">
+      <div class="page-hero__text">
+        <p class="eyebrow">Theme</p>
+        <h1 class="page-hero__title page-hero__title--long">Theme Logo Designer</h1>
+        <p class="page-hero__lede">Each fall, Spring Carnival Committee selects a new theme for the following Spring Carnival. The logo is then designed by one of the CMU students. Meet our logo designer for Spring Carnival 2027 theme <strong>Board Games</strong>!</p>
+      </div>
+      <div class="page-hero__cards page-hero__cards--logo" aria-hidden="true">
+        <div class="card"><span class="card__corner">27</span><span class="card__big">27</span><span class="card__title">Theme</span></div>
+        <div class="card"><span class="card__corner">2027</span><span class="card__logo"><img src="img/2027_logo.png" width="1466" height="787" alt="" /></span><span class="card__title">Board Games</span></div>
+      </div>
+    </div>
+  </header>
 
-    <article class="main" id="main">
-        <div class="row">
-          <h1>
-            <center><b>Theme Logo Designer</b></center>
-          </h1>
-          <br/>
-          <div class="large-10 large-centered columns">
-            <p>Each fall, Spring Carnival Committee selects a new theme for the 
-                following Spring Carnival. The logo is then designed
-                by one of the CMU students. Meet our logo designer for Spring Carnival
-                2027 theme <strong>Board Games</strong>!
-            </p>
-          </div>
+  <div class="tapes" aria-hidden="true">
+    <div class="tape tape--back"><div class="tape-track"><span>Pawns ★ Dice ★ Cards ★ Tiles ★ Tokens ★ Spinners ★ Pawns ★ Dice ★ Cards ★ Tiles ★ Tokens ★ Spinners ★</span><span>Pawns ★ Dice ★ Cards ★ Tiles ★ Tokens ★ Spinners ★ Pawns ★ Dice ★ Cards ★ Tiles ★ Tokens ★ Spinners ★</span></div></div>
+    <div class="tape tape--front"><div class="tape-track"><span>Board Games ● Spring Carnival 2027 ● Board Games ● Spring Carnival 2027 ●</span><span>Board Games ● Spring Carnival 2027 ● Board Games ● Spring Carnival 2027 ●</span></div></div>
+  </div>
 
-          <br class="spacer" />
+  <main id="main" class="wrap page">
 
-            <div class="large-9 large-centered columns">
-            <div class="row person">
-                <br class="spacer" />
-                <br class="spacer" />
-                <div class="large-5 columns smalltype">
-                    <img class="border" src="img/committee/Suhl.jpg" />
-                </div>
-                <div class="large-7 columns smalltype">
-                    <h3>Suhl Hong</h3>
-                    <br/>
-                    <p>Hello, my name is Suhl, a sophomore here. When designing this year's logo, I asked a lot of my peers for critique to make it as best as possible with my abilities. Thank you so much, my friends and design upperclassmen (Luke, Arden, Maddie, Sophie, Aru, Sonya, and so much more) for their insight! I&rsquo;m into all sorts of arts and design. Feel free to reach out with any questions! Have a lot of fun at Carnival 2027!!
-                    </p>
-                </div>
-            </div>
-            <br class="spacer" /><br/><br/>
-            </div> 
+    <section class="profile" aria-labelledby="designer-name">
+      <figure class="frame">
+        <img src="img/committee/Suhl.jpg" width="545" height="731" alt="Suhl Hong, holding a pair of headphones to one ear" />
+      </figure>
+      <div class="profile__text">
+        <p class="eyebrow">2027 theme logo</p>
+        <h2 class="h2" id="designer-name">Suhl Hong</h2>
+        <p>Hello, my name is Suhl, a sophomore here. When designing this year's logo, I asked a lot of my peers for critique to make it as best as possible with my abilities. Thank you so much, my friends and design upperclassmen (Luke, Arden, Maddie, Sophie, Aru, Sonya, and so much more) for their insight! I&rsquo;m into all sorts of arts and design. Feel free to reach out with any questions! Have a lot of fun at Carnival 2027!!</p>
+      </div>
+    </section>
+
+    <section class="theme-entry" aria-labelledby="logo-title">
+      <div class="logo-plate"><img src="img/2027_logo.png" width="1466" height="787" alt="Board Games logo with a game pawn, a die and a playing card showing a Scottie dog" loading="lazy" /></div>
+      <div class="theme-entry__text">
+        <h2 class="h2" id="logo-title"><span class="theme-entry__year">The 2027 logo</span>Board Games</h2>
+        <div class="button-row">
+          <a class="pill pill--red lift" href="pastThemes.shtml">See past themes</a>
         </div>
-    </article>
-<!--#include virtual="html/footer.html" -->
-</div>
+      </div>
+    </section>
+  </main>
 
-<!--#include virtual="html/script.html" -->
-<!--#include virtual="html/script-legacy.html" -->
-<script src="js/jquery.cookie.js"></script>
-<script src="js/animation.js"></script>
-<script>$("#nav-theme").addClass("active");</script>
-<script>$("#nav-designer").addClass("active");</script>
+  <!--#include virtual="html/footer.html" -->
+  <!--#include virtual="html/script.html" -->
 </body>
 
 </html>

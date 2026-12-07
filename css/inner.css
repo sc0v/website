@@ -18,6 +18,7 @@
   text-shadow: 6px 6px 0 var(--red-deep);
   overflow-wrap: anywhere;
 }
+.page-hero__title--long { font-size: clamp(44px, 7.4vw, 100px); }
 .page-hero__lede { margin: 0; max-width: 640px; font-size: 20px; line-height: 1.6; }
 .page-hero__lede a { color: var(--white); text-decoration-thickness: 2px; }
 .page-hero__lede a:hover { color: var(--pink-text); }
@@ -124,6 +125,59 @@
 .more-cards .card:hover, .more-cards .card:focus-visible { border-color: var(--red); }
 
 /* --------------------------------------------------------------------------
+   Theme logos: playing cards that hold a logo, the past-themes card wall,
+   and the entry for each year
+   -------------------------------------------------------------------------- */
+.card__logo { flex: 1 1 auto; min-height: 0; display: flex; align-items: center; justify-content: center; padding: 10px 0; }
+.card__logo img { display: block; max-width: 100%; max-height: 100%; object-fit: contain; }
+.card__logo--dark, .logo-plate--dark { background: var(--ink); border-radius: 12px; padding: 12px; }
+
+.theme-wall { display: flex; flex-wrap: wrap; justify-content: center; gap: 28px 0; margin: 0; padding: 20px 0 0 24px; list-style: none; }
+.theme-wall > li { margin-left: -24px; }
+.theme-wall .card { width: 200px; height: 270px; padding: 16px; gap: 6px; color: var(--ink); text-decoration: none; }
+.theme-wall .card__corner { font-size: 20px; }
+.theme-wall .card__title { font-size: 17px; }
+.theme-wall > li:nth-child(4n + 1) .card { rotate: -6deg; }
+.theme-wall > li:nth-child(4n + 2) .card { rotate: 3deg; }
+.theme-wall > li:nth-child(4n + 3) .card { rotate: -2deg; }
+.theme-wall > li:nth-child(4n) .card { rotate: 5deg; }
+.theme-wall > li:hover, .theme-wall > li:focus-within { position: relative; z-index: 2; }
+.theme-wall .card:hover, .theme-wall .card:focus-visible { border-color: var(--red); }
+
+.theme-list { display: flex; flex-direction: column; gap: 72px; margin: 0; padding: 0; list-style: none; }
+.theme-entry { display: flex; flex-wrap: wrap; align-items: center; gap: 32px 64px; scroll-margin-top: 32px; }
+.theme-entry:nth-child(even) .logo-plate { order: 1; }
+.theme-entry__text { flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 16px; }
+.theme-entry__text h3 { margin: 0; color: var(--red); font-size: clamp(30px, 3.4vw, 44px); line-height: 1.05; }
+.theme-entry__year { display: block; color: var(--red-deep); font-size: 17px; }
+.theme-entry__text p { margin: 0; font-size: 18px; line-height: 1.6; }
+.logo-plate {
+  flex: 0 1 380px; min-width: 0;
+  display: flex; align-items: center; justify-content: center;
+  aspect-ratio: 4 / 3;
+  padding: 24px;
+  background: var(--white);
+  border: var(--outline-thick);
+  border-radius: 24px;
+  box-shadow: var(--shadow-red);
+  rotate: -2deg;
+}
+.theme-entry:nth-child(even) .logo-plate { rotate: 2deg; }
+.logo-plate img { display: block; max-width: 100%; max-height: 100%; object-fit: contain; }
+.logo-plate--dark { padding: 24px; border-radius: 24px; background: var(--ink); }
+.theme-entry--compact .logo-plate { flex-basis: 260px; }
+.back-to-wall { font-family: var(--font-display); font-size: 15px; text-decoration: none; }
+
+/* Designer profile */
+.profile { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 40px 64px; }
+.profile .frame { flex: 0 1 340px; }
+.profile .frame img { rotate: -2deg; }
+.profile__text { flex: 1 1 440px; min-width: 0; display: flex; flex-direction: column; gap: 18px; }
+.profile__text h2 { margin: 0; }
+.profile__text p { margin: 0; font-size: 19px; line-height: 1.65; }
+.page-hero__cards--logo .card:last-child .card__logo { padding: 6px 0; }
+
+/* --------------------------------------------------------------------------
    Phones
    -------------------------------------------------------------------------- */
 @media (max-width: 720px) {
@@ -140,6 +194,12 @@
   .lineup dd { text-align: left; }
   .callout { padding: 32px 24px; }
   .more-cards { flex-wrap: nowrap; gap: 16px; }
+  .theme-wall { padding-left: 14px; gap: 20px 0; }
+  .theme-wall > li { margin-left: -14px; }
+  .theme-wall .card { width: 160px; height: 220px; padding: 12px; }
+  .theme-wall .card__title { font-size: 14px; }
+  .theme-entry:nth-child(even) .logo-plate { order: 0; }
+  .logo-plate { flex-basis: 100%; }
   .more-cards .card { flex: 1 1 0; width: auto; height: auto; aspect-ratio: 23 / 33; max-width: 190px; padding: 14px; }
   .more-cards .card__big { font-size: 56px; }
   .more-cards .card__title { font-size: 18px; }
