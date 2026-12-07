@@ -4,8 +4,6 @@
    ========================================================================== */
 
 .home-main { display: flex; flex-direction: column; gap: 120px; padding-top: 40px; }
-.stack-sm { display: flex; flex-direction: column; gap: 10px; }
-.button-row { display: flex; flex-wrap: wrap; gap: 12px; }
 
 /* --------------------------------------------------------------------------
    Hero
@@ -179,10 +177,6 @@
 .committee { display: flex; flex-wrap: wrap; align-items: center; gap: 48px; }
 .committee__text { flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 18px; }
 .committee__text p { margin: 0; max-width: 640px; font-size: 18px; line-height: 1.6; }
-.chips { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; padding: 0; list-style: none; }
-.chips .chip:nth-child(1) { rotate: -2deg; }
-.chips .chip:nth-child(2) { rotate: 1.5deg; }
-.chips .chip:nth-child(3) { rotate: -1deg; }
 .committee__funding { position: relative; flex: 0 1 360px; transform: rotate(3deg); }
 .committee__funding .ticket__body { gap: 14px; padding: 22px; }
 .committee__funding img { display: block; width: 100%; height: auto; }

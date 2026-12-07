@@ -89,6 +89,8 @@ a:hover { color: var(--red-deep); }
 /* Page-width wrapper (not .container: the Booth Status page already uses that id/class) */
 .wrap { width: 100%; max-width: 1200px; margin-inline: auto; padding-inline: 32px; }
 .row-between { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px; }
+.stack-sm { display: flex; flex-direction: column; gap: 10px; }
+.button-row { display: flex; flex-wrap: wrap; gap: 12px; }
 
 /* --------------------------------------------------------------------------
    Motion
@@ -169,6 +171,12 @@ a:hover { color: var(--red-deep); }
   border-radius: 999px;
   font-weight: 600;
 }
+a.chip { text-decoration: none; }
+a.chip:hover { background: var(--red); color: var(--white); }
+.chips { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.chips .chip:nth-child(3n + 1) { rotate: -2deg; }
+.chips .chip:nth-child(3n + 2) { rotate: 1.5deg; }
+.chips .chip:nth-child(3n) { rotate: -1deg; }
 
 /* --------------------------------------------------------------------------
    Marquee tapes: two bands crossing at about ±2.5deg. Repeat the text in two
