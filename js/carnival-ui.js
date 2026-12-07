@@ -41,10 +41,10 @@
   var rollBtn = byId('roll-btn');
   if (rollBtn) rollBtn.addEventListener('click', function () { if (scene) scene.roll(); });
 
-  /* ---- Countdown to the Midway opening (visitor's local time) -----------
-     [PLACEHOLDER] Midnight on April 15, 2027 until the real opening time is
-     confirmed. Months are 0-based: 3 = April. */
-  var target = new Date(2027, 3, 15, 0, 0, 0).getTime();
+  /* ---- Countdown to the Midway opening: 3pm on April 15, 2027 in
+     Pittsburgh (EDT, UTC-4), so 19:00 UTC for every visitor. Months are
+     0-based: 3 = April. */
+  var target = Date.UTC(2027, 3, 15, 19, 0, 0);
   var cdDays = byId('cd-days'), cdHours = byId('cd-hours'), cdMins = byId('cd-mins');
   function tick() {
     var ms = Math.max(0, target - Date.now());

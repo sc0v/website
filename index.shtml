@@ -108,8 +108,7 @@
           <a class="pill pill--ghost-white lift" href="pastThemes.shtml">Past themes</a>
         </div>
       </div>
-      <!-- [PLACEHOLDER] Wheel slices: confirm Rides, Food and Concert, or swap them.
-           The labels are read from the <text> elements, so edit them here only. -->
+      <!-- Wheel slices: the labels are read from the <text> elements, so edit them here only. -->
       <div class="wheel">
         <div class="wheel__stage">
           <svg class="wheel__svg" id="wheel-svg" viewBox="0 0 360 360" aria-hidden="true" focusable="false"><circle cx="180" cy="180" r="178" fill="#1B1B1F"/><path d="M180 180 L94.0 31.0 A172 172 0 0 1 266.0 31.0 Z" fill="#C41230" stroke="#1B1B1F" stroke-width="3"></path><text x="180" y="62" transform="rotate(0 180 180)" text-anchor="middle" font-family="Bungee, sans-serif" font-size="20" fill="#FFFFFF">BOOTH</text><path d="M180 180 L266.0 31.0 A172 172 0 0 1 352.0 180.0 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3"></path><text x="180" y="62" transform="rotate(60 180 180)" text-anchor="middle" font-family="Bungee, sans-serif" font-size="20" fill="#C41230">BUGGY</text><path d="M180 180 L352.0 180.0 A172 172 0 0 1 266.0 329.0 Z" fill="#C41230" stroke="#1B1B1F" stroke-width="3"></path><text x="180" y="62" transform="rotate(120 180 180)" text-anchor="middle" font-family="Bungee, sans-serif" font-size="20" fill="#FFFFFF">MOBOT</text><path d="M180 180 L266.0 329.0 A172 172 0 0 1 94.0 329.0 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3"></path><text x="180" y="62" transform="rotate(180 180 180)" text-anchor="middle" font-family="Bungee, sans-serif" font-size="20" fill="#C41230">RIDES</text><path d="M180 180 L94.0 329.0 A172 172 0 0 1 8.0 180.0 Z" fill="#C41230" stroke="#1B1B1F" stroke-width="3"></path><text x="180" y="62" transform="rotate(240 180 180)" text-anchor="middle" font-family="Bungee, sans-serif" font-size="20" fill="#FFFFFF">FOOD</text><path d="M180 180 L8.0 180.0 A172 172 0 0 1 94.0 31.0 Z" fill="#FFFFFF" stroke="#1B1B1F" stroke-width="3"></path><text x="180" y="62" transform="rotate(300 180 180)" text-anchor="middle" font-family="Bungee, sans-serif" font-size="20" fill="#C41230">CONCERT</text><circle cx="180" cy="180" r="30" fill="#fff" stroke="#1B1B1F" stroke-width="3"/><circle cx="180" cy="180" r="10" fill="#C41230"/></svg>
@@ -141,19 +140,19 @@
 
       <div class="events" id="day-thu">
         <h3 class="events__day">Thursday, April 15</h3>
-        <div class="event"><span class="event__time">[TIME]</span><span class="event__name">Midway Opening Ceremony</span><span class="event__place">Midway, College of Fine Arts parking lot</span></div>
+        <div class="event"><span class="event__time">3pm</span><span class="event__name">Midway Opening Ceremony</span><span class="event__place">Midway, College of Fine Arts parking lot</span></div>
         <p class="events__note">Booths open to the public on Thursday afternoon.</p>
       </div>
       <div class="events" id="day-fri">
         <h3 class="events__day">Friday, April 16</h3>
-        <div class="event"><span class="event__time">8am–noon</span><span class="event__name">Buggy Preliminary Races</span><span class="event__place">[LOCATION]</span></div>
+        <div class="event"><span class="event__time">8am–noon</span><span class="event__name">Buggy Preliminary Races</span><span class="event__place">Buggy course, Schenley Park</span></div>
         <div class="event"><span class="event__time">Noon</span><span class="event__name">Mobot Races</span><span class="event__place">Walkway in front of Wean Hall</span></div>
         <div class="event"><span class="event__time">3pm</span><span class="event__name">Mobot Award Ceremony</span><span class="event__place">Rashid Auditorium</span></div>
       </div>
       <div class="events" id="day-sat">
         <h3 class="events__day">Saturday, April 17</h3>
-        <div class="event"><span class="event__time">8am</span><span class="event__name">Buggy Exhibition Races</span><span class="event__place">[LOCATION]</span></div>
-        <div class="event"><span class="event__time">9am–noon</span><span class="event__name">Buggy Sweepstakes Final Races</span><span class="event__place">[LOCATION]</span></div>
+        <div class="event"><span class="event__time">8am</span><span class="event__name">Buggy Exhibition Races</span><span class="event__place">Buggy course, Schenley Park</span></div>
+        <div class="event"><span class="event__time">9am–noon</span><span class="event__name">Buggy Sweepstakes Final Races</span><span class="event__place">Buggy course, Schenley Park</span></div>
       </div>
       <p class="schedule__note">The AB concert and comedy show are on [DAY, TIME AND LOCATION]. See <a href="events.shtml">featured events</a>, or find every listing on the <a href="https://web.cvent.com/event/61f1dc48-6f4b-4c65-bc57-d9470b510f81/websitePage:645d57e4-75eb-4769-b2c0-f201a0bfc6ce">Cvent schedule</a>.</p>
     </section>
