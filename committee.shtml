@@ -120,7 +120,7 @@
 
     <!--#include virtual="html/navigation.html" -->
 
-    <article class="main">
+    <article class="main" id="main">
 
         <br class="spacer" />
         <!-- <div class="committee_intro">

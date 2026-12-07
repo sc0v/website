@@ -289,6 +289,190 @@ a.card:hover { color: var(--ink); }
 }
 
 /* --------------------------------------------------------------------------
+   Skip link (html/header.html): hidden until focused
+   -------------------------------------------------------------------------- */
+.skip-link {
+  position: absolute; top: 12px; left: 12px; z-index: 100;
+  padding: 10px 18px;
+  background: var(--ink); color: var(--white);
+  border: 3px solid var(--white);
+  border-radius: 999px;
+  font-family: var(--font-display); font-size: 14px; line-height: 1.2;
+  text-decoration: none;
+  transform: translateY(-200%);
+}
+.skip-link:focus, .skip-link:hover { color: var(--white); transform: none; }
+
+/* --------------------------------------------------------------------------
+   Site navigation (html/navigation.html, js/carnival-nav.js)
+   A white pill floating over the top of the page's hero. Dropdowns are
+   disclosure buttons; under 960px the links fold into a menu.
+   Buttons and links are fully restated here because Foundation styles
+   every button (blue fill, margins) on pages that still load it.
+   -------------------------------------------------------------------------- */
+.site-nav {
+  position: absolute; top: 20px; left: 50%; z-index: 50;
+  transform: translateX(-50%);
+  width: min(1180px, calc(100% - 32px));
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;
+  padding: 8px 10px 8px 18px;
+  background: var(--white); color: var(--ink);
+  border: var(--outline);
+  border-radius: 999px;
+  box-shadow: 5px 5px 0 var(--red-deep);
+  font-family: var(--font-body); font-size: 16px; font-weight: 500; line-height: 1.2;
+  text-align: left;
+}
+.site-nav .site-nav__brand {
+  display: flex; align-items: center; gap: 10px;
+  min-height: 44px;
+  color: var(--red);
+  font-family: var(--font-display); font-size: 18px; font-weight: 400;
+  text-decoration: none;
+}
+.site-nav .site-nav__brand:hover, .site-nav .site-nav__brand:focus { color: var(--red-deep); }
+.site-nav__brand svg { flex: none; }
+
+.site-nav__list, .site-nav__sub { margin: 0; padding: 0; list-style: none; font-size: inherit; line-height: inherit; }
+.site-nav__list { display: flex; align-items: center; gap: 2px; }
+.site-nav__item { position: relative; }
+
+.site-nav .site-nav__link,
+.site-nav .site-nav__sublink {
+  display: flex; align-items: center; gap: 6px;
+  min-height: 44px;
+  margin: 0;
+  padding: 10px 14px;
+  background: transparent; color: var(--ink);
+  border: 0;
+  border-radius: 999px;
+  box-shadow: none;
+  font: inherit;
+  text-align: left; text-decoration: none;
+  cursor: pointer;
+  transition: none;
+}
+.site-nav .site-nav__link:hover,
+.site-nav .site-nav__link[aria-expanded="true"],
+.site-nav .site-nav__sublink:hover { background: var(--red); color: var(--white); }
+
+/* You are here: red text with a thick underline */
+.site-nav .site-nav__link[aria-current="page"],
+.site-nav .site-nav__sublink[aria-current="page"],
+.site-nav .site-nav__group.has-current {
+  color: var(--red);
+  text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 6px;
+}
+.site-nav .site-nav__link[aria-current="page"]:hover,
+.site-nav .site-nav__sublink[aria-current="page"]:hover,
+.site-nav .site-nav__group.has-current:hover,
+.site-nav .site-nav__group.has-current[aria-expanded="true"] { color: var(--white); }
+
+.site-nav__caret { flex: none; transition: rotate .2s ease; }
+.site-nav__group[aria-expanded="true"] .site-nav__caret { rotate: 180deg; }
+
+/* Dropdown card */
+.site-nav__sub {
+  display: none;
+  position: absolute; top: calc(100% + 10px); left: 0; z-index: 2;
+  min-width: 230px;
+  padding: 8px;
+  background: var(--white);
+  border: var(--outline);
+  border-radius: 18px;
+  box-shadow: var(--shadow-ink);
+}
+.site-nav__sub::before { content: ""; position: absolute; left: 0; right: 0; top: -14px; height: 14px; } /* hover bridge */
+.site-nav .site-nav__sublink { justify-content: space-between; border-radius: 12px; white-space: nowrap; }
+.site-nav.js .site-nav__group[aria-expanded="true"] + .site-nav__sub { display: block; }
+.site-nav:not(.js) .site-nav__item:hover > .site-nav__sub,
+.site-nav:not(.js) .site-nav__item:focus-within > .site-nav__sub { display: block; }
+
+/* Phone menu button */
+.site-nav .site-nav__toggle {
+  display: none; align-items: center; gap: 8px;
+  min-height: 44px;
+  margin: 0;
+  padding: 8px 16px;
+  background: var(--red); color: var(--white);
+  border: var(--outline);
+  border-radius: 999px;
+  box-shadow: none;
+  font-family: var(--font-display); font-size: 14px; font-weight: 400; line-height: 1;
+  cursor: pointer;
+  transition: none;
+}
+.site-nav__icon-close, .site-nav__toggle[aria-expanded="true"] .site-nav__icon-open { display: none; }
+.site-nav__toggle[aria-expanded="true"] .site-nav__icon-close { display: block; }
+
+@media (max-width: 960px) {
+  .site-nav { border-radius: 26px; padding: 8px 8px 8px 16px; }
+  .site-nav.js .site-nav__toggle { display: inline-flex; }
+  .site-nav__menu { flex-basis: 100%; }
+  .site-nav.js .site-nav__menu { display: none; }
+  .site-nav.js.is-open .site-nav__menu { display: block; }
+  .site-nav__list {
+    flex-direction: column; align-items: stretch; gap: 2px;
+    margin-top: 6px; padding: 8px 0 4px;
+    border-top: 2px dashed var(--dash);
+  }
+  .site-nav .site-nav__link { justify-content: space-between; width: 100%; border-radius: 16px; font-size: 18px; }
+  .site-nav__sub {
+    position: static;
+    min-width: 0;
+    margin: 4px 0 6px 14px;
+    padding: 4px 0 4px 10px;
+    border: 0; border-left: 3px solid var(--red);
+    border-radius: 0;
+    box-shadow: none;
+  }
+  .site-nav__sub::before { content: none; }
+  .site-nav:not(.js) .site-nav__sub { display: block; }
+  .site-nav .site-nav__sublink { font-size: 17px; }
+}
+@media (max-width: 420px) {
+  .site-nav .site-nav__brand { gap: 8px; font-size: 15px; }
+  .site-nav__brand svg { width: 26px; height: 26px; }
+  .site-nav .site-nav__toggle { padding: 8px 12px; }
+}
+
+/* --------------------------------------------------------------------------
+   Site footer (html/footer.html)
+   -------------------------------------------------------------------------- */
+.site-footer {
+  margin-top: 96px;
+  background: var(--red); color: var(--white);
+  border-top: var(--outline-thick);
+  font-family: var(--font-body); font-size: 17px; line-height: 1.55;
+}
+.site-footer__inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px 64px; padding-block: 64px 56px; }
+.site-footer__main { flex: 1 1 380px; display: flex; flex-direction: column; align-items: flex-start; gap: 18px; }
+.site-footer p { margin: 0; font-size: inherit; line-height: inherit; }
+.site-footer .site-footer__brand {
+  display: flex; align-items: center; gap: 12px;
+  font-family: var(--font-display); font-size: clamp(28px, 3.4vw, 40px); line-height: 1;
+}
+.site-footer__brand svg { flex: none; }
+.site-footer a { color: var(--white); text-decoration: underline; text-underline-offset: .15em; }
+.site-footer a:hover, .site-footer a:focus { color: var(--pink-text); }
+.site-footer .site-footer__social { margin-top: 4px; color: var(--red); font-size: 14px; text-decoration: none; }
+.site-footer .site-footer__social:hover, .site-footer .site-footer__social:focus { color: var(--red); }
+.site-footer__credits {
+  flex: 1 1 360px; max-width: 540px;
+  display: flex; flex-direction: column; gap: 12px;
+  color: var(--pink-text);
+  font-size: 15px;
+}
+
+/* --------------------------------------------------------------------------
+   Legacy guard. global.css (pages that still include html/head-legacy.html)
+   forces p and span to white with !important. Hand the colour back to the
+   shared nav and footer. Delete along with head-legacy.html.
+   -------------------------------------------------------------------------- */
+.site-nav span, .site-nav p,
+.site-footer span, .site-footer p { color: inherit !important; }
+
+/* --------------------------------------------------------------------------
    Phones
    -------------------------------------------------------------------------- */
 @media (max-width: 720px) {
@@ -304,6 +488,6 @@ a.card:hover { color: var(--ink); }
    -------------------------------------------------------------------------- */
 @media (prefers-reduced-motion: reduce) {
   .spin, .tape-track, .bob { animation: none; }
-  .lift, .card, .day { transition: none; }
+  .lift, .card, .day, .site-nav__caret { transition: none; }
   .lift:hover, .lift:focus-visible { translate: none; scale: none; }
 }

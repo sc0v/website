@@ -15,7 +15,7 @@
 
       <!--#include virtual="html/navigation.html" -->
           
-      <article class="main">  
+      <article class="main" id="main">  
         <div class="row">
           <div class="large-10 large-centered columns">
             <!-- TO DO: Add link to full schedule when we get full schedule from alumni -->

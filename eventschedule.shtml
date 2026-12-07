@@ -15,7 +15,7 @@
 
       <!--#include virtual="html/navigation.html" -->
           
-      <article class="main">  
+      <article class="main" id="main">  
         <div class="row">
           <h1>
             <center><b>Event Schedule</b></center>

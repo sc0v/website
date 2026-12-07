@@ -1,49 +1,64 @@
-<!-- Navigation -->
-<div class="sticky navcontainer contain-to-grid">
-  <nav class="top-bar" data-topbar role="navigation" data-options="scrolltop: false;">
-    <ul class="title-area">
-      <li class="name"><h1></h1></li>
-      <li class="toggle-topbar menu-icon"><a href="#"><span>Menu</span></a></li>
+<!-- Navigation: a floating white pill. Traditions, Theme and Schedule are
+     disclosure buttons (js/carnival-nav.js), so they work with keyboard and
+     touch. Without JavaScript they open on hover or focus, and on phones the
+     menu is simply shown open. -->
+<div class="site-nav" id="site-nav">
+  <a class="site-nav__brand" href="/">
+    <svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true" focusable="false"><rect x="2" y="2" width="26" height="26" rx="7" fill="#C41230"/><circle cx="10" cy="10" r="2.6" fill="#fff"/><circle cx="15" cy="15" r="2.6" fill="#fff"/><circle cx="20" cy="20" r="2.6" fill="#fff"/></svg>
+    <span><span class="sr-only">Carnegie Mellon </span>Spring Carnival</span>
+  </a>
+
+  <button type="button" class="site-nav__toggle" aria-expanded="false" aria-controls="site-menu">
+    <svg class="site-nav__icon-open" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+    <svg class="site-nav__icon-close" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M5 5l10 10M15 5L5 15" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+    Menu
+  </button>
+
+  <nav class="site-nav__menu" id="site-menu" aria-label="Main">
+    <ul class="site-nav__list">
+      <!-- Traditions -->
+      <li class="site-nav__item">
+        <button type="button" class="site-nav__link site-nav__group" id="nav-traditions" aria-expanded="false" aria-controls="nav-sub-traditions">
+          Traditions
+          <svg class="site-nav__caret" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <ul class="site-nav__sub" id="nav-sub-traditions">
+          <li><a class="site-nav__sublink" id="nav-booth" href="booth.shtml">Booth</a></li>
+          <li><a class="site-nav__sublink" id="nav-buggy" href="buggy.shtml">Buggy</a></li>
+          <li><a class="site-nav__sublink" id="nav-mobot" href="mobot.shtml">Mobot</a></li>
+        </ul>
+      </li>
+      <!-- Theme -->
+      <li class="site-nav__item">
+        <button type="button" class="site-nav__link site-nav__group" id="nav-theme" aria-expanded="false" aria-controls="nav-sub-theme">
+          Theme
+          <svg class="site-nav__caret" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <ul class="site-nav__sub" id="nav-sub-theme">
+          <li><a class="site-nav__sublink" id="nav-designer" href="designer.shtml">Theme Designer</a></li>
+          <li><a class="site-nav__sublink" id="nav-past-themes" href="pastThemes.shtml">Past Themes</a></li>
+        </ul>
+      </li>
+      <!-- Schedule -->
+      <li class="site-nav__item">
+        <button type="button" class="site-nav__link site-nav__group" id="nav-schedule" aria-expanded="false" aria-controls="nav-sub-schedule">
+          Schedule
+          <svg class="site-nav__caret" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <ul class="site-nav__sub" id="nav-sub-schedule">
+          <li><a class="site-nav__sublink" id="nav-events" href="events.shtml">Featured Events</a></li>
+          <li><a class="site-nav__sublink" id="nav-full-schedule" href="https://web.cvent.com/event/61f1dc48-6f4b-4c65-bc57-d9470b510f81/websitePage:645d57e4-75eb-4769-b2c0-f201a0bfc6ce">Full Schedule <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true" focusable="false"><path d="M5 2h7v7M12 2L3 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="sr-only">(on Cvent)</span></a></li>
+          <li><a class="site-nav__sublink" id="nav-booth-status" href="downtime.shtml">Booth Status</a></li>
+        </ul>
+      </li>
+      <!-- Timelapse -->
+      <li class="site-nav__item"><a class="site-nav__link" id="nav-timelapse" href="timelapse.shtml">Timelapse</a></li>
+      <!-- Webcam (hidden for now) -->
+      <!-- <li class="site-nav__item"><a class="site-nav__link" id="nav-webcam" href="webcam.shtml">Webcam</a></li> -->
+      <!-- Merch (hidden for now) -->
+      <!-- <li class="site-nav__item"><a class="site-nav__link" id="nav-merch" href="merch.shtml">Merchandise</a></li> -->
+      <!-- Committee -->
+      <li class="site-nav__item"><a class="site-nav__link" id="nav-committee" href="committee.shtml">Committee</a></li>
     </ul>
-    <section class="top-bar-section">
-      <ul>
-        <!-- Home  -->
-        <li class="root"><a id="nav-home" href="/">Home</a></li>
-        <!-- Traditions menu -->
-        <li class="root has-dropdown">
-          <a id="nav-traditions">Traditions</a>
-          <ul class="dropdown">
-            <li><a id="nav-booth" href="booth.shtml">Booth</a></li>
-            <li><a id="nav-buggy" href="buggy.shtml">Buggy</a></li>
-            <li><a id="nav-mobot" href="mobot.shtml">Mobot</a></li>
-          </ul>
-        </li>
-        <!-- Theme menu -->
-        <li class="root has-dropdown">
-          <a id="nav-theme">Theme</a>
-          <ul class="dropdown">
-            <li><a id="nav-designer" href="designer.shtml">Theme Designer</a></li>
-            <li><a id="nav-past-themes" href="pastThemes.shtml">Past Themes</a></li>
-          </ul>
-        </li>
-        <!-- Schedule menu -->
-        <li class="root has-dropdown">
-          <a id="nav-schedule" >Schedule</a>
-          <ul class="dropdown">
-            <li><a id="nav-events" href="events.shtml">Featured Events</a></li>
-            <li><a id="nav-full-schedule" href="https://web.cvent.com/event/61f1dc48-6f4b-4c65-bc57-d9470b510f81/websitePage:645d57e4-75eb-4769-b2c0-f201a0bfc6ce">Full Schedule</a></li>
-            <li><a id="nav-booth-status" href="downtime.shtml">Booth Status</a></li>
-          </ul>
-        </li>
-        <!-- Timelapse -->
-        <li class="root"><a id="nav-timelapse" href="timelapse.shtml">Timelapse</a></li>
-        <!-- Webcam -->
-        <!-- <li class="root"><a id="nav-webcam" href="webcam.shtml">Webcam</a></li> -->
-        <!-- Merch -->
-        <!-- <li class="root"><a id="nav-merch" href="merch.shtml">Merchandise</a></li> -->
-        <!-- Committee -->
-        <li class="root"><a id="nav-committee" href="committee.shtml">Committee</a></li>
-      </ul>
-    </section>
   </nav>
-</div> <!-- end navigation -->
+</div>

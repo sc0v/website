@@ -47,7 +47,7 @@
     </div>
     <!--#include virtual="html/navigation.html" -->
 
-    <article class="main">
+    <article class="main" id="main">
        <!-- <div class="show-for-small-only">
           <p class="panel">
               Checkout this year's <a href="https://youtu.be/xiNpa-VRiuw">Promo Video</a>!

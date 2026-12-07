@@ -54,7 +54,7 @@
               <!--#include virtual="html/header.html" -->
             </header>
             <!--#include virtual="html/navigation.html" -->
-            <article class="main">
+            <article class="main" id="main">
                 <!-- draw the boxes -->
                 <div class="row">
                   <h1> 

@@ -17,7 +17,7 @@
 
     <!--#include virtual="html/navigation.html" -->
 
-    <article class="main">
+    <article class="main" id="main">
       <div class="row">
         <div class="large-10 large-centered columns">
           <h1>
