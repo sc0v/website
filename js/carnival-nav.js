@@ -61,8 +61,6 @@
   else if (narrow.addListener) narrow.addListener(onChange);
 
   // Mark where we are: the link for this page, and the group it sits in.
-  // Pages not yet rebuilt also flag their group with jQuery ($('#nav-schedule')
-  // .addClass('active')), so read those once the page has finished parsing.
   function markCurrent() {
     var here = location.pathname.split('/').pop() || 'index.shtml';
     Array.prototype.forEach.call(nav.querySelectorAll('a[href]'), function (a) {
@@ -71,7 +69,7 @@
     });
     groups.forEach(function (btn) {
       var sub = document.getElementById(btn.getAttribute('aria-controls'));
-      if (btn.classList.contains('active') || (sub && sub.querySelector('[aria-current="page"]'))) {
+      if (sub && sub.querySelector('[aria-current="page"]')) {
         btn.classList.add('has-current');
       }
     });

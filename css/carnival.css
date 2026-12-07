@@ -3,9 +3,7 @@
    Design tokens, base type and the shared components (pills, stickers,
    tickets, badges, marquee tapes, playing cards, day tickets, TV frame).
    Chunky ink outlines and hard offset shadows instead of flat panels.
-
-   Pages that are not rebuilt yet still load Foundation and global.css
-   (html/head-legacy.html) after this file, so their old look wins there.
+   Page layouts live in home.css (index.shtml) and inner.css (the rest).
    ========================================================================== */
 
 /* --------------------------------------------------------------------------
@@ -321,8 +319,6 @@ a.card:hover { color: var(--ink); }
    Site navigation (html/navigation.html, js/carnival-nav.js)
    A white pill floating over the top of the page's hero. Dropdowns are
    disclosure buttons; under 960px the links fold into a menu.
-   Buttons and links are fully restated here because Foundation styles
-   every button (blue fill, margins) on pages that still load it.
    -------------------------------------------------------------------------- */
 .site-nav {
   position: absolute; top: 20px; left: 50%; z-index: 50;
@@ -477,14 +473,6 @@ a.card:hover { color: var(--ink); }
   color: var(--pink-text);
   font-size: 15px;
 }
-
-/* --------------------------------------------------------------------------
-   Legacy guard. global.css (pages that still include html/head-legacy.html)
-   forces p and span to white with !important. Hand the colour back to the
-   shared nav and footer. Delete along with head-legacy.html.
-   -------------------------------------------------------------------------- */
-.site-nav span, .site-nav p,
-.site-footer span, .site-footer p { color: inherit !important; }
 
 /* --------------------------------------------------------------------------
    Phones
