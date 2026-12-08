@@ -8,53 +8,65 @@
 /* --------------------------------------------------------------------------
    Hero
    -------------------------------------------------------------------------- */
-.hero { position: relative; height: 860px; min-height: 640px; background: var(--red); }
+.hero { position: relative; height: 860px; height: min(860px, 100svh); min-height: 640px; background: #F9D57E; }
 .hero canvas { position: absolute; inset: 0; display: block; width: 100%; height: 100%; }
 
-/* Shown until the 3D scene runs, and kept if it can't */
+/* Shown until the painted scene runs, and kept if it can't */
 .hero__static { display: none; }
-.hero--static canvas, .hero--static .hero__hint, .hero--static .hero__roll { display: none; }
+.hero--static canvas { display: none; }
 .hero--static .hero__static {
   position: absolute; inset: 0;
   display: flex; flex-direction: column; align-items: center; justify-content: center;
   margin: 0; padding-top: 40px;
-  color: var(--white);
-  font-family: var(--font-shade); font-size: clamp(56px, 14vw, 150px); line-height: .95;
+  color: var(--red);
+  font-family: var(--font-title); font-size: clamp(56px, 14vw, 150px); line-height: .95;
   text-align: center;
-  text-shadow: 6px 6px 0 var(--red-deep);
 }
 
-.hero__ticket { top: 128px; left: 4%; transform: rotate(-8deg); }
+/* Date ticket: a paper ticket with scalloped sides, notched corners and a
+   torn-off stub. The shape is the SVG; the text sits on top of it. */
+.hero__ticket {
+  position: absolute; z-index: 5; right: 5%; bottom: 58px;
+  display: flex; width: 312px; height: 152px;
+  transform: rotate(-5deg);
+}
+.hero__ticket-shape { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.hero__ticket-shadow { fill: var(--red-deep); }
+.hero__ticket-paper { fill: var(--white); }
+.hero__ticket-stub-fill { fill: var(--red); }
+.hero__ticket-perf { stroke: var(--ink); stroke-width: 3; stroke-dasharray: 2 6; stroke-linecap: round; }
+.hero__ticket-line { fill: none; stroke: var(--ink); stroke-width: 3; }
+.hero__ticket-body {
+  position: relative; flex: 1; min-width: 0;
+  display: flex; flex-direction: column; justify-content: center; gap: 2px;
+  padding: 0 18px 0 30px; color: var(--ink);
+}
+.hero__ticket-stub {
+  position: relative; flex: none; width: 76px;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--white); font-family: var(--font-display); font-size: 15px;
+  writing-mode: vertical-rl;
+}
 .ticket__kicker { font-size: 13px; color: var(--red-deep); }
-.ticket__date { font-size: 26px; line-height: 1.1; color: var(--red); }
+.ticket__date { font-size: 30px; line-height: 1.1; color: var(--red); }
 .ticket__where { font-size: 14px; font-weight: 500; }
 
-.hero__badge { position: absolute; top: 118px; right: 4%; z-index: 5; }
-
-.hero__hint {
-  position: absolute; left: 50%; bottom: 150px; z-index: 4;
+/* Show/hide buttons for trying out the rides (localhost only, at /?rides) */
+.ride-toggles {
+  position: fixed; left: 50%; bottom: 16px; z-index: 50;
   transform: translateX(-50%);
-  max-width: 86%;
-  margin: 0; padding: 10px 18px;
-  background: var(--ink); color: var(--white);
-  border-radius: 999px;
-  font-size: 15px; font-weight: 500;
-  text-align: center;
-  pointer-events: none;
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 8px;
+  width: max-content; max-width: calc(100vw - 24px); padding: 10px;
+  background: var(--white); border: var(--outline); border-radius: 18px;
 }
-
-.hero__roll {
-  right: 6%; bottom: 110px;
-  width: 132px; height: 132px;
-  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
-  padding: 0 18px;
-  border-radius: 50%;
-  box-shadow: var(--shadow-red);
-  transform: rotate(-8deg);
-  color: var(--red);
-  font-family: var(--font-display); font-size: 15px; line-height: 1.1; text-align: center;
+.ride-toggles button {
+  padding: 8px 14px;
+  background: var(--red); color: var(--white);
+  border: 2px solid var(--ink); border-radius: 999px;
+  font: 500 15px/1.2 var(--font-body);
   cursor: pointer;
 }
+.ride-toggles .is-off { background: var(--white); color: var(--ink); }
 
 .hero__countdown {
   left: 6%; bottom: -58px; z-index: 8;
@@ -95,7 +107,7 @@
 .pick__link { font-family: var(--font-display); font-size: 17px; text-decoration: none; }
 
 /* --------------------------------------------------------------------------
-   02 Theme: red block, logo sticker and prize wheel poking out of the top
+   02 Theme: red block, logo and prize wheel poking out of the top
    -------------------------------------------------------------------------- */
 .theme {
   position: relative;
@@ -110,16 +122,13 @@
 .theme__text { flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 20px; }
 .theme__text p { margin: 0; max-width: 560px; font-size: 18px; line-height: 1.6; }
 .theme__logo {
-  width: min(320px, 85%);
-  margin-top: -130px;
-  padding: 12px 16px;
-  background: var(--white);
-  border: var(--outline);
-  border-radius: 22px;
-  box-shadow: var(--shadow-ink);
+  width: min(400px, 100%);
+  /* The red lettering at the top of the logo has to clear the red block */
+  margin-top: -190px;
+  height: auto;
   transform: rotate(-4deg);
 }
-.theme__title { margin: 0; color: var(--white); font-family: var(--font-shade); font-weight: 400; font-size: clamp(52px, 7vw, 96px); line-height: .95; }
+.theme__title { margin: 0; color: var(--white); font-family: var(--font-title); font-weight: 400; font-size: clamp(52px, 7vw, 96px); line-height: .95; }
 .theme__credit { font-weight: 600; }
 
 .wheel { flex: 0 1 380px; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 16px; margin-top: -110px; }
@@ -160,8 +169,6 @@
 }
 .reel li:nth-child(odd) img { rotate: -1.2deg; }
 .reel li:nth-child(even) img { rotate: 1.2deg; }
-.reel__btn { min-width: 60px; font-size: 20px; }
-.reel__btn:disabled { opacity: .4; box-shadow: none; cursor: default; }
 
 /* --------------------------------------------------------------------------
    05 Midway camera
@@ -186,14 +193,11 @@
 @media (max-width: 720px) {
   .home-main { gap: 88px; }
   .hero { height: 720px; min-height: 0; }
-  .hero__ticket { top: 104px; left: 3%; scale: .78; transform-origin: top left; }
-  .hero__badge { top: 104px; right: 2%; scale: .66; transform-origin: top right; }
-  .hero__hint { display: none; }
-  .hero__roll { bottom: 96px; width: 108px; height: 108px; padding: 0 14px; font-size: 12px; }
+  .hero__ticket { right: 3%; bottom: 62px; scale: .6; transform-origin: bottom right; }
   .hero__countdown { left: 4%; }
   .traditions .fan { flex-basis: 100%; }
   .theme { padding: 40px 24px; }
-  .theme__logo { margin-top: -96px; }
+  .theme__logo { margin-top: -122px; }
   .wheel { align-self: center; margin-top: 0; }
   .tv__screen { aspect-ratio: auto; min-height: 280px; }
 }

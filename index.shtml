@@ -4,43 +4,42 @@
 <head>
   <title>Carnegie Mellon Spring Carnival</title>
   <!--#include virtual="html/head.html" -->
-  <link rel="stylesheet" href="css/home.css" />
+  <link rel="stylesheet" href="css/home.css?v=4" />
 </head>
 
 <body class="home">
   <!--#include virtual="html/google-tag-manager.html" -->
   <!--#include virtual="html/header.html" -->
 
-  <!-- Hero: 3D marquee sign (js/carnival-scene.js, started by js/carnival-ui.js).
-       .hero--static shows a plain red title until the scene is running, and
-       stays if WebGL or the script is unavailable. -->
-  <section class="hero hero--static on-red" aria-labelledby="hero-title">
+  <!-- Hero: painted 2D carnival (js/carnival-scene-2d.js, started by
+       js/carnival-ui.js). .hero--static shows a plain title until the scene
+       is running, and stays if the script is unavailable. -->
+  <section class="hero hero--static" aria-labelledby="hero-title">
     <!--#include virtual="html/navigation.html" -->
 
-    <canvas id="carnival-canvas" role="img" aria-label="3D marquee sign spelling Spring Carnival in white letters, ringed by chasing lights, with a Ferris wheel, a striped tent, a racing buggy and dice on a checkered board"></canvas>
+    <canvas id="carnival-canvas" role="img" aria-label="Painted carnival on a grassy hill: a marquee sign spelling Spring Carnival, ringed by chasing lights, with a roller coaster looping around it, a Ferris wheel with a dog house under it, a carousel, balloons, a racing buggy and dice"></canvas>
     <h1 id="hero-title" class="sr-only">Carnegie Mellon Spring Carnival 2027</h1>
     <p class="hero__static" aria-hidden="true"><span>Spring</span><span>Carnival</span></p>
 
-    <div class="sticker ticket hero__ticket lift">
-      <div class="ticket__body">
+    <div class="hero__ticket lift">
+      <svg class="hero__ticket-shape" viewBox="-2 -2 312 152" aria-hidden="true" focusable="false">
+        <defs>
+          <path id="ticket-edge" d="M12 0 H226 A8 8 0 0 0 242 0 H288 A12 12 0 0 0 300 12 V23 A5 5 0 0 0 300 33 V44 A5 5 0 0 0 300 54 V65 A5 5 0 0 0 300 75 V86 A5 5 0 0 0 300 96 V107 A5 5 0 0 0 300 117 V128 A12 12 0 0 0 288 140 H242 A8 8 0 0 0 226 140 H12 A12 12 0 0 0 0 128 V117 A5 5 0 0 0 0 107 V96 A5 5 0 0 0 0 86 V75 A5 5 0 0 0 0 65 V54 A5 5 0 0 0 0 44 V33 A5 5 0 0 0 0 23 V12 A12 12 0 0 0 12 0 Z"/>
+          <clipPath id="ticket-clip"><use href="#ticket-edge"/></clipPath>
+        </defs>
+        <use href="#ticket-edge" class="hero__ticket-shadow" transform="translate(7 7)"/>
+        <use href="#ticket-edge" class="hero__ticket-paper"/>
+        <rect x="234" y="0" width="66" height="140" class="hero__ticket-stub-fill" clip-path="url(#ticket-clip)"/>
+        <line x1="234" y1="12" x2="234" y2="128" class="hero__ticket-perf"/>
+        <use href="#ticket-edge" class="hero__ticket-line"/>
+      </svg>
+      <div class="hero__ticket-body">
         <span class="display ticket__kicker">Admit all</span>
         <span class="display ticket__date">Apr 15–17</span>
-        <span class="ticket__where">Carnegie Mellon · 2027</span>
+        <span class="ticket__where">Carnegie Mellon</span>
       </div>
-      <div class="ticket__stub">No. 2027</div>
+      <div class="hero__ticket-stub">No. 2027</div>
     </div>
-
-    <div class="badge hero__badge">
-      <svg class="spin" viewBox="0 0 150 150" aria-hidden="true" focusable="false"><defs><path id="badge-ring" d="M75 75 m-56 0 a56 56 0 1 1 112 0 a56 56 0 1 1 -112 0"/></defs><circle cx="75" cy="75" r="72" fill="#fff" stroke="#1B1B1F" stroke-width="3"/><text font-family="Bungee, sans-serif" font-size="14" fill="#C41230"><textPath href="#badge-ring" textLength="346" lengthAdjust="spacing">Board games • 2027 theme • </textPath></text></svg>
-      <div class="badge__center"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true" focusable="false"><rect x="3" y="3" width="38" height="38" rx="9" fill="#C41230"/><circle cx="13" cy="13" r="3.5" fill="#fff"/><circle cx="31" cy="13" r="3.5" fill="#fff"/><circle cx="22" cy="22" r="3.5" fill="#fff"/><circle cx="13" cy="31" r="3.5" fill="#fff"/><circle cx="31" cy="31" r="3.5" fill="#fff"/></svg></div>
-    </div>
-
-    <p class="hero__hint">Hover the letters · click them · click anywhere for confetti</p>
-
-    <button type="button" class="sticker hero__roll lift" id="roll-btn">
-      <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#C41230" stroke-width="2.2" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1.2" fill="#C41230"/><circle cx="15.5" cy="15.5" r="1.2" fill="#C41230"/><circle cx="12" cy="12" r="1.2" fill="#C41230"/></svg>
-      Roll the dice
-    </button>
 
     <div class="sticker hero__countdown bob">
       <span class="display hero__countdown-label">Midway opens in</span>
@@ -165,10 +164,6 @@
           <h2 class="h2" id="photos-title">Carnegie Mellon's oldest tradition</h2>
           <p class="photos__caption">A favorite of students, alumni, faculty, and staff!</p>
         </div>
-        <div class="button-row" id="reel-controls" hidden>
-          <button type="button" class="pill pill--white reel__btn" id="reel-prev"><span aria-hidden="true">←</span><span class="sr-only">Previous photo</span></button>
-          <button type="button" class="pill pill--white reel__btn" id="reel-next"><span aria-hidden="true">→</span><span class="sr-only">Next photo</span></button>
-        </div>
       </div>
       <ul class="reel" id="reel-track" tabindex="0" aria-label="Spring Carnival photos, scrolls sideways">
         <li><img src="img/home/slides/home1.jpg" width="933" height="450" loading="lazy" alt="A pipe band in kilts marches down Midway past painted booths"></li>
@@ -228,7 +223,7 @@
   <!--#include virtual="html/footer.html" -->
 
   <!--#include virtual="html/script.html" -->
-  <script src="js/carnival-ui.js"></script>
+  <script src="js/carnival-ui.js?v=3"></script>
 </body>
 
 </html>

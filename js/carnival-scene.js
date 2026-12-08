@@ -1,11 +1,11 @@
 /* Spring Carnival 3D hero scene (Three.js r149, UMD build: window.THREE).
-   initCarnivalScene(canvas, host, THREE) -> { roll(), dispose() }
+   initCarnivalScene(canvas, host, THREE) -> { dispose() }
    Letter outlines are Bungee (SIL OFL) glyphs for S P R I N G C A V L,
    extracted from @fontsource/bungee with opentype.js by the redesign
    handoff's tools/extract-glyphs.js. Rerun that to add letters or digits.
    Under prefers-reduced-motion the scene holds still: no bobbing letters,
    chasing lights, turning wheel, driving buggy, waving flag or parallax.
-   Things the visitor sets off (clicks, Roll the dice) still play.
+   Things the visitor sets off (clicks, rolling the dice) still play.
    Rendering pauses while the hero is off screen. */
 (function () {
 const GLYPHS = {"u":1000,"g":{"S":{"a":650,"o":"M 403 0 L 403 0 L 87 0 Q 51 0 51 36 L 51 36 L 51 153 Q 51 189 87 189 L 87 189 L 356 189 Q 369 189 376 198 Q 382 206 382 218 L 382 218 Q 382 235 376 243 Q 369 251 356 252 L 356 252 L 206 273 Q 136 284 94 320 Q 51 355 51 439 L 51 439 L 51 544 Q 51 630 106 675 Q 161 720 258 720 L 258 720 L 538 720 Q 574 720 574 684 L 574 684 L 574 565 Q 574 529 538 529 L 538 529 L 305 529 Q 278 529 278 499 L 278 499 Q 278 470 305 467 L 305 467 L 454 447 Q 501 440 536 423 Q 571 405 591 371 Q 610 337 610 281 L 610 281 L 610 176 Q 610 91 555 46 Q 500 0 403 0 Z"},"P":{"a":682,"o":"M 260 0 L 260 0 L 105 0 Q 69 0 69 36 L 69 36 L 69 684 Q 69 720 105 720 L 105 720 L 411 720 Q 502 720 554 696 Q 605 671 626 627 Q 647 583 647 525 L 647 525 L 647 397 Q 647 339 626 295 Q 605 251 554 227 Q 502 202 411 202 L 411 202 L 296 202 L 296 36 Q 296 0 260 0 Z M 384 533 L 294 533 L 294 382 L 384 382 Q 413 382 422 397 Q 431 412 431 431 L 431 431 L 431 484 Q 431 504 422 519 Q 413 533 384 533 L 384 533 Z"},"R":{"a":743,"o":"M 259 0 L 259 0 L 105 0 Q 69 0 69 36 L 69 36 L 69 684 Q 69 720 105 720 L 105 720 L 438 720 Q 513 720 556 699 Q 599 678 617 641 Q 635 603 635 553 L 635 553 L 635 507 Q 635 465 623 436 Q 611 407 579 393 L 579 393 Q 634 387 667 349 Q 700 311 700 248 L 700 248 L 700 36 Q 700 0 664 0 L 664 0 L 509 0 Q 473 0 473 36 L 473 36 L 473 189 Q 473 212 465 222 Q 456 232 435 232 L 435 232 L 295 232 L 295 36 Q 295 0 259 0 Z M 370 540 L 295 540 L 295 412 L 370 412 Q 396 412 405 426 Q 414 439 414 459 L 414 459 L 414 493 Q 414 513 405 527 Q 396 540 370 540 L 370 540 Z"},"I":{"a":605,"o":"M 515 0 L 89 0 Q 53 0 53 36 L 53 36 L 53 155 Q 53 191 89 191 L 89 191 L 188 191 L 188 527 L 89 527 Q 53 527 53 563 L 53 563 L 53 684 Q 53 720 89 720 L 89 720 L 515 720 Q 551 720 551 684 L 551 684 L 551 563 Q 551 527 515 527 L 515 527 L 418 527 L 418 191 L 515 191 Q 551 191 551 155 L 551 155 L 551 36 Q 551 0 515 0 L 515 0 Z"},"N":{"a":753,"o":"M 255 0 L 255 0 L 105 0 Q 69 0 69 36 L 69 36 L 69 684 Q 69 720 105 720 L 105 720 L 209 720 Q 245 720 268 693 L 268 693 L 462 471 L 462 684 Q 462 720 498 720 L 498 720 L 648 720 Q 684 720 684 684 L 684 684 L 684 36 Q 684 0 648 0 L 648 0 L 498 0 Q 462 0 462 36 L 462 36 L 462 159 L 291 366 L 291 36 Q 291 0 255 0 Z"},"G":{"a":708,"o":"M 619 0 L 619 0 L 304 0 Q 178 0 118 50 Q 58 100 58 204 L 58 204 L 58 516 Q 58 620 118 670 Q 178 720 304 720 L 304 720 L 554 720 Q 590 720 590 684 L 590 684 L 590 563 Q 590 527 554 527 L 554 527 L 346 527 Q 285 527 285 477 L 285 477 L 285 238 Q 285 189 331 189 L 331 189 L 428 189 L 428 345 Q 428 381 464 381 L 464 381 L 619 381 Q 655 381 655 345 L 655 345 L 655 36 Q 655 0 619 0 Z"},"C":{"a":628,"o":"M 548 0 L 548 0 L 304 0 Q 178 0 118 50 Q 58 100 58 204 L 58 204 L 58 515 Q 58 620 118 670 Q 178 720 304 720 L 304 720 L 548 720 Q 584 720 584 684 L 584 684 L 584 563 Q 584 527 548 527 L 548 527 L 347 527 Q 286 527 286 477 L 286 477 L 286 239 Q 286 191 347 191 L 347 191 L 548 191 Q 584 191 584 155 L 584 155 L 584 36 Q 584 0 548 0 Z"},"A":{"a":730,"o":"M 273 176 L 273 36 Q 273 0 237 0 L 237 0 L 90 0 Q 54 0 54 36 L 54 36 L 54 300 Q 54 330 64 369 Q 73 408 93 460 L 93 460 L 180 687 Q 191 720 231 720 L 231 720 L 500 720 Q 539 720 550 687 L 550 687 L 637 460 Q 657 408 667 369 Q 676 330 676 300 L 676 300 L 676 36 Q 676 0 640 0 L 640 0 L 489 0 Q 450 0 450 36 L 450 36 L 450 176 L 273 176 Z M 330 510 L 330 510 L 283 358 L 440 358 L 393 510 Q 386 527 374 527 L 374 527 L 349 527 Q 337 527 330 510 Z"},"V":{"a":730,"o":"M 495 0 L 495 0 L 235 0 Q 216 0 204 7 Q 192 14 184 33 L 184 33 L 86 278 Q 74 308 67 328 Q 60 348 57 369 Q 54 389 54 420 L 54 420 L 54 684 Q 54 720 90 720 L 90 720 L 249 720 Q 288 720 288 684 L 288 684 L 288 408 Q 288 398 290 388 Q 292 378 296 367 L 296 367 L 343 227 Q 348 210 362 210 L 362 210 L 373 210 Q 387 210 392 227 L 392 227 L 439 368 Q 443 379 445 389 Q 447 399 447 409 L 447 409 L 447 684 Q 447 720 483 720 L 483 720 L 640 720 Q 676 720 676 684 L 676 684 L 676 420 Q 676 389 673 369 Q 670 348 663 328 Q 656 308 644 278 L 644 278 L 546 33 Q 539 14 527 7 Q 515 0 495 0 Z"},"L":{"a":695,"o":"M 614 0 L 614 0 L 105 0 Q 69 0 69 36 L 69 36 L 69 684 Q 69 720 105 720 L 105 720 L 260 720 Q 296 720 296 684 L 296 684 L 296 189 L 433 189 L 433 351 Q 433 387 469 387 L 469 387 L 614 387 Q 650 387 650 351 L 650 351 L 650 36 Q 650 0 614 0 Z"}}};
@@ -17,7 +17,7 @@ function initCarnivalScene(canvas, host, T) {
   renderer.shadowMap.type = T.PCFSoftShadowMap;
   renderer.outputEncoding = T.sRGBEncoding;
   const scene = new T.Scene();
-  scene.fog = new T.Fog(0xC41230, 18, 40);
+  scene.fog = new T.Fog(0xC41230, 21, 43);
   const camera = new T.PerspectiveCamera(38, 1, 0.1, 100);
   scene.add(new T.HemisphereLight(0xffffff, 0x5a0a18, 1.0));
   const sun = new T.DirectionalLight(0xfff4ec, 1.6);
@@ -82,8 +82,10 @@ function initCarnivalScene(canvas, host, T) {
       if (!glyphCache[ch]) {
         const g = new T.ExtrudeGeometry(glyphShapes(ch), { depth: DEPTH / S, bevelEnabled: true, bevelThickness: 22, bevelSize: 14, bevelSegments: 3, curveSegments: 8 });
         g.scale(S, S, S); g.computeBoundingBox();
-        const bb = g.boundingBox; g.translate(-(bb.min.x + bb.max.x) / 2, 0, -DEPTH / 2);
-        glyphCache[ch] = { geo: g, cx: (bb.min.x + bb.max.x) / 2 };
+        // Read the centre first: translate() updates boundingBox in place.
+        const cx = (g.boundingBox.min.x + g.boundingBox.max.x) / 2;
+        g.translate(-cx, 0, -DEPTH / 2);
+        glyphCache[ch] = { geo: g, cx: cx };
       }
       const gc = glyphCache[ch];
       const m = new T.Mesh(gc.geo, [faceMat, sideMat]);
@@ -121,7 +123,7 @@ function initCarnivalScene(canvas, host, T) {
     cab.castShadow = true; wheel.add(cab); cabins.push({ mesh: cab, a: a });
   }
   const hub = new T.Mesh(new T.CylinderGeometry(0.3, 0.3, 0.4, 24), mat(0x8C0E24)); hub.rotation.x = Math.PI / 2; wheelSpin.add(hub);
-  [-0.8, 0.8].forEach((lx) => { const leg = new T.Mesh(new T.CylinderGeometry(0.09, 0.12, 4.6, 10), white); leg.position.set(lx, -2.1, 0); leg.rotation.z = lx > 0 ? -0.36 : 0.36; leg.castShadow = true; wheel.add(leg); });
+  [-0.8, 0.8].forEach((lx) => { const leg = new T.Mesh(new T.CylinderGeometry(0.09, 0.12, 4.6, 10), white); leg.position.set(lx, -2.1, 0); leg.rotation.z = lx > 0 ? 0.36 : -0.36; leg.castShadow = true; wheel.add(leg); });
   const tent = new T.Group(); tent.position.set(-8.6, 0, -5.5); scene.add(tent);
   const tm = new T.MeshStandardMaterial({ map: stripeTex(16, '#FFFFFF', '#C41230'), roughness: 0.6 });
   const base = new T.Mesh(new T.CylinderGeometry(2.2, 2.2, 2.0, 32, 1, true), tm); base.position.y = 1.0; base.castShadow = true; tent.add(base);
@@ -260,7 +262,7 @@ function initCarnivalScene(canvas, host, T) {
     sign.rotation.x += ((-ty * 0.05) - sign.rotation.x) * 0.06;
     const narrow = host.clientWidth < 720;
     sign.scale.setScalar(narrow ? 0.55 : 1);
-    camera.position.set(tx * (narrow ? 0.3 : 0.8), (narrow ? 3.0 : 3.4) + ty * 0.4 + sp * 2.2, (narrow ? 16 : 13.2) + sp * 3);
+    camera.position.set(tx * (narrow ? 0.3 : 0.8), (narrow ? 3.0 : 3.4) + ty * 0.4 + sp * 2.2, (narrow ? 16 : 16.5) + sp * 3);
     camera.lookAt(0, (narrow ? 1.9 : 2.5) + sp * 1.2, 0);
     renderer.render(scene, camera);
     raf = requestAnimationFrame(loop);
@@ -276,7 +278,6 @@ function initCarnivalScene(canvas, host, T) {
   });
   io.observe(host);
   return {
-    roll: roll,
     dispose: () => { cancelAnimationFrame(raf); ro.disconnect(); io.disconnect(); canvas.removeEventListener('pointermove', onMove); canvas.removeEventListener('pointerleave', onLeave); canvas.removeEventListener('click', onClick); renderer.dispose(); }
   };
 }

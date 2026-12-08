@@ -9,6 +9,12 @@
 /* --------------------------------------------------------------------------
    Tokens
    -------------------------------------------------------------------------- */
+@font-face {
+  /* Hand-painted lettering from the homepage sign (fonts/build-carnival-paint.py) */
+  font-family: "Carnival Paint";
+  src: url("../fonts/carnival-paint.woff2") format("woff2");
+  font-display: swap;
+}
 :root {
   /* Colour */
   --red: #C41230;        /* CMU red: the one brand red, used everywhere */
@@ -23,6 +29,7 @@
   --focus: var(--ink);   /* focus ring; set to --white inside red blocks */
 
   /* Type: Bungee has one weight (400). Fredoka body at 400, 500 and 600 */
+  --font-title: "Carnival Paint", Bungee, sans-serif; /* big titles */
   --font-display: Bungee, sans-serif;
   --font-shade: "Bungee Shade", Bungee, sans-serif;
   --font-body: Fredoka, system-ui, sans-serif;
@@ -57,6 +64,7 @@ body {
 img, svg, video, canvas, iframe { max-width: 100%; }
 img { height: auto; }
 h1, h2, h3, h4 { margin: 0; font-family: var(--font-display); font-weight: 400; line-height: 1.05; }
+h1, h2 { font-family: var(--font-title); }
 a { color: var(--red); text-underline-offset: .15em; }
 a:hover { color: var(--red-deep); }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
@@ -81,7 +89,7 @@ a:hover { color: var(--red-deep); }
 .shade { font-family: var(--font-shade); font-weight: 400; }
 .eyebrow { margin: 0; font-family: var(--font-display); font-weight: 400; font-size: 15px; color: var(--red-deep); }
 .on-red .eyebrow { color: var(--pink-text); }
-.h2 { margin: 0; font-family: var(--font-display); font-weight: 400; font-size: clamp(44px, 5vw, 64px); line-height: 1; color: var(--red); }
+.h2 { margin: 0; font-family: var(--font-title); font-weight: 400; font-size: clamp(44px, 5vw, 64px); line-height: 1; color: var(--red); }
 
 /* --------------------------------------------------------------------------
    Layout helpers
@@ -337,11 +345,11 @@ a.card:hover { color: var(--ink); }
   display: flex; align-items: center; gap: 10px;
   min-height: 44px;
   color: var(--red);
-  font-family: var(--font-display); font-size: 18px; font-weight: 400;
+  font-family: var(--font-title); font-size: 22px; font-weight: 400;
   text-decoration: none;
 }
 .site-nav .site-nav__brand:hover, .site-nav .site-nav__brand:focus { color: var(--red-deep); }
-.site-nav__brand svg { flex: none; }
+.site-nav__logo { flex: none; width: 44px; height: 44px; }
 
 .site-nav__list, .site-nav__sub { margin: 0; padding: 0; list-style: none; font-size: inherit; line-height: inherit; }
 .site-nav__list { display: flex; align-items: center; gap: 2px; }
@@ -441,10 +449,15 @@ a.card:hover { color: var(--ink); }
   .site-nav .site-nav__sublink { font-size: 17px; }
 }
 @media (max-width: 420px) {
-  .site-nav .site-nav__brand { gap: 8px; font-size: 15px; }
-  .site-nav__brand svg { width: 26px; height: 26px; }
+  .site-nav .site-nav__brand { gap: 6px; font-size: 18px; }
   .site-nav .site-nav__toggle { padding: 8px 12px; }
 }
+
+/* Phones: the name takes two lines so the menu button fits beside it */
+@media (max-width: 500px) {
+  .site-nav__brand > span:last-child { max-width: 5.3em; line-height: 1; }
+}
+@media (max-width: 380px) { .h2 { font-size: 36px; } }
 
 /* --------------------------------------------------------------------------
    Site footer (html/footer.html)
@@ -462,7 +475,8 @@ a.card:hover { color: var(--ink); }
   display: flex; align-items: center; gap: 12px;
   font-family: var(--font-display); font-size: clamp(28px, 3.4vw, 40px); line-height: 1;
 }
-.site-footer__brand svg { flex: none; }
+/* The tent artwork is red, so turn it white on the red footer */
+.site-footer__logo { flex: none; width: 56px; height: 56px; filter: brightness(0) invert(1); }
 .site-footer a { color: var(--white); text-decoration: underline; text-underline-offset: .15em; }
 .site-footer a:hover, .site-footer a:focus { color: var(--pink-text); }
 .site-footer .site-footer__social { margin-top: 4px; color: var(--red); font-size: 14px; text-decoration: none; }

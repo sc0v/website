@@ -4,7 +4,7 @@
 <head>
   <title>Event Schedule - Carnegie Mellon Spring Carnival</title>
   <!--#include virtual="html/head.html" -->
-  <link rel="stylesheet" href="css/inner.css" />
+  <link rel="stylesheet" href="css/inner.css?v=4" />
 </head>
 
 <body>
@@ -150,7 +150,7 @@
 
   <!--#include virtual="html/footer.html" -->
   <!--#include virtual="html/script.html" -->
-  <script src="js/carnival-ui.js"></script>
+  <script src="js/carnival-ui.js?v=3"></script>
 </body>
 
 </html>

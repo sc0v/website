@@ -4,7 +4,7 @@
 <head>
   <title>Mobot - Carnegie Mellon Spring Carnival</title>
   <!--#include virtual="html/head.html" -->
-  <link rel="stylesheet" href="css/inner.css" />
+  <link rel="stylesheet" href="css/inner.css?v=4" />
 </head>
 
 <body>

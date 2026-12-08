@@ -4,7 +4,7 @@
 <head>
   <title>Theme Logo Designer - Carnegie Mellon Spring Carnival</title>
   <!--#include virtual="html/head.html" -->
-  <link rel="stylesheet" href="css/inner.css" />
+  <link rel="stylesheet" href="css/inner.css?v=4" />
 </head>
 
 <body>
@@ -45,7 +45,7 @@
     </section>
 
     <section class="theme-entry" aria-labelledby="logo-title">
-      <div class="logo-plate"><img src="img/2027_logo.png" width="1466" height="787" alt="Board Games logo with a game pawn, a die and a playing card showing a Scottie dog" loading="lazy" /></div>
+      <div class="logo-plate" style="--cw: 440px; --zoom: 121.76%; --crop: -5.81% -7.56% -6.06% -14.20%"><img src="img/2027_logo.png" width="1466" height="787" alt="Board Games logo with a game pawn, a die and a playing card showing a Scottie dog" loading="lazy" /></div>
       <div class="theme-entry__text">
         <h2 class="h2" id="logo-title"><span class="theme-entry__year">The 2027 logo</span>Board Games</h2>
         <div class="button-row">

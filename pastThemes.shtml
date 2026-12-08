@@ -4,7 +4,7 @@
 <head>
   <title>Past Themes - Carnegie Mellon Spring Carnival</title>
   <!--#include virtual="html/head.html" -->
-  <link rel="stylesheet" href="css/inner.css" />
+  <link rel="stylesheet" href="css/inner.css?v=4" />
 </head>
 
 <body>
@@ -57,102 +57,82 @@
       </div>
       <ol class="theme-list">
         <li class="theme-entry" id="theme-2027">
-          <div class="logo-plate"><img src="img/2027_logo.png" width="1466" height="787" alt="Board Games logo with a game pawn, a die and a playing card showing a Scottie dog" loading="lazy" /></div>
+          <div class="logo-plate" style="--cw: 440px; --zoom: 121.76%; --crop: -5.81% -7.56% -6.06% -14.20%"><img src="img/2027_logo.png" width="1466" height="787" alt="Board Games logo with a game pawn, a die and a playing card showing a Scottie dog" loading="lazy" /></div>
           <div class="theme-entry__text">
             <h3><span class="theme-entry__year">2027</span>Board Games</h3>
             <p>Roll the dice and claim your spot on the board at this year’s CMU Spring Carnival, where <strong>board games</strong> meet campus spirit! Join us for a playful celebration filled with friendly competition, from carnival games to board game–themed booths. Immerse yourself in classics old and new, whether you prefer strategy or luck, trading or racing to the finish, building empires or solving mysteries. Any board game or game component goes, from tiles and tokens to spinners and game pieces. Come celebrate spring with us and make your move at <strong>Spring Carnival 2027</strong>!</p>
-            <a class="back-to-wall" href="#theme-wall-title">↑ Back to the cards</a>
           </div>
         </li>
         <li class="theme-entry" id="theme-2026">
-          <div class="logo-plate"><img src="img/2026_logo.png" width="810" height="1080" alt="Scotty's Playlist logo: a red music note with a Scottie dog silhouette, above music player controls" loading="lazy" /></div>
+          <div class="logo-plate" style="--cw: 264px; --zoom: 113.29%; --crop: -7.27% -6.57% -7.41% -6.71%"><img src="img/2026_logo.png" width="810" height="1080" alt="Scotty's Playlist logo: a red music note with a Scottie dog silhouette, above music player controls" loading="lazy" /></div>
           <div class="theme-entry__text">
             <h3><span class="theme-entry__year">2026</span>Scotty's Playlist</h3>
             <p>Turn up the volume and feel the beat as we transform Midway into a vibrant world of music! From timeless classics to modern hits, join us on a journey through the sounds that shaped every era in history. Celebrate the rhythms, stories, and creativity that make up <strong>Scotty’s Playlist</strong>, your lifetime-access pass to the soundtrack of <strong>Spring Carnival 2026!</strong></p>
-            <a class="back-to-wall" href="#theme-wall-title">↑ Back to the cards</a>
           </div>
         </li>
         <li class="theme-entry" id="theme-2025">
-          <div class="logo-plate"><img src="img/2025_logo.png" width="719" height="269" alt="Hollywood logo: a gold Admit One cinema ticket with a Scottie dog" loading="lazy" /></div>
+          <div class="logo-plate" style="--cw: 440px; --zoom: 117.29%; --crop: -2.45% -9.46% -2.12% -7.83%"><img src="img/2025_logo.png" width="719" height="269" alt="Hollywood logo: a gold Admit One cinema ticket with a Scottie dog" loading="lazy" /></div>
           <div class="theme-entry__text">
             <h3><span class="theme-entry__year">2025</span>Hollywood</h3>
             <p>Get ready to roll out the red carpet at this year’s CMU Spring Carnival, where <strong>Hollywood</strong> glamour meets campus spirit! Join us for a dazzling celebration filled with star-studded activities, from carnival games to movie-themed booths. Immerse yourself in the magic of the Silver Screen as we showcase student talent and creativity in a spectacular event. Whether you're a film buff or just looking for fun, there’s something for everyone to enjoy. Come celebrate spring with us and let your inner star shine at <strong>Spring Carnival 2025</strong>!</p>
-            <a class="back-to-wall" href="#theme-wall-title">↑ Back to the cards</a>
           </div>
         </li>
         <li class="theme-entry" id="theme-2024">
-          <div class="logo-plate"><img src="img/2024_logo.png" width="800" height="800" alt="Arcade logo: a neon arcade cabinet whose screen shows a Scottie dog in a buggy and the words Let the games begin" loading="lazy" /></div>
+          <div class="logo-plate" style="--cw: 283px; --zoom: 132.67%; --crop: -3.81% -16.92% -1.66% -15.75%"><img src="img/2024_logo.png" width="800" height="800" alt="Arcade logo: a neon arcade cabinet whose screen shows a Scottie dog in a buggy and the words Let the games begin" loading="lazy" /></div>
           <div class="theme-entry__text">
             <h3><span class="theme-entry__year">2024</span>Arcade</h3>
             <p>Get ready to step into a virtual world with Spring Carnival's 2024 Theme, <strong>Arcade</strong>! From retro arcade games to modern classics, nothing says fun like relaxing and playing games with friends. This year's theme will merge CMU's beloved Spring Carnival tradition with our favorite virtual experiences, crafting a creative event like no other. Let the games begin at <strong>Spring Carnival 2024!</strong></p>
-            <a class="back-to-wall" href="#theme-wall-title">↑ Back to the cards</a>
           </div>
         </li>
         <li class="theme-entry" id="theme-2023">
-          <div class="logo-plate"><img src="img/2023_logo.png" width="800" height="798" alt="Scotty in Wonderland logo: Scotty peeking out of a red teapot set in a clock face" loading="lazy" /></div>
+          <div class="logo-plate" style="--cw: 340px; --zoom: 101.27%; --crop: -0.51% -0.51% -0.51% -0.76%"><img src="img/2023_logo.png" width="800" height="798" alt="Scotty in Wonderland logo: Scotty peeking out of a red teapot set in a clock face" loading="lazy" /></div>
           <div class="theme-entry__text">
             <h3><span class="theme-entry__year">2023</span>Scotty in Wonderland</h3>
             <p>Get ready to step into an alternate universe with Spring Carnival’s 2023 Theme, <strong>Scotty in Wonderland</strong>. Inspired by the <i>Alice in Wonderland</i> book and film, we wanted to make it more fitting to our Tartan tradition by replacing Alice with Scotty! This year’s theme will be a way for organizations to embrace CMU’s beloved Scotty dog into one of our oldest traditions, which is Carnival, in a fun and creative way. Anything that is impossible or seems impossible in our world can come true at Spring Carnival 2023!</p>
-            <a class="back-to-wall" href="#theme-wall-title">↑ Back to the cards</a>
           </div>
         </li>
         <li class="theme-entry" id="theme-2022">
-          <div class="logo-plate"><img src="img/2022_logo.png" width="781" height="800" alt="Ad Astra logo: a rocket, stars and a crescent moon on a round black badge reading To the Stars" loading="lazy" /></div>
+          <div class="logo-plate" style="--cw: 336px; --zoom: 102.36%; --crop: -1.05% -1.31% -1.31% -1.05%"><img src="img/2022_logo.png" width="781" height="800" alt="Ad Astra logo: a rocket, stars and a crescent moon on a round black badge reading To the Stars" loading="lazy" /></div>
           <div class="theme-entry__text">
             <h3><span class="theme-entry__year">2022</span>Ad Astra</h3>
             <p>Spring Carnival 2022 is headed to the stars with our theme, Ad Astra! Don’t forget your spirit of exploration and discovery because we are inviting YOU to journey with us beyond galaxies! Midway will be transformed into an out of this world experience for visitors to embark on, Buggy will blast off through the hills, and for Mobot, well, the competitive venture is just getting started. Explore the boundaries of space, marvel at awe-inspiring celestial wonders, and accomplish colossal feats set forth for you at Spring Carnival 2022!</p>
-            <a class="back-to-wall" href="#theme-wall-title">↑ Back to the cards</a>
           </div>
         </li>
         <li class="theme-entry" id="theme-2020">
-          <div class="logo-plate"><img src="img/2020_logo.png" width="800" height="800" alt="Adventure Awaits logo: mountains, trees and a rising sun above a banner" loading="lazy" /></div>
+          <div class="logo-plate" style="--cw: 341px; --zoom: 110.65%; --crop: -5.67% -5.12% -5.53% -5.53%"><img src="img/2020_logo.png" width="800" height="800" alt="Adventure Awaits logo: mountains, trees and a rising sun above a banner" loading="lazy" /></div>
           <div class="theme-entry__text">
             <h3><span class="theme-entry__year">2020</span>Adventure Awaits</h3>
             <p>Spring Carnival 2020 is inviting you on a wild adventure! Grab your binoculars and don't forget your spirit of exploration! Midway will become an immersive, adrenalizing quest, with dozens of storylines to partake in: climb the peaks of Everest, submarine the ocean floor, and traverse the jungle with Indiana Jones. Buggy will continue the exciting journey around the hill for their big 100th year. Mobot will evoke the thrills of competition. Explore all the exhilarating corners of our Spring Carnival 2020, reminiscence in classical adventure tales, and accomplish colossal feats set forth for you. Adventure Awaits!</p>
-            <a class="back-to-wall" href="#theme-wall-title">↑ Back to the cards</a>
           </div>
         </li>
-        <li class="theme-entry theme-entry--compact" id="theme-2019">
-          <div class="logo-plate"><img src="img/2019_logo.jpeg" width="350" height="350" alt="Planet Earth logo: a green and blue globe above the words Planet Earth" loading="lazy" /></div>
-          <div class="theme-entry__text">
-            <h3><span class="theme-entry__year">2019</span>Planet Earth</h3>
-            <a class="back-to-wall" href="#theme-wall-title">↑ Back to the cards</a>
-          </div>
+      </ol>
+      <ol class="theme-grid">
+        <li id="theme-2019">
+          <h3><span class="theme-entry__year">2019</span>Planet Earth</h3>
+          <div class="logo-plate" style="--cw: 214px; --zoom: 108.36%; --crop: -5.26% -4.64% -4.95% -3.72%"><img src="img/2019_logo.jpeg" width="350" height="350" alt="Planet Earth logo: a green and blue globe above the words Planet Earth" loading="lazy" /></div>
         </li>
-        <li class="theme-entry theme-entry--compact" id="theme-2018">
-          <div class="logo-plate"><img src="img/2018_logo.png" width="1152" height="703" alt="Myths and Legends logo: a red dragon on a black and red shield" loading="lazy" /></div>
-          <div class="theme-entry__text">
-            <h3><span class="theme-entry__year">2018</span>Myth &amp; Legends</h3>
-            <a class="back-to-wall" href="#theme-wall-title">↑ Back to the cards</a>
-          </div>
+        <li id="theme-2018">
+          <h3><span class="theme-entry__year">2018</span>Myth &amp; Legends</h3>
+          <div class="logo-plate" style="--cw: 275px; --zoom: 100.00%; --crop: 0.00% 0.00% 0.00% 0.00%"><img src="img/2018_logo.png" width="1152" height="703" alt="Myths and Legends logo: a red dragon on a black and red shield" loading="lazy" /></div>
         </li>
-        <li class="theme-entry theme-entry--compact" id="theme-2017">
-          <div class="logo-plate"><img src="img/2017_logo.png" width="800" height="299" alt="Timehop logo: bold black lettering with a pocket watch in place of the O" loading="lazy" /></div>
-          <div class="theme-entry__text">
-            <h3><span class="theme-entry__year">2017</span>Timehop</h3>
-            <a class="back-to-wall" href="#theme-wall-title">↑ Back to the cards</a>
-          </div>
+        <li id="theme-2017">
+          <h3><span class="theme-entry__year">2017</span>Timehop</h3>
+          <div class="logo-plate" style="--cw: 300px; --zoom: 100.00%; --crop: 0.00% 0.00% 0.00% 0.00%"><img src="img/2017_logo.png" width="800" height="299" alt="Timehop logo: bold black lettering with a pocket watch in place of the O" loading="lazy" /></div>
         </li>
-        <li class="theme-entry theme-entry--compact" id="theme-2016">
-          <div class="logo-plate"><img src="img/2016_logo.png" width="1000" height="400" alt="Game Night logo: neon sign lettering beside two dice" loading="lazy" /></div>
-          <div class="theme-entry__text">
-            <h3><span class="theme-entry__year">2016</span>Game Night</h3>
-            <a class="back-to-wall" href="#theme-wall-title">↑ Back to the cards</a>
-          </div>
+        <li id="theme-2016">
+          <h3><span class="theme-entry__year">2016</span>Game Night</h3>
+          <div class="logo-plate" style="--cw: 300px; --zoom: 100.40%; --crop: -4.72% -0.40% -4.72% 0.00%"><img src="img/2016_logo.png" width="1000" height="400" alt="Game Night logo: neon sign lettering beside two dice" loading="lazy" /></div>
         </li>
-        <li class="theme-entry theme-entry--compact" id="theme-2015">
-          <div class="logo-plate logo-plate--dark"><img src="img/2015_logo.png" width="1400" height="1082" alt="Living Library logo: white script lettering framed by flourishes" loading="lazy" /></div>
-          <div class="theme-entry__text">
-            <h3><span class="theme-entry__year">2015</span>Living Library</h3>
-            <a class="back-to-wall" href="#theme-wall-title">↑ Back to the cards</a>
-          </div>
+        <li id="theme-2015">
+          <h3><span class="theme-entry__year">2015</span>Living Library</h3>
+          <div class="logo-plate logo-plate--dark" style="--cw: 273px; --zoom: 101.67%; --crop: -7.84% -0.73% -8.79% -0.94%"><img src="img/2015_logo.png" width="1400" height="1082" alt="Living Library logo: white script lettering framed by flourishes" loading="lazy" /></div>
         </li>
       </ol>
     </section>
 
     <section class="callout on-red" aria-labelledby="designer-cta">
       <div class="callout__text">
-        <h2 id="designer-cta">Who drew 2027?</h2>
+        <h2 id="designer-cta">Who designed 2027?</h2>
         <p>Meet the student who designed this year's Board Games logo.</p>
       </div>
       <a class="pill pill--white lift" href="designer.shtml">Meet the designer</a>

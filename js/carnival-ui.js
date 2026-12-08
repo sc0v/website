@@ -1,48 +1,54 @@
-/* Page interactions for the homepage and the schedule pages: the 3D hero,
-   countdown, traditions card fan, prize wheel, schedule day tabs and the
-   photo reel. Each part runs only when its elements are on the page, and
-   Three.js is fetched only where the hero canvas exists. No dependencies.
+/* Page interactions for the homepage and the schedule pages: the painted hero,
+   countdown, traditions card fan, prize wheel and schedule day tabs.
+   Each part runs only when its elements are on the page.
+   No dependencies.
    Everything here is an enhancement: without JavaScript the pages show a
-   static red hero, all three traditions, every day's events and a
-   scrollable photo strip. */
+   static hero, all three traditions, and every day's events. */
 (function () {
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var byId = function (id) { return document.getElementById(id); };
   var all = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
 
-  /* ---- 3D hero ----------------------------------------------------------
-     Three.js (~600 KB) is fetched only when WebGL works. Until the scene is
-     running the hero keeps its static title (.hero--static). */
+  /* ---- Painted hero -----------------------------------------------------
+     Until the scene is running the hero keeps its static title
+     (.hero--static). */
   var hero = document.querySelector('.hero');
   var canvas = byId('carnival-canvas');
-  var scene = null;
-
-  function hasWebGL() {
-    try {
-      var c = document.createElement('canvas');
-      return !!(window.WebGLRenderingContext && (c.getContext('webgl2') || c.getContext('webgl')));
-    } catch (e) { return false; }
+  // For choosing which rides to keep. Hidden: open localhost:8000/?rides to
+  // see it. Never appears on the live site. Choices last until the page is reloaded.
+  function addRideToggles(scene) {
+    var bar = document.createElement('div');
+    bar.className = 'ride-toggles';
+    bar.setAttribute('role', 'group');
+    bar.setAttribute('aria-label', 'Show or hide rides (preview only)');
+    [['carousel', 'carousel'], ['coaster', 'roller coaster'], ['wheel', 'Ferris wheel'], ['tent', 'tent']].forEach(function (ride) {
+      var btn = document.createElement('button'), on = scene.isVisible(ride[0]);
+      var label = function () {
+        btn.textContent = (on ? 'Hide ' : 'Show ') + ride[1];
+        btn.classList.toggle('is-off', !on);
+      };
+      btn.type = 'button';
+      btn.addEventListener('click', function () { on = !on; scene.setVisible(ride[0], on); label(); });
+      label();
+      bar.appendChild(btn);
+    });
+    document.body.appendChild(bar);
   }
-  function loadScript(src, done) {
-    var s = document.createElement('script');
-    s.src = src;
-    s.onload = done;
-    s.onerror = function () { console.warn('Could not load ' + src + '; keeping the static hero.'); };
-    document.body.appendChild(s);
+  if (hero && canvas) {
+    var script = document.createElement('script');
+    script.src = 'js/carnival-scene-2d.js';
+    script.onload = function () {
+      try {
+        var scene = window.initCarnivalScene2D(canvas, hero);
+        hero.classList.remove('hero--static');
+        if (/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname) && /[?&]rides\b/.test(location.search)) addRideToggles(scene);
+      } catch (e) {
+        console.warn('The hero scene failed to start; keeping the static hero.', e);
+      }
+    };
+    script.onerror = function () { console.warn('Could not load the hero scene; keeping the static hero.'); };
+    document.body.appendChild(script);
   }
-  function startScene() {
-    try {
-      scene = window.initCarnivalScene(canvas, hero, window.THREE);
-      hero.classList.remove('hero--static');
-    } catch (e) {
-      console.warn('3D scene failed to start; keeping the static hero.', e);
-    }
-  }
-  if (hero && canvas && hasWebGL()) {
-    loadScript('js/vendor/three.min.js', function () { loadScript('js/carnival-scene.js', startScene); });
-  }
-  var rollBtn = byId('roll-btn');
-  if (rollBtn) rollBtn.addEventListener('click', function () { if (scene) scene.roll(); });
 
   /* ---- Countdown to the Midway opening: 3pm on April 15, 2027 in
      Pittsburgh (EDT, UTC-4), so 19:00 UTC for every visitor. Months are
@@ -132,26 +138,5 @@
     });
     days.hidden = false;
     select(0);
-  }
-
-  /* ---- Photo reel: previous / next buttons over a scroll-snap strip ------ */
-  var track = byId('reel-track');
-  if (track) {
-    var prev = byId('reel-prev'), next = byId('reel-next');
-    var step = function () {
-      var first = track.querySelector('li');
-      return first ? first.getBoundingClientRect().width + parseFloat(getComputedStyle(track).columnGap || 0) : track.clientWidth;
-    };
-    var update = function () {
-      var max = track.scrollWidth - track.clientWidth - 2;
-      prev.disabled = track.scrollLeft <= 2;
-      next.disabled = track.scrollLeft >= max;
-    };
-    prev.addEventListener('click', function () { track.scrollBy({ left: -step(), behavior: reduce ? 'auto' : 'smooth' }); });
-    next.addEventListener('click', function () { track.scrollBy({ left: step(), behavior: reduce ? 'auto' : 'smooth' }); });
-    track.addEventListener('scroll', update, { passive: true });
-    window.addEventListener('resize', update);
-    byId('reel-controls').hidden = false;
-    update();
   }
 })();

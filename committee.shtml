@@ -4,7 +4,7 @@
 <head>
   <title>Committee - Carnegie Mellon Spring Carnival</title>
   <!--#include virtual="html/head.html" -->
-  <link rel="stylesheet" href="css/inner.css" />
+  <link rel="stylesheet" href="css/inner.css?v=4" />
 </head>
 
 <body>
@@ -28,20 +28,6 @@
   </div>
 
   <main id="main" class="wrap page">
-    <nav aria-label="Committee teams">
-      <ul class="chips">
-        <li><a class="chip" href="#team-chairs">Chairs</a></li>
-        <li><a class="chip" href="#team-booth">Booth</a></li>
-        <li><a class="chip" href="#team-marketing-outreach">Marketing &amp; Outreach</a></li>
-        <li><a class="chip" href="#team-finance">Finance</a></li>
-        <li><a class="chip" href="#team-operations">Operations</a></li>
-        <li><a class="chip" href="#team-software">Software</a></li>
-        <li><a class="chip" href="#team-entertainment">Entertainment</a></li>
-        <li><a class="chip" href="#team-electrical">Electrical</a></li>
-        <li><a class="chip" href="#team-booth-directors">Booth Directors</a></li>
-      </ul>
-    </nav>
-
     <section class="team" id="team-chairs" aria-labelledby="team-chairs-title">
       <h2 class="h2" id="team-chairs-title">Chairs</h2>
       <ul class="members">

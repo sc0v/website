@@ -4,7 +4,7 @@
 <head>
   <title>Merchandise - Carnegie Mellon Spring Carnival</title>
   <!--#include virtual="html/head.html" -->
-  <link rel="stylesheet" href="css/inner.css" />
+  <link rel="stylesheet" href="css/inner.css?v=4" />
 </head>
 
 <body>
@@ -39,7 +39,7 @@
           <div><dt>Dimensions</dt><dd>10.00" W x 10.00" H - 2.00" from collar</dd></div>
         </dl>
       </div>
-      <div class="split__media logo-plate logo-plate--dark">
+      <div class="split__media logo-plate">
         <img src="img/2023merchlogo.png" width="990" height="1062" alt="The print design: Scotty peeking out of a red teapot set in a clock face, ringed by Carnegie Mellon University and Spring Carnival 2023" loading="lazy" />
       </div>
     </section>

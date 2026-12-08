@@ -13,7 +13,7 @@
 .page-hero__title {
   margin: 0;
   color: var(--white);
-  font-family: var(--font-shade); font-weight: 400;
+  font-family: var(--font-title); font-weight: 400;
   font-size: clamp(40px, 11.4vw, 136px); line-height: .95;
   text-shadow: 6px 6px 0 var(--red-deep);
   overflow-wrap: anywhere;
@@ -151,22 +151,24 @@
 .theme-entry__text h3 { margin: 0; color: var(--red); font-size: clamp(30px, 3.4vw, 44px); line-height: 1.05; }
 .theme-entry__year { display: block; color: var(--red-deep); font-size: 17px; }
 .theme-entry__text p { margin: 0; font-size: 18px; line-height: 1.6; }
+/* Each logo sets --cw (the width its artwork shows at) so logos of different
+   shapes look about the same size, and --zoom/--crop to trim the empty
+   margin around the artwork. */
 .logo-plate {
-  flex: 0 1 380px; min-width: 0;
+  flex: 0 1 var(--cw, 380px); min-width: 0; max-width: 100%;
   display: flex; align-items: center; justify-content: center;
-  aspect-ratio: 4 / 3;
-  padding: 24px;
-  background: var(--white);
-  border: var(--outline-thick);
-  border-radius: 24px;
-  box-shadow: var(--shadow-red);
   rotate: -2deg;
 }
 .theme-entry:nth-child(even) .logo-plate { rotate: 2deg; }
-.logo-plate img { display: block; max-width: 100%; max-height: 100%; object-fit: contain; }
+.logo-plate img { display: block; flex: none; width: var(--zoom, 100%); max-width: none; height: auto; margin: var(--crop, 0); }
 .logo-plate--dark { padding: 24px; border-radius: 24px; background: var(--ink); }
-.theme-entry--compact .logo-plate { flex-basis: 260px; }
-.back-to-wall { display: inline-block; padding-block: 6px; font-family: var(--font-display); font-size: 15px; text-decoration: none; }
+
+/* Years without a description: three to a row, name above the logo */
+.theme-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 64px 40px; margin: 96px 0 0; padding: 0; list-style: none; }
+.theme-grid > li { display: grid; grid-template-rows: auto 1fr; justify-items: center; gap: 24px; text-align: center; scroll-margin-top: 32px; }
+.theme-grid h3 { margin: 0; color: var(--red); font-size: clamp(26px, 2.6vw, 34px); line-height: 1.05; }
+.theme-grid .logo-plate { width: var(--cw); align-self: center; rotate: -2deg; }
+.theme-grid > li:nth-child(even) .logo-plate { rotate: 2deg; }
 
 /* Designer profile */
 .profile { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 40px 64px; }
@@ -261,7 +263,7 @@
    -------------------------------------------------------------------------- */
 .team { display: flex; flex-direction: column; gap: 32px; scroll-margin-top: 24px; }
 .team .h2 { margin: 0; }
-.members { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 36px 28px; margin: 0; padding: 0; list-style: none; }
+.members { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 44px 36px; margin: 0; padding: 0; list-style: none; }
 .member {
   display: flex; flex-direction: column;
   overflow: hidden;
@@ -300,6 +302,9 @@
 /* --------------------------------------------------------------------------
    Phones
    -------------------------------------------------------------------------- */
+@media (max-width: 960px) {
+  .members { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 @media (max-width: 720px) {
   .page-hero { padding: 128px 0 80px; }
   .page-hero__cards { flex-basis: 100%; height: 210px; }
@@ -325,8 +330,15 @@
   .form-card { padding: 20px 12px; }
   .tv__screen--video { border-width: 4px; }
   .tv__caption { font-size: 15px; }
-  .logo-plate { flex-basis: 100%; }
+  .logo-plate { margin-inline: auto; }
+  .theme-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 48px 20px; margin-top: 72px; }
   .more-cards .card { flex: 1 1 0; width: auto; height: auto; aspect-ratio: 23 / 33; max-width: 190px; padding: 14px; }
   .more-cards .card__big { font-size: 56px; }
   .more-cards .card__title { font-size: 18px; }
+}
+@media (max-width: 600px) {
+  .members { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 460px) {
+  .theme-grid { grid-template-columns: minmax(0, 1fr); }
 }
